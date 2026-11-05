@@ -1,0 +1,11 @@
+{
+  "seed": 43,
+  "original_directed_edges": 188462,
+  "filtered_directed_edges": 187344,
+  "removed_forward": 559,
+  "removed_reverse": 559,
+  "retained_per_direction": 3397,
+  "other_relations_unchanged": true,
+  "node_features_unchanged": true,
+  "test_supervision_accessed": false
+}

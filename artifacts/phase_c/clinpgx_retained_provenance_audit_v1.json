@@ -1,0 +1,92 @@
+{
+  "17": {
+    "retained_clinpgx_edges": 22385,
+    "target_family_edges": 0,
+    "relation_families": {
+      "Chemical__Variant": 5838,
+      "Disease__Variant": 4356,
+      "Disease__Gene": 3956,
+      "Chemical__Haplotype": 3293,
+      "Disease__Haplotype": 3089,
+      "Gene__Gene": 1276,
+      "Gene__Variant": 390,
+      "Gene__Haplotype": 145,
+      "Chemical__Chemical": 31,
+      "Disease__Disease": 11
+    },
+    "original_edge_id_missing": 0,
+    "source_row_missing": 0
+  },
+  "29": {
+    "retained_clinpgx_edges": 22167,
+    "target_family_edges": 0,
+    "relation_families": {
+      "Chemical__Variant": 5513,
+      "Disease__Variant": 4356,
+      "Disease__Gene": 3956,
+      "Chemical__Haplotype": 3402,
+      "Disease__Haplotype": 3089,
+      "Gene__Gene": 1276,
+      "Gene__Variant": 390,
+      "Gene__Haplotype": 145,
+      "Chemical__Chemical": 29,
+      "Disease__Disease": 11
+    },
+    "original_edge_id_missing": 0,
+    "source_row_missing": 0
+  },
+  "43": {
+    "retained_clinpgx_edges": 22055,
+    "target_family_edges": 0,
+    "relation_families": {
+      "Chemical__Variant": 5437,
+      "Disease__Variant": 4356,
+      "Disease__Gene": 3956,
+      "Chemical__Haplotype": 3367,
+      "Disease__Haplotype": 3089,
+      "Gene__Gene": 1276,
+      "Gene__Variant": 390,
+      "Gene__Haplotype": 145,
+      "Chemical__Chemical": 28,
+      "Disease__Disease": 11
+    },
+    "original_edge_id_missing": 0,
+    "source_row_missing": 0
+  },
+  "71": {
+    "retained_clinpgx_edges": 22671,
+    "target_family_edges": 0,
+    "relation_families": {
+      "Chemical__Variant": 6010,
+      "Disease__Variant": 4356,
+      "Disease__Gene": 3956,
+      "Chemical__Haplotype": 3400,
+      "Disease__Haplotype": 3089,
+      "Gene__Gene": 1276,
+      "Gene__Variant": 390,
+      "Gene__Haplotype": 145,
+      "Chemical__Chemical": 38,
+      "Disease__Disease": 11
+    },
+    "original_edge_id_missing": 0,
+    "source_row_missing": 0
+  },
+  "101": {
+    "retained_clinpgx_edges": 22232,
+    "target_family_edges": 0,
+    "relation_families": {
+      "Chemical__Variant": 5603,
+      "Disease__Variant": 4356,
+      "Disease__Gene": 3956,
+      "Chemical__Haplotype": 3373,
+      "Disease__Haplotype": 3089,
+      "Gene__Gene": 1276,
+      "Gene__Variant": 390,
+      "Gene__Haplotype": 145,
+      "Chemical__Chemical": 33,
+      "Disease__Disease": 11
+    },
+    "original_edge_id_missing": 0,
+    "source_row_missing": 0
+  }
+}

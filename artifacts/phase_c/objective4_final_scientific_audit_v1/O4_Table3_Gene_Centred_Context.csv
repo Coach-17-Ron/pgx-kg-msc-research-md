@@ -1,0 +1,4 @@
+Case,Gene,Incident graph edges,ClinPGx edges,Reactome edges,STRING edges,Evidence scope
+ketanserin_ABCB1,ABCB1,,,,,Gene-centred network context
+quinapril_ACE,ACE,,,,,Gene-centred network context
+iloperidone_EPM2A,EPM2A,,,,,Gene-centred network context

@@ -1,0 +1,4 @@
+Case,Drug,Gene,Candidate-file matches,Verified curated-pair status,Verified novel status,Required next check
+ketanserin_ABCB1,Ketanserin,ABCB1,0,NOT_ESTABLISHED,NOT_ESTABLISHED,Query authoritative pre-split curated drug-gene association universe using canonical drug and gene IDs.
+quinapril_ACE,Quinapril,ACE,0,NOT_ESTABLISHED,NOT_ESTABLISHED,Query authoritative pre-split curated drug-gene association universe using canonical drug and gene IDs.
+iloperidone_EPM2A,Iloperidone,EPM2A,0,NOT_ESTABLISHED,NOT_ESTABLISHED,Query authoritative pre-split curated drug-gene association universe using canonical drug and gene IDs.

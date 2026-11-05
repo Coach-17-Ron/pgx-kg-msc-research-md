@@ -1,0 +1,83 @@
+entity_type,entity_id,observed_names
+Chemical,PA10407,Calcium channel blockers | calcium channel blockers
+Chemical,PA164713404,Vitamin K | Vitamin K and analogues
+Chemical,PA166122586,afutuzumab | obinutuzumab
+Chemical,PA166127651,N-desmethyltamoxifen | n-desmethyltamoxifen
+Chemical,PA166278141,lutetium (177Lu) vipivotide tetraxetan | lutetium (177lu) vipivotide tetraxetan
+Chemical,PA450423,l-methionine | methionine
+Disease,PA131285571,Aspirin-induced asthma | aspirin-induced asthma
+Disease,PA157379134,Myalgia | Myalgia unspecified
+Disease,PA162263525,Neuropathic pain | neuropathic pain
+Disease,PA162355520,Nephrolithiasis | nephrolithiasis
+Disease,PA165374639,Suicide | suicide
+Disease,PA166114377,Hand-foot syndrome | hand-foot syndrome
+Disease,PA166114454,Transplant rejection | transplant rejection
+Disease,PA166114457,Lung transplantation | lung transplantation
+Disease,PA166114458,Heart transplantation | heart transplantation
+Disease,PA166114942,Familial hypercholesterolemia | familial hypercholesterolemia
+Disease,PA166115462,Dry mouth | dry mouth
+Disease,PA166119041,Drug-induced liver injury | drug-induced liver injury
+Disease,PA166120927,Drug Reaction with Eosinophilia and Systemic Symptoms | drug reaction with eosinophilia and systemic symptoms
+Disease,PA166120929,Severe Cutaneous Adverse Reactions | severe cutaneous adverse reactions
+Disease,PA166122058,Mucositis | mucositis
+Disease,PA166123007,Hematopoietic stem cell transplantation | hematopoietic stem cell transplantation
+Disease,PA166123026,Progression-free survival | progression-free survival
+Disease,PA166123046,Smoking Cessation | cessation
+Disease,PA166123307,Insomnia | insomnia
+Disease,PA166123368,Schizoaffective disorder | schizoaffective disorder
+Disease,PA166123431,Heart valve replacement | heart valve replacement
+Disease,PA166123507,Discontinuation | discontinuation
+Disease,PA166124223,Pneumonitis | pneumonitis
+Disease,PA166124386,Gastrointestinal toxicity | gastrointestinal toxicity
+Disease,PA166128121,Cardiotoxicity | cardiotoxicity
+Disease,PA166129560,Major Adverse Cardiac Events (MACE) | major adverse cardiac events (mace)
+Disease,PA166159953,Dose reduction | dose reduction
+Disease,PA166170245,Febrile neutropenia | febrile neutropenia
+Disease,PA166185626,Somnolence | somnolence
+Disease,PA443309,Alcohol abuse | Alcoholism
+Disease,PA443343,"Anemia, Hemolytic | Hemolytic Anemia"
+Disease,PA443421,"Arrhythmias, Cardiac | Cardiac rhythm disease"
+Disease,PA443433,"Arthritis, Juvenile Rheumatoid | Juvenile Rheumatoid Arthritis"
+Disease,PA443434,"Arthritis, Rheumatoid | Rheumatoid arthritis"
+Disease,PA443622,"Carcinoma, Non-Small-Cell Lung | Non-Small Cell Lung Carcinoma"
+Disease,PA443624,"Carcinoma, Renal Cell | Renal Cell Carcinoma"
+Disease,PA443635,Cardiovascular Disease | Cardiovascular Diseases
+Disease,PA443672,"Ischemic Attack, Transient | Transient Ischemic Attack"
+Disease,PA443685,Uterine Cervical Neoplasm | Uterine Cervical Neoplasms
+Disease,PA443750,"Colitis, Ulcerative | Ulcerative Colitis"
+Disease,PA443940,"Ductus Arteriosus, Patent | Patent Ductus Arteriosus"
+Disease,PA444101,Esophageal Neoplasms | Neoplasm of esophagus
+Disease,PA444395,Hematologic Diseases | Hematologic Disorder
+Disease,PA444445,Hepatitis C | Hepatitis C virus infection
+Disease,PA444447,"Carcinoma, Hepatocellular | Hepatocellular Carcinoma"
+Disease,PA444584,Hypotension | Hypotensive disorder
+Disease,PA444614,Infection | Infectious disease
+Disease,PA444682,Kidney Diseases | Kidney Disorder
+Disease,PA444756,"Leukemia, Lymphoid | Lymphoid Leukemia"
+Disease,PA444822,"Lupus Erythematosus, Systemic | Systemic lupus erythematosus"
+Disease,PA444845,"Lymphoma, Non-Hodgkin | Non-Hodgkin Lymphoma"
+Disease,PA444910,Memory Disorders | Memory impairment
+Disease,PA445058,Metastatic neoplasm | Neoplasm Metastasis
+Disease,PA445850,Thrombosis | Thrombotic disease
+Disease,PA445857,Thyroid Neoplasms | Thyroid tumor
+Disease,PA446155,Acute lymphoblastic leukemia | Precursor Cell Lymphoblastic Leukemia-Lymphoma
+Disease,PA446171,"Chronic myelogenous leukemia, BCR-ABL1 positive | Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+Disease,PA446432,Beta-thalassemia and related diseases | beta-Thalassemia
+Disease,PA446661,"Carcinoma, Small Cell | Small cell carcinoma"
+Disease,PA446863,"Chronic hepatitis C virus infection | Hepatitis C, Chronic"
+Disease,PA446878,Cocaine dependence | Cocaine-Related Disorders
+Disease,PA447198,Autism | Autistic Disorder
+Disease,PA447209,Mood Disorder | Mood Disorders
+Disease,PA447215,Psychotic Disorder | Psychotic Disorders
+Disease,PA447218,"Physiological sexual disorder | Sexual Dysfunctions, Psychological"
+Disease,PA447230,HIV Infections | HIV infectious disease
+Disease,PA447240,Peptic Ulcer | Peptic Ulcer Disease
+Disease,PA447247,Liver transplantation | liver transplantation
+Disease,PA447268,Tardive Dyskinesia | tardive dyskinesia
+Disease,PA447298,Venous thromboembolism | venous thromboembolism
+Disease,PA447321,"Depressive Disorder, Major | Major Depressive Disorder"
+Gene,PA134960779,ADGRV1 | GPR98
+Gene,PA134976380,ACN9 | SDHAF3
+Gene,PA29841,CXCL8 | IL8
+Haplotype,PA165949099,NAT2*16 | NAT2*5A
+Haplotype,PA165949138,NAT2*1 | NAT2*12A

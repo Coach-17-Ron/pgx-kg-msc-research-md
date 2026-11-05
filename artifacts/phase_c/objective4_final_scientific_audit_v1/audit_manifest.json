@@ -1,0 +1,16 @@
+{
+  "Objective": 4,
+  "Case count": 3,
+  "Cases": [
+    "ketanserin_ABCB1",
+    "quinapril_ACE",
+    "iloperidone_EPM2A"
+  ],
+  "Phenotype source present": true,
+  "Publication overlap source present": true,
+  "Gene evidence source present": true,
+  "Curated pair novelty confirmed": false,
+  "Prospective validation performed": false,
+  "Original experimental outputs modified": false,
+  "Important limitation": "Literature classifications are review annotations. The script does not independently retrieve or verify published papers."
+}

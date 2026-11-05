@@ -1,0 +1,103 @@
+{
+  "version": "objective4_five_seed_shortlist_v1",
+  "selection_status": "FROZEN_EXPLORATORY",
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "models": [
+    "MLP",
+    "GCN",
+    "GraphSAGE",
+    "RGCN",
+    "RGAT",
+    "HGT"
+  ],
+  "curated_pairs_excluded": 6733,
+  "curated_states_excluded": [
+    "associated",
+    "ambiguous",
+    "not associated"
+  ],
+  "source_of_drug_eligibility": "data/splits/v5_cold_drug_v1/seed_*.csv",
+  "candidate_rank_rule": "Six-model reciprocal rank fusion, k=60",
+  "selection_rule": "Six cases per seed, distinct drugs, top-10 agreement then RRF",
+  "limitation": "Exploratory validation-based prioritisation; not external biological validation",
+  "literature_used_for_selection": false,
+  "per_seed_reports": [
+    {
+      "seed": 17,
+      "validation_drugs_scored": 95,
+      "candidate_genes": 1717,
+      "eligible_top20_records": 1900,
+      "models": [
+        "MLP",
+        "GCN",
+        "GraphSAGE",
+        "RGCN",
+        "RGAT",
+        "HGT"
+      ]
+    },
+    {
+      "seed": 29,
+      "validation_drugs_scored": 97,
+      "candidate_genes": 1717,
+      "eligible_top20_records": 1940,
+      "models": [
+        "MLP",
+        "GCN",
+        "GraphSAGE",
+        "RGCN",
+        "RGAT",
+        "HGT"
+      ]
+    },
+    {
+      "seed": 43,
+      "validation_drugs_scored": 96,
+      "candidate_genes": 1717,
+      "eligible_top20_records": 1920,
+      "models": [
+        "MLP",
+        "GCN",
+        "GraphSAGE",
+        "RGCN",
+        "RGAT",
+        "HGT"
+      ]
+    },
+    {
+      "seed": 71,
+      "validation_drugs_scored": 95,
+      "candidate_genes": 1717,
+      "eligible_top20_records": 1900,
+      "models": [
+        "MLP",
+        "GCN",
+        "GraphSAGE",
+        "RGCN",
+        "RGAT",
+        "HGT"
+      ]
+    },
+    {
+      "seed": 101,
+      "validation_drugs_scored": 95,
+      "candidate_genes": 1717,
+      "eligible_top20_records": 1900,
+      "models": [
+        "MLP",
+        "GCN",
+        "GraphSAGE",
+        "RGCN",
+        "RGAT",
+        "HGT"
+      ]
+    }
+  ],
+  "sha256": "78c9e9957bef765eca86d63001a77977867c7e9cd862a397f7389aa9e1bb2053"
+}

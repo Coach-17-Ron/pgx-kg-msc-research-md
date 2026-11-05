@@ -1,0 +1,18 @@
+{
+  "version": "v5_supervision_v1",
+  "candidate_gene_count": 1717,
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "splitting_unit": "drug molecular structure group",
+  "positive_label": "associated",
+  "explicit_negative_label": "not associated",
+  "excluded_label": "ambiguous",
+  "unknown_pair_policy": "Unknown is not negative. No synthetic negative labels generated in this stage.",
+  "ranking_policy": "Original ClinPGx gene universe. Define filtered ranking and any eligibility restrictions before evaluation.",
+  "warning": "Supervision dataset only. Provisional recovered structures and indirect evidence leakage still require review."
+}

@@ -1,0 +1,28 @@
+\begin{tabular}{lll}
+\toprule
+Source node & Relation & Target node \\
+\midrule
+Chemical & ClinPGx\_Chemical\_to\_Chemical & Chemical \\
+Chemical & SSI\_DDI & Chemical \\
+Chemical & reverse\_ClinPGx\_Chemical\_to\_Chemical & Chemical \\
+Chemical & reverse\_SSI\_DDI & Chemical \\
+Disease & ClinPGx\_Disease\_to\_Disease & Disease \\
+Disease & ClinPGx\_Disease\_to\_Gene & Gene \\
+Disease & ClinPGx\_Disease\_to\_Haplotype & Haplotype \\
+Disease & ClinPGx\_Disease\_to\_Variant & Variant \\
+Disease & reverse\_ClinPGx\_Disease\_to\_Disease & Disease \\
+Gene & ClinPGx\_Gene\_to\_Gene & Gene \\
+Gene & ClinPGx\_Gene\_to\_Haplotype & Haplotype \\
+Gene & ClinPGx\_Gene\_to\_Variant & Variant \\
+Gene & Reactome\_membership & Pathway \\
+Gene & STRING\_functional & Gene \\
+Gene & reverse\_ClinPGx\_Disease\_to\_Gene & Disease \\
+Gene & reverse\_ClinPGx\_Gene\_to\_Gene & Gene \\
+Gene & reverse\_STRING\_functional & Gene \\
+Haplotype & reverse\_ClinPGx\_Disease\_to\_Haplotype & Disease \\
+Haplotype & reverse\_ClinPGx\_Gene\_to\_Haplotype & Gene \\
+Pathway & reverse\_Reactome\_membership & Gene \\
+Variant & reverse\_ClinPGx\_Disease\_to\_Variant & Disease \\
+Variant & reverse\_ClinPGx\_Gene\_to\_Variant & Gene \\
+\bottomrule
+\end{tabular}

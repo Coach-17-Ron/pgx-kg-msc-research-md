@@ -1,0 +1,25 @@
+pair_id,drug_id,gene_id,association,source_record_count,drug_node,gene_node,partition
+62aeba291684472d405e,PA164746311,PA125,not associated,2,Chemical:PA164746311,Gene:PA125,test
+27ad8ae7ea6dcf84106e,PA164777036,PA125,not associated,2,Chemical:PA164777036,Gene:PA125,test
+56a71d2405e7cc2a1359,PA164777036,PA128,not associated,2,Chemical:PA164777036,Gene:PA128,test
+5139c961b69583e49db5,PA164777036,PA143,not associated,2,Chemical:PA164777036,Gene:PA143,test
+660d60a3867c8da67b6d,PA164781343,PA123,not associated,2,Chemical:PA164781343,Gene:PA123,test
+3778325c847f2fa36faa,PA164781343,PA156,not associated,2,Chemical:PA164781343,Gene:PA156,test
+d3261d54f4fce6920e15,PA164781343,PA281,not associated,2,Chemical:PA164781343,Gene:PA281,test
+0480f23a4aa7385e87fa,PA164781343,PA31752,not associated,2,Chemical:PA164781343,Gene:PA31752,test
+b4c8b5d24acf5bbe95ab,PA164781343,PA331,not associated,2,Chemical:PA164781343,Gene:PA331,test
+e9d7d228c1a8aed8b7c8,PA164781343,PA33558,not associated,2,Chemical:PA164781343,Gene:PA33558,test
+f3e6802ecff0cd18f650,PA164781343,PA34890,not associated,2,Chemical:PA164781343,Gene:PA34890,test
+4c89f17dbdadd1c15315,PA164781343,PA36380,not associated,2,Chemical:PA164781343,Gene:PA36380,test
+f0ad70c0c40ecd11c494,PA164781343,PA378,not associated,2,Chemical:PA164781343,Gene:PA378,test
+8192eea5d4338d281801,PA164781343,PA391,not associated,2,Chemical:PA164781343,Gene:PA391,test
+a25449c532a52e796453,PA449177,PA182,not associated,2,Chemical:PA449177,Gene:PA182,test
+1e3b6ce226e8441d25ae,PA449177,PA183,not associated,2,Chemical:PA449177,Gene:PA183,test
+0e8c0d614c72b2cbab8c,PA449211,PA126,not associated,2,Chemical:PA449211,Gene:PA126,test
+876f44e45002ad1a8097,PA449726,PA131,not associated,2,Chemical:PA449726,Gene:PA131,test
+7cfbba9d3df6d5ab9471,PA450112,PA28469,not associated,2,Chemical:PA450112,Gene:PA28469,test
+e5d85b142d4a47aa8534,PA450112,PA35066,not associated,2,Chemical:PA450112,Gene:PA35066,test
+03830b74da789edfbeaf,PA450112,PA35068,not associated,2,Chemical:PA450112,Gene:PA35068,test
+4e828ebed161ce4071ae,PA450379,PA327,not associated,2,Chemical:PA450379,Gene:PA327,test
+0b3fba487e1ef813b839,PA451201,PA139,not associated,2,Chemical:PA451201,Gene:PA139,test
+b224a4386cd52dc295c2,PA451224,PA183,not associated,2,Chemical:PA451224,Gene:PA183,test

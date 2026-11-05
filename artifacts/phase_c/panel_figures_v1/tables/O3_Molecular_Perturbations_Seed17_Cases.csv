@@ -1,0 +1,16 @@
+Case,Model,Baseline_Rank,No_Fingerprints_Rank,No_Descriptors_Rank,Delta_No_Fingerprints,Delta_No_Descriptors
+Ketanserin–ABCB1,GCN,1,5,1,4,0
+Ketanserin–ABCB1,GraphSAGE,1,7,1,6,0
+Ketanserin–ABCB1,RGCN,1,7,1,6,0
+Ketanserin–ABCB1,RGAT,1,4,1,3,0
+Ketanserin–ABCB1,HGT,1,9,1,8,0
+Quinapril–ACE,GCN,4,13,5,9,1
+Quinapril–ACE,GraphSAGE,13,18,14,5,1
+Quinapril–ACE,RGCN,1,8,1,7,0
+Quinapril–ACE,RGAT,6,18,6,12,0
+Quinapril–ACE,HGT,6,20,6,14,0
+Iloperidone–EPM2A,GCN,63,32,108,-31,45
+Iloperidone–EPM2A,GraphSAGE,208,45,326,-163,118
+Iloperidone–EPM2A,RGCN,3,54,4,51,1
+Iloperidone–EPM2A,RGAT,14,46,18,32,4
+Iloperidone–EPM2A,HGT,6,20,9,14,3

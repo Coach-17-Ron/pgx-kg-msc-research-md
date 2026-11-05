@@ -1,0 +1,42 @@
+{
+  "experiment": "string_gnn_v1",
+  "architecture": "sage",
+  "condition": "string",
+  "seed": 17,
+  "best_epoch": 1,
+  "best_validation_metrics": {
+    "MRR": 0.28771170135182805,
+    "Hits@1": 0.17894736842105263,
+    "Hits@5": 0.4,
+    "Hits@10": 0.5684210526315789,
+    "Recall@10": 0.3644915951494899,
+    "evaluated_drugs": 95,
+    "total_drugs": 95,
+    "positive_pairs": 396
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.6195297390222549,
+      "MRR": 0.28771170135182805,
+      "Hits@1": 0.17894736842105263,
+      "Hits@5": 0.4,
+      "Hits@10": 0.5684210526315789,
+      "Recall@10": 0.3644915951494899,
+      "evaluated_drugs": 95,
+      "total_drugs": 95,
+      "positive_pairs": 396
+    }
+  ],
+  "training_policy": "Pairwise positive-unlabelled ranking; known training positives, ambiguous and explicit negatives excluded from sampling",
+  "test_labels_accessed": false,
+  "torch_version": "2.8.0+cu126",
+  "config": {
+    "architecture": "sage",
+    "condition": "string",
+    "seed": 17,
+    "epochs": 1,
+    "negatives": 16,
+    "output_tag": "smoke_test"
+  }
+}

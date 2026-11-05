@@ -1,0 +1,11 @@
+{
+  "Five seeds audited": true,
+  "Drug-disjoint positive partitions verified": true,
+  "Associated positive universe size": 4268,
+  "Potential ranking files": 7,
+  "Complete curated association universe verified": false,
+  "Novel candidate shortlist generated": false,
+  "PubMed screening conducted": false,
+  "Reason shortlist not yet generated": "Need a verified ranking source and the complete curated universe including ambiguous and non-associated records. Associated positives alone are insufficient for a novelty exclusion.",
+  "Candidate selection policy": "Use eligible validation drugs and saved validation/discovery rankings. Exclude every curated pair before selection. Freeze shortlist before literature screening."
+}

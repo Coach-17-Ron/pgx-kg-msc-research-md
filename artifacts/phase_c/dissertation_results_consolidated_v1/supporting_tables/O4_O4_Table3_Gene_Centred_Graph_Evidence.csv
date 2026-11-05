@@ -1,0 +1,4 @@
+Case,Gene,Incident edges,ClinPGx|Disease,ClinPGx|Gene,ClinPGx|Variant,Reactome|PathwayReactome,STRING|Gene,STRING|GeneEnsembl
+ketanserin_ABCB1,ATP binding cassette subfamily B member 1,103,90,1.0,4.0,4,3,1
+quinapril_ACE,angiotensin I converting enzyme,55,39,1.0,0.0,1,8,6
+iloperidone_EPM2A,"EPM2A glucan phosphatase, laforin",7,1,0.0,0.0,2,1,3

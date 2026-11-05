@@ -1,0 +1,28 @@
+\begin{tabular}{llllr}
+\toprule
+Source node type & Relation & Target node type & Inferred data source & Directed edges \\
+\midrule
+Chemical & ClinPGx\_Chemical\_to\_Chemical & Chemical & ClinPGx & 31 \\
+Chemical & SSI\_DDI & Chemical & SSI-DDI & 23022 \\
+Chemical & reverse\_ClinPGx\_Chemical\_to\_Chemical & Chemical & ClinPGx & 31 \\
+Chemical & reverse\_SSI\_DDI & Chemical & SSI-DDI & 23022 \\
+Disease & ClinPGx\_Disease\_to\_Disease & Disease & ClinPGx & 11 \\
+Disease & ClinPGx\_Disease\_to\_Gene & Gene & ClinPGx & 3956 \\
+Disease & ClinPGx\_Disease\_to\_Haplotype & Haplotype & ClinPGx & 3089 \\
+Disease & ClinPGx\_Disease\_to\_Variant & Variant & ClinPGx & 4356 \\
+Disease & reverse\_ClinPGx\_Disease\_to\_Disease & Disease & ClinPGx & 11 \\
+Gene & ClinPGx\_Gene\_to\_Gene & Gene & ClinPGx & 1276 \\
+Gene & ClinPGx\_Gene\_to\_Haplotype & Haplotype & ClinPGx & 145 \\
+Gene & ClinPGx\_Gene\_to\_Variant & Variant & ClinPGx & 390 \\
+Gene & Reactome\_membership & Pathway & Reactome & 28733 \\
+Gene & STRING\_functional & Gene & STRING & 26870 \\
+Gene & reverse\_ClinPGx\_Disease\_to\_Gene & Disease & ClinPGx & 3956 \\
+Gene & reverse\_ClinPGx\_Gene\_to\_Gene & Gene & ClinPGx & 1276 \\
+Gene & reverse\_STRING\_functional & Gene & STRING & 26870 \\
+Haplotype & reverse\_ClinPGx\_Disease\_to\_Haplotype & Disease & ClinPGx & 3089 \\
+Haplotype & reverse\_ClinPGx\_Gene\_to\_Haplotype & Gene & ClinPGx & 145 \\
+Pathway & reverse\_Reactome\_membership & Gene & Reactome & 28733 \\
+Variant & reverse\_ClinPGx\_Disease\_to\_Variant & Disease & ClinPGx & 4356 \\
+Variant & reverse\_ClinPGx\_Gene\_to\_Variant & Gene & ClinPGx & 390 \\
+\bottomrule
+\end{tabular}

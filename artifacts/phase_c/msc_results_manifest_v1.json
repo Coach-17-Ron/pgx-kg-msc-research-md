@@ -1,0 +1,59 @@
+{
+  "research_stage": "Final evaluation completed",
+  "evaluation_design": "Five drug-disjoint seeds",
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "models": [
+    "GCN",
+    "GraphSAGE",
+    "HGT",
+    "MLP",
+    "RGAT",
+    "RGCN"
+  ],
+  "candidate_genes_per_drug": 1717,
+  "test_evaluations": 30,
+  "test_labels_used_only_for_final_evaluation": true,
+  "files": {
+    "final_per_seed": {
+      "path": "artifacts/phase_c/final_test_evaluation_v1/per_seed_metrics.csv",
+      "exists": true,
+      "sha256": "41337e2188daa62407de56733c46c8d80613c44f7f2efef31670a3e8e31edd75"
+    },
+    "final_summary": {
+      "path": "artifacts/phase_c/final_test_evaluation_v1/summary_metrics.csv",
+      "exists": true,
+      "sha256": "a07953880547e5a4b2e6e9e408f93ccaad5b5b267a67f5639ff2688daeb70bbc"
+    },
+    "selected_cases": {
+      "path": "artifacts/phase_c/cross_model_cases_seed17_v1.csv",
+      "exists": true,
+      "sha256": "a8a20b7a6c271baad51d963652b3e688cd5305a84de2042c8451dca9d89db4de"
+    },
+    "molecular_explanations": {
+      "path": "artifacts/phase_c/cross_model_case_explanations_v1.csv",
+      "exists": true,
+      "sha256": "05e1412f0831e4d7d7989cb6dd10edc20ecdfebbc73c30bc6aa169cd4e3f89c2"
+    },
+    "graph_explanations": {
+      "path": "artifacts/phase_c/cross_model_graph_explanations_v1.csv",
+      "exists": true,
+      "sha256": "6619f7788816faa7e3cb0ede88caebe3a9a70011cd829a1a621f2f19a70117a0"
+    },
+    "phenotype_evidence": {
+      "path": "artifacts/phase_c/phenotype_evidence_v1.json",
+      "exists": true,
+      "sha256": "16666f9f9f1924ffcd7062599961c7a8c745096ae2cd45bb944123b1fe836bf4"
+    },
+    "literature_overlap": {
+      "path": "artifacts/phase_c/objective4_publication_overlap_v1.csv",
+      "exists": true,
+      "sha256": "216d04f671fa1d8b00323f5eba1ce28e0a1a7e43e1738692aecf9ff63b9daab5"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "cohort": "v5_molecular_features_v1",
+  "n_drugs": 947,
+  "n_structure_groups": 944,
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "target_proportions": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.1
+  },
+  "splitting_unit": "exact canonical molecular structure",
+  "status": "provisional",
+  "warnings": [
+    "Recovered structures require final chemical identity review.",
+    "Splits are grouped but not scaffold-disjoint.",
+    "Drug-disjoint splits alone do not eliminate graph leakage.",
+    "Unknown drug-gene relationships are not explicit negatives.",
+    "Source association labels must remain hidden from validation/test message passing."
+  ]
+}

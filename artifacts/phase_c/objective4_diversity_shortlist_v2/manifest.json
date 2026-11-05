@@ -1,0 +1,12 @@
+{
+  "analysis": "Objective 4 diversity-constrained sensitivity analysis",
+  "source": "artifacts/phase_c/objective4_five_seed_shortlist_v1/O4_All_Seed_Top20_Candidates.csv",
+  "selection_rule": "Six candidates per seed; distinct drugs globally; at most two candidates per gene globally; prioritise top-10 model agreement, RRF and consensus position; deterministic ID tie-break",
+  "candidate_count": 30,
+  "distinct_genes": 21,
+  "distinct_drugs": 30,
+  "curated_pairs_excluded": 6733,
+  "literature_used_for_selection": false,
+  "interpretation": "Exploratory diversity-constrained sensitivity analysis, not a bias-corrected model or independent validation.",
+  "sha256": "455e35fa539f4d5c7d965ea5a83836bf3ccbe76617e9869c745fb8838b3919ac"
+}

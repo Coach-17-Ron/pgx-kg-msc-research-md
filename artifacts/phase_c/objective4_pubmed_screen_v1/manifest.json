@@ -1,0 +1,10 @@
+{
+  "analysis": "Objective 4 PubMed reproducible screening",
+  "shortlist_sha256": "455e35fa539f4d5c7d965ea5a83836bf3ccbe76617e9869c745fb8838b3919ac",
+  "queries_completed": 30,
+  "unique_pmids_retrieved": 126,
+  "candidate_article_records": 130,
+  "retrieval_limit_per_candidate": 15,
+  "evidence_grading": "NOT_YET_PERFORMED",
+  "warning": "A PubMed match is not confirmation of a pharmacogenomic association. No matches do not establish absence of evidence."
+}

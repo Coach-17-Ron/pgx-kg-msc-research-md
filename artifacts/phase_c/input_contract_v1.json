@@ -1,0 +1,82 @@
+{
+  "version": "phase_c_input_contract_v1",
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "fingerprint_bits": 2048,
+  "descriptor_count": 9,
+  "candidate_gene_count": 1717,
+  "supervision_policy": "Keep positive, explicit-negative, ambiguous and unlabelled relationships distinct",
+  "test_supervision_loaded": false,
+  "results": [
+    {
+      "seed": 17,
+      "train_drugs": 757,
+      "validation_drugs": 95,
+      "test_drugs": 95,
+      "train_positives": 3483,
+      "validation_positives": 396,
+      "candidate_genes": 1717,
+      "min_unknown_candidates_per_train_drug": 1632,
+      "directed_edges": 183758,
+      "typed_relations": 156,
+      "status": "PASS"
+    },
+    {
+      "seed": 29,
+      "train_drugs": 756,
+      "validation_drugs": 97,
+      "test_drugs": 94,
+      "train_positives": 3336,
+      "validation_positives": 422,
+      "candidate_genes": 1717,
+      "min_unknown_candidates_per_train_drug": 1636,
+      "directed_edges": 181762,
+      "typed_relations": 158,
+      "status": "PASS"
+    },
+    {
+      "seed": 43,
+      "train_drugs": 757,
+      "validation_drugs": 96,
+      "test_drugs": 94,
+      "train_positives": 3384,
+      "validation_positives": 399,
+      "candidate_genes": 1717,
+      "min_unknown_candidates_per_train_drug": 1636,
+      "directed_edges": 188462,
+      "typed_relations": 150,
+      "status": "PASS"
+    },
+    {
+      "seed": 71,
+      "train_drugs": 758,
+      "validation_drugs": 95,
+      "test_drugs": 94,
+      "train_positives": 3524,
+      "validation_positives": 355,
+      "candidate_genes": 1717,
+      "min_unknown_candidates_per_train_drug": 1632,
+      "directed_edges": 184988,
+      "typed_relations": 154,
+      "status": "PASS"
+    },
+    {
+      "seed": 101,
+      "train_drugs": 757,
+      "validation_drugs": 95,
+      "test_drugs": 95,
+      "train_positives": 3380,
+      "validation_positives": 461,
+      "candidate_genes": 1717,
+      "min_unknown_candidates_per_train_drug": 1632,
+      "directed_edges": 182942,
+      "typed_relations": 140,
+      "status": "PASS"
+    }
+  ]
+}

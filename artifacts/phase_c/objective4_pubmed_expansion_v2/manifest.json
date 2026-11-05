@@ -1,0 +1,13 @@
+{
+  "analysis": "Objective 4 targeted PubMed expansion",
+  "run_utc": "2026-11-04T23:39:07.671879+00:00",
+  "original_candidate_count": 30,
+  "expansion_searches": 16,
+  "additional_candidate_publication_records": 211,
+  "combined_candidate_publication_records": 341,
+  "combined_unique_pmids": 317,
+  "original_publication_records": 130,
+  "candidate_selection_changed": false,
+  "evidence_grading_completed": false,
+  "note": "Alias searches may retrieve false positives. Missing abstracts require full-text screening. Unretrieved results remain unassessed. Evidence grades must be assigned manually."
+}

@@ -1,0 +1,6 @@
+seed,train_positive_pairs,pairs_with_two_hop_clinpgx_paths,pairs_with_variant_paths,pairs_with_haplotype_paths,pairs_with_disease_paths
+17,3483,391,219,207,0
+29,3336,357,198,192,0
+43,3384,369,209,193,0
+71,3524,369,202,193,0
+101,3380,382,210,204,0

@@ -1,0 +1,14 @@
+{
+  "candidate_matches": 562,
+  "identity_status_counts": {
+    "drugbank_id_confirmed": 507,
+    "no_drugbank_crossref": 52,
+    "drugbank_id_conflict": 3
+  },
+  "undocumented_type_rows": 1055,
+  "undocumented_type_counts": {
+    "0": 1055
+  },
+  "source_unique_types": 86,
+  "documented_types": 86
+}

@@ -1,0 +1,4 @@
+drug,gene,gene_key,literature_pmid,incident_clinpgx_edges,edges_containing_pmid,publication_overlap_detected
+Ketanserin,ABCB1,Gene:PA267,24084745,95,0,False
+Quinapril,ACE,Gene:PA139,15526248,40,0,False
+Iloperidone,EPM2A,Gene:PA27832,27092952,1,1,True

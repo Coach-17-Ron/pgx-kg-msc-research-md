@@ -1,0 +1,38 @@
+{
+  "seed": 17,
+  "model": "RGCN full graph",
+  "analysis": "post-training input-group perturbation",
+  "metrics": {
+    "original": {
+      "MRR": 0.3874601223175109,
+      "Hits@1": 0.2631578947368421,
+      "Hits@5": 0.5473684210526316,
+      "Hits@10": 0.6631578947368421,
+      "Recall@10": 0.4539454697349434,
+      "evaluated_drugs": 95.0,
+      "total_drugs": 95.0,
+      "positive_pairs": 396.0
+    },
+    "no_fingerprints": {
+      "MRR": 0.19800597027805908,
+      "Hits@1": 0.11578947368421053,
+      "Hits@5": 0.2631578947368421,
+      "Hits@10": 0.3473684210526316,
+      "Recall@10": 0.21200615174299386,
+      "evaluated_drugs": 95.0,
+      "total_drugs": 95.0,
+      "positive_pairs": 396.0
+    },
+    "no_descriptors": {
+      "MRR": 0.35756233297595164,
+      "Hits@1": 0.25263157894736843,
+      "Hits@5": 0.4842105263157895,
+      "Hits@10": 0.6,
+      "Recall@10": 0.39617357788410423,
+      "evaluated_drugs": 95.0,
+      "total_drugs": 95.0,
+      "positive_pairs": 396.0
+    }
+  },
+  "test_labels_accessed": false
+}

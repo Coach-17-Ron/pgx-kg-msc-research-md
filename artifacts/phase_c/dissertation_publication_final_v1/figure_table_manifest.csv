@@ -1,0 +1,58 @@
+Output,Source,Scope
+Figure_4_01_KG_Overview.png,Generated from source tables,Five graph views; node composition shown for seed 17
+Figure_4_01_KG_Overview.pdf,Generated from source tables,Five graph views; node composition shown for seed 17
+Figure_4_01_KG_Overview.svg,Generated from source tables,Five graph views; node composition shown for seed 17
+Figure_4_02_Relation_Heatmap.png,Generated from source tables,All five drug-disjoint graph views
+Figure_4_02_Relation_Heatmap.pdf,Generated from source tables,All five drug-disjoint graph views
+Figure_4_02_Relation_Heatmap.svg,Generated from source tables,All five drug-disjoint graph views
+Figure_4_03_Validation_Test_MRR.png,Generated from source tables,Five-seed aggregated validation and held-out test MRR
+Figure_4_03_Validation_Test_MRR.pdf,Generated from source tables,Five-seed aggregated validation and held-out test MRR
+Figure_4_03_Validation_Test_MRR.svg,Generated from source tables,Five-seed aggregated validation and held-out test MRR
+Figure_4_04A_MRR_Hits1_Hits5.png,Generated from source tables,Held-out test mean ± SD over five seeds
+Figure_4_04A_MRR_Hits1_Hits5.pdf,Generated from source tables,Held-out test mean ± SD over five seeds
+Figure_4_04A_MRR_Hits1_Hits5.svg,Generated from source tables,Held-out test mean ± SD over five seeds
+Figure_4_04B_Top10_and_Seed_Variation.png,Generated from source tables,Held-out test mean ± SD and per-seed MRR
+Figure_4_04B_Top10_and_Seed_Variation.pdf,Generated from source tables,Held-out test mean ± SD and per-seed MRR
+Figure_4_04B_Top10_and_Seed_Variation.svg,Generated from source tables,Held-out test mean ± SD and per-seed MRR
+Figure_4_05_Graph_Contribution.png,artifacts/phase_c/objective3_final_evidence_v1/figures/O3_Graph_vs_No_Graph_Five_Seeds.png,Five seeds; validation; full minus no-graph
+Figure_4_05_Graph_Contribution.pdf,artifacts/phase_c/objective3_final_evidence_v1/figures/O3_Graph_vs_No_Graph_Five_Seeds.pdf,Five seeds; validation; full minus no-graph
+Figure_4_05_Graph_Contribution.svg,artifacts/phase_c/objective3_final_evidence_v1/figures/O3_Graph_vs_No_Graph_Five_Seeds.svg,Five seeds; validation; full minus no-graph
+Figure_4_06_RGCN_Source_Ablations.png,artifacts/phase_c/publication_panels_v3/figures/O3_RGCN_Source_Ablations.png,Five seeds; validation; source ablations
+Figure_4_06_RGCN_Source_Ablations.pdf,artifacts/phase_c/publication_panels_v3/figures/O3_RGCN_Source_Ablations.pdf,Five seeds; validation; source ablations
+Figure_4_06_RGCN_Source_Ablations.svg,artifacts/phase_c/publication_panels_v3/figures/O3_RGCN_Source_Ablations.svg,Five seeds; validation; source ablations
+Figure_4_07_Associated_Only_ClinPGx.png,artifacts/phase_c/objective3_final_evidence_v1/figures/O3_RGCN_Associated_Only_Five_Seeds.png,Five-seed validation evidence-filtering comparison
+Figure_4_07_Associated_Only_ClinPGx.pdf,artifacts/phase_c/objective3_final_evidence_v1/figures/O3_RGCN_Associated_Only_Five_Seeds.pdf,Five-seed validation evidence-filtering comparison
+Figure_4_07_Associated_Only_ClinPGx.svg,artifacts/phase_c/objective3_final_evidence_v1/figures/O3_RGCN_Associated_Only_Five_Seeds.svg,Five-seed validation evidence-filtering comparison
+Figure_4_08_Molecular_Reliance_Seed17.png,artifacts/phase_c/objective3_final_evidence_v1/figures/O3_RGCN_Molecular_Reliance_Seed17.png,Seed 17; post-training input-group perturbation
+Figure_4_08_Molecular_Reliance_Seed17.pdf,artifacts/phase_c/objective3_final_evidence_v1/figures/O3_RGCN_Molecular_Reliance_Seed17.pdf,Seed 17; post-training input-group perturbation
+Figure_4_08_Molecular_Reliance_Seed17.svg,artifacts/phase_c/objective3_final_evidence_v1/figures/O3_RGCN_Molecular_Reliance_Seed17.svg,Seed 17; post-training input-group perturbation
+Figure_4_09_Gene_Centred_Context.png,Generated from source tables,"Three selected cases; graph evidence, not independent validation"
+Figure_4_09_Gene_Centred_Context.pdf,Generated from source tables,"Three selected cases; graph evidence, not independent validation"
+Figure_4_09_Gene_Centred_Context.svg,Generated from source tables,"Three selected cases; graph evidence, not independent validation"
+Table_O4_Biological_Evidence_Assessment.csv,Source-derived,Supporting table
+Appendix_A_Molecular_Case_Studies_Seed17.png,artifacts/phase_c/publication_panels_v3/figures/O3_Molecular_Case_Studies_Seed17.png,Three selected validation case studies; seed 17
+Appendix_A_Molecular_Case_Studies_Seed17.pdf,artifacts/phase_c/publication_panels_v3/figures/O3_Molecular_Case_Studies_Seed17.pdf,Three selected validation case studies; seed 17
+Appendix_A_Molecular_Case_Studies_Seed17.svg,artifacts/phase_c/publication_panels_v3/figures/O3_Molecular_Case_Studies_Seed17.svg,Three selected validation case studies; seed 17
+Appendix_B_Publication_Overlap.png,artifacts/phase_c/publication_panels_v3/figures/O4_Publication_Overlap_Audit.png,Selected PMID overlap audit; not independent validation
+Appendix_B_Publication_Overlap.pdf,artifacts/phase_c/publication_panels_v3/figures/O4_Publication_Overlap_Audit.pdf,Selected PMID overlap audit; not independent validation
+Appendix_B_Publication_Overlap.svg,artifacts/phase_c/publication_panels_v3/figures/O4_Publication_Overlap_Audit.svg,Selected PMID overlap audit; not independent validation
+O1_O1_Node_Counts_By_Seed.csv,artifacts/phase_c/objective1_4_evidence_v1/tables/O1_Node_Counts_By_Seed.csv,Original supporting table
+O1_O1_Complete_Relation_Inventory.csv,artifacts/phase_c/objective1_4_evidence_v1/tables/O1_Complete_Relation_Inventory.csv,Original supporting table
+O1_O1_Relation_Counts_Across_Five_Views.csv,artifacts/phase_c/objective1_4_evidence_v1/tables/O1_Relation_Counts_Across_Five_Views.csv,Original supporting table
+O1_O1_Graph_Statistics_Verified.csv,artifacts/phase_c/objective1_4_evidence_v1/tables/O1_Graph_Statistics_Verified.csv,Original supporting table
+O2_O2_Table5_Validation_Test_Comparison.csv,artifacts/phase_c/dissertation_outputs_final_v1/tables/O2_Table5_Validation_Test_Comparison.csv,Original supporting table
+O3_Graph_Effect_Five_Seeds.csv,artifacts/phase_c/objective3_final_evidence_v1/tables/Graph_Effect_Five_Seeds.csv,Original supporting table
+O3_Graph_Effect_Mean_SD.csv,artifacts/phase_c/objective3_final_evidence_v1/tables/Graph_Effect_Mean_SD.csv,Original supporting table
+O3_RGCN_Associated_Only_Per_Seed.csv,artifacts/phase_c/objective3_final_evidence_v1/tables/RGCN_Associated_Only_Per_Seed.csv,Original supporting table
+O3_RGCN_Associated_Only_Summary.csv,artifacts/phase_c/objective3_final_evidence_v1/tables/RGCN_Associated_Only_Summary.csv,Original supporting table
+O3_RGCN_Molecular_Reliance_Source_Verified.csv,artifacts/phase_c/objective3_final_evidence_v1/tables/RGCN_Molecular_Reliance_Source_Verified.csv,Original supporting table
+O3_O3_RGCN_Source_Ablation_Per_Seed.csv,artifacts/phase_c/panel_figures_v1/tables/O3_RGCN_Source_Ablation_Per_Seed.csv,Original supporting table
+O3_O3_Molecular_Perturbations_Seed17_Cases.csv,artifacts/phase_c/panel_figures_v1/tables/O3_Molecular_Perturbations_Seed17_Cases.csv,Original supporting table
+O4_O4_Original_Publication_Overlap.csv,artifacts/phase_c/objective1_4_evidence_v1/tables/O4_Original_Publication_Overlap.csv,Original supporting table
+O4_O4_Original_Gene_Centred_Evidence.csv,artifacts/phase_c/objective1_4_evidence_v1/tables/O4_Original_Gene_Centred_Evidence.csv,Original supporting table
+O4_O4_Evidence_Counts_By_Source.csv,artifacts/phase_c/objective1_4_evidence_v1/tables/O4_Evidence_Counts_By_Source.csv,Original supporting table
+O4_O4_Original_Phenotype_Evidence_Records.csv,artifacts/phase_c/objective1_4_evidence_v1/tables/O4_Original_Phenotype_Evidence_Records.csv,Original supporting table
+Table_O2_Heldout_Per_Seed.csv,Source-derived,Supporting table
+Table_O2_Five_Metric_Performance.csv,Source-derived,Supporting table
+Table_O2_Numeric_Performance_Mean_SD.csv,Source-derived,Supporting table
+Table_O2_Validation_Test_MRR.csv,Source-derived,Supporting table

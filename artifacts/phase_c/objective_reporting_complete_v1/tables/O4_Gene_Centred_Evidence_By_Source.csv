@@ -1,0 +1,16 @@
+Case,Source,Neighbour node type,Incident edges
+ketanserin_ABCB1,ClinPGx,Disease,90
+ketanserin_ABCB1,ClinPGx,Gene,1
+ketanserin_ABCB1,ClinPGx,Variant,4
+ketanserin_ABCB1,Reactome,PathwayReactome,4
+ketanserin_ABCB1,STRING,Gene,3
+ketanserin_ABCB1,STRING,GeneEnsembl,1
+quinapril_ACE,ClinPGx,Disease,39
+quinapril_ACE,ClinPGx,Gene,1
+quinapril_ACE,Reactome,PathwayReactome,1
+quinapril_ACE,STRING,Gene,8
+quinapril_ACE,STRING,GeneEnsembl,6
+iloperidone_EPM2A,ClinPGx,Disease,1
+iloperidone_EPM2A,Reactome,PathwayReactome,2
+iloperidone_EPM2A,STRING,Gene,1
+iloperidone_EPM2A,STRING,GeneEnsembl,3

@@ -1,0 +1,23 @@
+Typed relation,17,29,43,71,101
+Chemical | ClinPGx_Chemical_to_Chemical | Chemical,31,29,28,38,33
+Chemical | SSI_DDI | Chemical,23022,22026,25377,23630,22612
+Chemical | reverse_ClinPGx_Chemical_to_Chemical | Chemical,31,29,28,38,33
+Chemical | reverse_SSI_DDI | Chemical,23022,22026,25377,23630,22612
+Disease | ClinPGx_Disease_to_Disease | Disease,11,11,11,11,11
+Disease | ClinPGx_Disease_to_Gene | Gene,3956,3956,3956,3956,3956
+Disease | ClinPGx_Disease_to_Haplotype | Haplotype,3089,3089,3089,3089,3089
+Disease | ClinPGx_Disease_to_Variant | Variant,4356,4356,4356,4356,4356
+Disease | reverse_ClinPGx_Disease_to_Disease | Disease,11,11,11,11,11
+Gene | ClinPGx_Gene_to_Gene | Gene,1276,1276,1276,1276,1276
+Gene | ClinPGx_Gene_to_Haplotype | Haplotype,145,145,145,145,145
+Gene | ClinPGx_Gene_to_Variant | Variant,390,390,390,390,390
+Gene | Reactome_membership | Pathway,28733,28733,28733,28733,28733
+Gene | STRING_functional | Gene,26870,26870,26870,26870,26870
+Gene | reverse_ClinPGx_Disease_to_Gene | Disease,3956,3956,3956,3956,3956
+Gene | reverse_ClinPGx_Gene_to_Gene | Gene,1276,1276,1276,1276,1276
+Gene | reverse_STRING_functional | Gene,26870,26870,26870,26870,26870
+Haplotype | reverse_ClinPGx_Disease_to_Haplotype | Disease,3089,3089,3089,3089,3089
+Haplotype | reverse_ClinPGx_Gene_to_Haplotype | Gene,145,145,145,145,145
+Pathway | reverse_Reactome_membership | Gene,28733,28733,28733,28733,28733
+Variant | reverse_ClinPGx_Disease_to_Variant | Disease,4356,4356,4356,4356,4356
+Variant | reverse_ClinPGx_Gene_to_Variant | Gene,390,390,390,390,390

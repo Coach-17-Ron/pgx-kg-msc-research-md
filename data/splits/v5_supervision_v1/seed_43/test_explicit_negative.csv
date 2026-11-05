@@ -1,0 +1,23 @@
+pair_id,drug_id,gene_id,association,source_record_count,drug_node,gene_node,partition
+8e12606a5514b9a246cf,PA128406956,PA130,not associated,2,Chemical:PA128406956,Gene:PA130,test
+e54e4cc2613447871d75,PA128406956,PA183,not associated,2,Chemical:PA128406956,Gene:PA183,test
+e131dc0da4b487166dab,PA128406956,PA352,not associated,2,Chemical:PA128406956,Gene:PA352,test
+b719034e41e118e50981,PA128406956,PA37784,not associated,2,Chemical:PA128406956,Gene:PA37784,test
+2ee36c5d90a225cb8fbb,PA128406956,PA420,not associated,2,Chemical:PA128406956,Gene:PA420,test
+58070946d8494e481d22,PA162372878,PA31745,not associated,2,Chemical:PA162372878,Gene:PA31745,test
+367391786029497c18be,PA166152940,PA124,not associated,2,Chemical:PA166152940,Gene:PA124,test
+2b844eeb58e8fb196ba6,PA166153171,PA134963132,not associated,2,Chemical:PA166153171,Gene:PA134963132,test
+51752dbf74e352d3defe,PA449061,PA139,not associated,2,Chemical:PA449061,Gene:PA139,test
+34ff0189f57e1ffd0ff8,PA449273,PA134926902,not associated,2,Chemical:PA449273,Gene:PA134926902,test
+3adeea3144d9861298a9,PA449383,PA182,not associated,2,Chemical:PA449383,Gene:PA182,test
+8e3ec0961c02e6ee655d,PA449383,PA183,not associated,2,Chemical:PA449383,Gene:PA183,test
+caea8d68f2ca560182dd,PA450196,PA35066,not associated,2,Chemical:PA450196,Gene:PA35066,test
+972ef7782530a746b3a7,PA450401,PA27093,not associated,2,Chemical:PA450401,Gene:PA27093,test
+3eda50ae1edd2a298773,PA450649,PA139,not associated,2,Chemical:PA450649,Gene:PA139,test
+29626b8b3b7cd26b3ce6,PA451145,PA29549,not associated,2,Chemical:PA451145,Gene:PA29549,test
+0bf73fc0c561e7734997,PA451182,PA129,not associated,2,Chemical:PA451182,Gene:PA129,test
+6963116686af3e5cc56a,PA451182,PA35066,not associated,2,Chemical:PA451182,Gene:PA35066,test
+96f89fd46a3596951845,PA451182,PA35068,not associated,2,Chemical:PA451182,Gene:PA35068,test
+8f15d3c8f0c8997e2d73,PA451241,PA420,not associated,2,Chemical:PA451241,Gene:PA420,test
+036f89b7ce3c9e6aa17d,PA451255,PA30455,not associated,2,Chemical:PA451255,Gene:PA30455,test
+573a17d550db8500dd98,PA451877,PA183,not associated,2,Chemical:PA451877,Gene:PA183,test

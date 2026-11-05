@@ -1,0 +1,115 @@
+entity_type,entity_id,names,endpoint_records,association_states,evidence_types,connected_entity_types,review_flag
+Variant,PA166157959,G6PD deficiency,116,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157927,CYP2D6 poor metabolizer,60,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157931,DPYD deficiency,24,ambiguous | associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157938,CYP2C19 poor metabolizer,20,associated | not associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157932,CYP2C9 poor metabolizer,14,associated | not associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157948,NAT2 slow acetylator,12,ambiguous | associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166252941,rs155333,12,associated,MultilinkAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166252981,rs6465938,12,associated,MultilinkAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166157904,TPMT poor metabolizer,10,associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166200741,rs60910145,10,not associated,MultilinkAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166200761,rs73885319,10,not associated,MultilinkAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166200762,rs71785313,10,not associated,MultilinkAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166157958,DPYD poor metabolizer,8,associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166337441,rs2229300,8,associated,VariantAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166157902,CYB5R3 deficiency,6,associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157953,CYP2D6 poor metabolizers and intermediate metabolizers,6,not associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157954,CYP1A2 high activity,6,associated,VariantAnnotation,Chemical | Disease,needs_manual_review
+Variant,PA166337421,rs2228224,6,associated,VariantAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166394241,rs59569490,6,associated,VariantAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166157895,CYP2D6 poor metabolizers,4,associated,VariantAnnotation,Chemical,possible_functional_phenotype
+Variant,PA166157901,CYP2C19 poor metabolizers and intermediate metabolizers,4,associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157913,CYP2C19 intermediate metabolizer,4,associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157923,EPHX1 poor metabolizer,4,associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157939,CYP3A5 deficiency,4,not associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157942,CYP2C19 ultrarapid metabolizer,4,associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157960,CYP2C19 poor metabolizer and intermediate metabolizer genotypes,4,associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166157966,CYP1A2 low activity,4,associated,VariantAnnotation,Chemical | Disease,needs_manual_review
+Variant,PA166161134,CYP2D6 normal metabolizer and ultrarapid metabolizer,4,associated,VariantAnnotation,Chemical | Disease,possible_functional_phenotype
+Variant,PA166161831,TPMT intermediate activity,4,associated,VariantAnnotation,Chemical | Disease,needs_manual_review
+Variant,PA166161835,CYP2C19 extensive metabolizer,4,associated,VariantAnnotation,Chemical | Disease,needs_manual_review
+Variant,PA166161836,TPMT low activity,4,associated,VariantAnnotation,Chemical,needs_manual_review
+Variant,PA166176886,rs116692768,4,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166176887,rs76191705,4,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166328661,rs1154831,4,associated,VariantAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166350825,rs1282926098,4,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350830,rs373442191,4,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350832,rs1969136524,4,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350842,rs142421637,4,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350843,rs752695347,4,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350862,rs553968231,4,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350903,rs773494867,4,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350922,rs1969376664,4,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166396181,rs1009122956,4,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166396182,rs1621378,4,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166396241,rs199654337,4,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166396244,rs61555831,4,not associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166412241,rs10916819,4,associated,VariantAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166412243,rs17103168,4,associated,VariantAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166412244,rs2396243,4,associated,VariantAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166412262,rs5841,4,associated,VariantAnnotation,Chemical | Disease,rsid_sequence_variant
+Variant,PA166155419,rs4803418,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166157896,CYP2D6 extensive metabolizer genotype,2,associated,VariantAnnotation,Chemical,needs_manual_review
+Variant,PA166157897,CYP2C19 poor metabolizers,2,associated,VariantAnnotation,Chemical,possible_functional_phenotype
+Variant,PA166157911,NAT2 deficiency,2,associated,VariantAnnotation,Disease,possible_functional_phenotype
+Variant,PA166157917,CYP2D6 intermediate metabolizer,2,associated,VariantAnnotation,Chemical,possible_functional_phenotype
+Variant,PA166157951,BCHE deficiency,2,associated,VariantAnnotation,Chemical,possible_functional_phenotype
+Variant,PA166161055,rs137852330,2,associated,VariantAnnotation,Disease,rsid_sequence_variant
+Variant,PA166161136,rs6941263,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166161137,rs113878252,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166161138,rs6065221,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166161875,rs11541076,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166162701,rs121908745,2,not associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166180454,rs533586,2,not associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166181038,rs168201,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166182152,rs7195994,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166184290,rs7824175,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166184291,rs10504151,2,not associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166184292,rs7836120,2,not associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166184294,rs1365098,2,not associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166184845,rs9891146,2,associated,MultilinkAnnotation,Disease,rsid_sequence_variant
+Variant,PA166184846,rs17552189,2,associated,MultilinkAnnotation,Disease,rsid_sequence_variant
+Variant,PA166184847,rs2381356,2,associated,MultilinkAnnotation,Disease,rsid_sequence_variant
+Variant,PA166184886,rs4001926,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166184887,rs7247903,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166186234,rs3132297,2,not associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166186235,rs3818740,2,not associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166186236,rs6902771,2,not associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166197641,rs34066662,2,associated,MultilinkAnnotation,Disease,rsid_sequence_variant
+Variant,PA166197642,rs58801820,2,associated,MultilinkAnnotation,Disease,rsid_sequence_variant
+Variant,PA166197643,rs75168521,2,associated,MultilinkAnnotation,Disease,rsid_sequence_variant
+Variant,PA166197644,rs78886294,2,associated,MultilinkAnnotation,Disease,rsid_sequence_variant
+Variant,PA166197645,rs1890881,2,associated,MultilinkAnnotation,Disease,rsid_sequence_variant
+Variant,PA166197646,rs74611272,2,associated,MultilinkAnnotation,Disease,rsid_sequence_variant
+Variant,PA166197661,rs34214870,2,associated,MultilinkAnnotation,Disease,rsid_sequence_variant
+Variant,PA166197841,rs7821592,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166197842,rs1577857,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166197843,rs77804065,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166197844,rs2291317,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166197845,rs7931459,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166197846,rs61667602,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166197861,rs1360983,2,associated,MultilinkAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166334141,rs777924668,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166334144,rs527454384,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166334146,rs777140014,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166334161,rs746398875,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166334162,rs762765702,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166334163,rs774212320,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166336961,rs4294451,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166339141,rs137852517,2,associated,VariantAnnotation,Disease,rsid_sequence_variant
+Variant,PA166350621,rs1968919352,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350821,rs141666881,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350823,rs750671397,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350826,rs1969255598,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350828,rs1248477767,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350901,rs772413158,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166350925,rs138264188,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166353341,rs11140490,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166366421,rs397508166,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166403561,rs1466428833,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166410301,rs1361528097,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166410323,rs1431015009,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166410325,rs1393133490,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166410361,rs1230912765,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant
+Variant,PA166410382,rs1058171,2,associated,VariantAnnotation,Chemical,rsid_sequence_variant

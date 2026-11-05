@@ -1,0 +1,4777 @@
+{
+  "audit": "phase_c14_provenance_code_inventory_v1",
+  "created_utc": "2026-11-01T20:34:27.196047+00:00",
+  "repository_root": "/users/kmolepo/PGX_KG_V2",
+  "files_scanned": 175,
+  "files_with_matches": 157,
+  "test_labels_loaded": false,
+  "scope": "Source-code text search only",
+  "files": [
+    {
+      "file": "scripts/graph/build_clinpgx_string_graph.py",
+      "line_count": 228,
+      "matches": {
+        "clinpgx_source": [
+          7,
+          9,
+          72,
+          111,
+          116,
+          188,
+          221,
+          225
+        ],
+        "provenance": [
+          70,
+          80,
+          85,
+          89,
+          111,
+          137,
+          208,
+          209,
+          221,
+          222
+        ],
+        "target_labels": [
+          92,
+          139,
+          168
+        ],
+        "masking": [
+          208,
+          209
+        ],
+        "split_logic": [
+          209
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 8,
+        "provenance": 10,
+        "target_labels": 3,
+        "masking": 2,
+        "split_logic": 1
+      },
+      "priority_score": 98
+    },
+    {
+      "file": "scripts/features/recover_smiles_from_drugbank.py",
+      "line_count": 270,
+      "matches": {
+        "clinpgx_source": [
+          17,
+          145,
+          163,
+          190,
+          203,
+          217,
+          270
+        ],
+        "target_labels": [
+          17
+        ],
+        "provenance": [
+          41,
+          145,
+          149,
+          189,
+          200,
+          203,
+          206,
+          210
+        ],
+        "masking": [
+          198,
+          205,
+          206,
+          209,
+          210,
+          214,
+          215
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 7,
+        "target_labels": 1,
+        "provenance": 8,
+        "masking": 7
+      },
+      "priority_score": 92
+    },
+    {
+      "file": "scripts/phase_c/data_v1.py",
+      "line_count": 233,
+      "matches": {
+        "target_labels": [
+          21,
+          70,
+          72,
+          81,
+          82,
+          171,
+          188,
+          203,
+          204,
+          209,
+          223
+        ],
+        "masking": [
+          23,
+          225
+        ],
+        "split_logic": [
+          24,
+          25,
+          26,
+          226,
+          227,
+          228
+        ],
+        "graph_construction": [
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 11,
+        "masking": 2,
+        "split_logic": 6,
+        "graph_construction": 1
+      },
+      "priority_score": 90
+    },
+    {
+      "file": "scripts/splits/remove_target_edges_v1.py",
+      "line_count": 119,
+      "matches": {
+        "masking": [
+          6,
+          57,
+          80,
+          93,
+          117
+        ],
+        "clinpgx_source": [
+          7,
+          53,
+          60,
+          65,
+          93,
+          95,
+          97
+        ],
+        "target_labels": [
+          37,
+          54,
+          93,
+          95,
+          99
+        ],
+        "split_logic": [
+          99
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "masking": 5,
+        "clinpgx_source": 7,
+        "target_labels": 5,
+        "split_logic": 1,
+        "provenance": 1
+      },
+      "priority_score": 88
+    },
+    {
+      "file": "scripts/graph/build_clinpgx_graph.py",
+      "line_count": 285,
+      "matches": {
+        "clinpgx_source": [
+          7,
+          8,
+          85,
+          215,
+          252,
+          285
+        ],
+        "provenance": [
+          28,
+          53,
+          61,
+          73,
+          130,
+          142,
+          143,
+          146,
+          161,
+          203,
+          217,
+          260,
+          273,
+          285
+        ],
+        "target_labels": [
+          188,
+          206,
+          239,
+          263
+        ],
+        "masking": [
+          275
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 6,
+        "provenance": 14,
+        "target_labels": 4,
+        "masking": 1
+      },
+      "priority_score": 84
+    },
+    {
+      "file": "scripts/phase_c/audit_model_inputs_v1.py",
+      "line_count": 343,
+      "matches": {
+        "target_labels": [
+          59,
+          67,
+          68,
+          160,
+          201,
+          202,
+          205,
+          259,
+          260,
+          265,
+          297,
+          298,
+          299,
+          312,
+          333,
+          337
+        ],
+        "graph_construction": [
+          63,
+          275,
+          276,
+          304,
+          314
+        ],
+        "masking": [
+          143
+        ],
+        "split_logic": [
+          294,
+          295,
+          296,
+          301
+        ]
+      },
+      "category_counts": {
+        "target_labels": 16,
+        "graph_construction": 5,
+        "masking": 1,
+        "split_logic": 4
+      },
+      "priority_score": 84
+    },
+    {
+      "file": "scripts/splits/build_v5_masked_graphs.py",
+      "line_count": 156,
+      "matches": {
+        "clinpgx_source": [
+          7
+        ],
+        "masking": [
+          52,
+          66,
+          70,
+          71,
+          72,
+          75,
+          76,
+          78,
+          79,
+          81,
+          91,
+          103,
+          111,
+          114,
+          116,
+          120,
+          136,
+          147,
+          154
+        ],
+        "provenance": [
+          92
+        ],
+        "split_logic": [
+          102,
+          104,
+          107,
+          133,
+          134,
+          135
+        ],
+        "target_labels": [
+          118
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 1,
+        "masking": 19,
+        "provenance": 1,
+        "split_logic": 6,
+        "target_labels": 1
+      },
+      "priority_score": 83
+    },
+    {
+      "file": "scripts/features/recover_smiles_pubchem.py",
+      "line_count": 329,
+      "matches": {
+        "provenance": [
+          24,
+          126,
+          150,
+          154,
+          250,
+          253,
+          259,
+          262,
+          266
+        ],
+        "clinpgx_source": [
+          154,
+          223,
+          248
+        ],
+        "masking": [
+          250,
+          252,
+          253,
+          256,
+          257,
+          258,
+          259,
+          261,
+          262,
+          265,
+          266
+        ]
+      },
+      "category_counts": {
+        "provenance": 9,
+        "clinpgx_source": 3,
+        "masking": 11
+      },
+      "priority_score": 82
+    },
+    {
+      "file": "scripts/phase_c/train_rgcn_source_ablation_v1.py",
+      "line_count": 391,
+      "matches": {
+        "graph_construction": [
+          45,
+          57,
+          120,
+          124,
+          141,
+          150,
+          151,
+          164,
+          170,
+          172,
+          173,
+          174,
+          176,
+          186,
+          187,
+          244,
+          282,
+          311,
+          337
+        ],
+        "clinpgx_source": [
+          88
+        ],
+        "masking": [
+          176,
+          181,
+          192
+        ],
+        "target_labels": [
+          204,
+          205,
+          206
+        ],
+        "split_logic": [
+          208,
+          247,
+          309,
+          315
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 19,
+        "clinpgx_source": 1,
+        "masking": 3,
+        "target_labels": 3,
+        "split_logic": 4
+      },
+      "priority_score": 72
+    },
+    {
+      "file": "scripts/harmonisation/build_drug_gene_labels.py",
+      "line_count": 177,
+      "matches": {
+        "clinpgx_source": [
+          7,
+          8,
+          144,
+          177
+        ],
+        "provenance": [
+          23,
+          37,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45,
+          47,
+          48,
+          49,
+          52,
+          53,
+          56,
+          57,
+          60,
+          64,
+          80,
+          83,
+          108,
+          113,
+          124,
+          126,
+          130,
+          134,
+          152,
+          154,
+          157,
+          168,
+          171,
+          175
+        ],
+        "target_labels": [
+          123,
+          124,
+          151,
+          160
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 4,
+        "provenance": 31,
+        "target_labels": 4
+      },
+      "priority_score": 70
+    },
+    {
+      "file": "scripts/phase_c/audit_rgcn_sources_v1.py",
+      "line_count": 208,
+      "matches": {
+        "graph_construction": [
+          30,
+          50,
+          60,
+          61,
+          131,
+          137,
+          144,
+          151,
+          153,
+          154
+        ],
+        "masking": [
+          67
+        ],
+        "target_labels": [
+          88
+        ],
+        "split_logic": [
+          89,
+          126,
+          158,
+          165
+        ],
+        "provenance": [
+          93
+        ],
+        "clinpgx_source": [
+          101,
+          102,
+          117
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 10,
+        "masking": 1,
+        "target_labels": 1,
+        "split_logic": 4,
+        "provenance": 1,
+        "clinpgx_source": 3
+      },
+      "priority_score": 67
+    },
+    {
+      "file": "scripts/phase_c/train_molecular_reference_init1_v1.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          103,
+          104,
+          113,
+          114,
+          258
+        ],
+        "split_logic": [
+          107,
+          117,
+          129,
+          144,
+          145,
+          168,
+          205,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 5,
+        "split_logic": 8
+      },
+      "priority_score": 65
+    },
+    {
+      "file": "scripts/phase_c/train_molecular_reference_v1.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          103,
+          104,
+          113,
+          114,
+          258
+        ],
+        "split_logic": [
+          107,
+          117,
+          129,
+          144,
+          145,
+          168,
+          205,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 5,
+        "split_logic": 8
+      },
+      "priority_score": 65
+    },
+    {
+      "file": "scripts/graph/assemble_reactome_graph.py",
+      "line_count": 243,
+      "matches": {
+        "clinpgx_source": [
+          8,
+          10,
+          196,
+          231
+        ],
+        "provenance": [
+          31,
+          33,
+          79,
+          97,
+          104,
+          108,
+          116,
+          117,
+          127,
+          129,
+          132,
+          139,
+          220,
+          222
+        ],
+        "target_labels": [
+          111
+        ],
+        "split_logic": [
+          221
+        ],
+        "masking": [
+          221
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 4,
+        "provenance": 14,
+        "target_labels": 1,
+        "split_logic": 1,
+        "masking": 1
+      },
+      "priority_score": 64
+    },
+    {
+      "file": "scripts/splits/build_v5_supervision.py",
+      "line_count": 176,
+      "matches": {
+        "clinpgx_source": [
+          6,
+          7,
+          42,
+          158
+        ],
+        "target_labels": [
+          9,
+          15,
+          141,
+          146,
+          163,
+          173,
+          176
+        ],
+        "masking": [
+          164
+        ],
+        "provenance": [
+          164
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 4,
+        "target_labels": 7,
+        "masking": 1,
+        "provenance": 1
+      },
+      "priority_score": 62
+    },
+    {
+      "file": "scripts/audits/audit_clinpgx.py",
+      "line_count": 213,
+      "matches": {
+        "clinpgx_source": [
+          5,
+          149,
+          151,
+          182
+        ],
+        "provenance": [
+          56,
+          58,
+          59,
+          65,
+          66,
+          140
+        ],
+        "masking": [
+          70,
+          82
+        ],
+        "target_labels": [
+          140,
+          141,
+          143
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 4,
+        "provenance": 6,
+        "masking": 2,
+        "target_labels": 3
+      },
+      "priority_score": 61
+    },
+    {
+      "file": "scripts/phase_c/train_string_gnn_v1.py",
+      "line_count": 367,
+      "matches": {
+        "graph_construction": [
+          61,
+          65,
+          70,
+          73,
+          131,
+          134,
+          135,
+          142,
+          146,
+          206,
+          251,
+          281
+        ],
+        "target_labels": [
+          166,
+          168,
+          169,
+          246
+        ],
+        "split_logic": [
+          172,
+          204,
+          280,
+          286
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 12,
+        "target_labels": 4,
+        "split_logic": 4
+      },
+      "priority_score": 60
+    },
+    {
+      "file": "scripts/pyg/build_remaining_seeds_v1.py",
+      "line_count": 217,
+      "matches": {
+        "graph_construction": [
+          11,
+          52,
+          119,
+          120,
+          167
+        ],
+        "target_labels": [
+          14,
+          51,
+          53,
+          57,
+          72,
+          132,
+          157,
+          158,
+          161,
+          170,
+          198,
+          199,
+          208
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 5,
+        "target_labels": 13
+      },
+      "priority_score": 60
+    },
+    {
+      "file": "scripts/phase_c/train_hgt_v1.py",
+      "line_count": 369,
+      "matches": {
+        "graph_construction": [
+          118,
+          122,
+          139,
+          148,
+          149,
+          152,
+          153,
+          161,
+          162,
+          224,
+          315
+        ],
+        "masking": [
+          173
+        ],
+        "target_labels": [
+          185,
+          186,
+          187
+        ],
+        "split_logic": [
+          189,
+          227,
+          288,
+          293
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 11,
+        "masking": 1,
+        "target_labels": 3,
+        "split_logic": 4
+      },
+      "priority_score": 59
+    },
+    {
+      "file": "scripts/phase_c/train_rgat_blocks8_v1.py",
+      "line_count": 357,
+      "matches": {
+        "graph_construction": [
+          49,
+          61,
+          119,
+          123,
+          140,
+          149,
+          150,
+          153,
+          154,
+          210,
+          248,
+          277,
+          303
+        ],
+        "masking": [
+          159
+        ],
+        "target_labels": [
+          171,
+          172,
+          173
+        ],
+        "split_logic": [
+          175,
+          213,
+          275,
+          281
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 13,
+        "masking": 1,
+        "target_labels": 3,
+        "split_logic": 4
+      },
+      "priority_score": 59
+    },
+    {
+      "file": "scripts/phase_c/train_rgat_v1.py",
+      "line_count": 357,
+      "matches": {
+        "graph_construction": [
+          49,
+          61,
+          119,
+          123,
+          140,
+          149,
+          150,
+          153,
+          154,
+          210,
+          248,
+          277,
+          303
+        ],
+        "masking": [
+          159
+        ],
+        "target_labels": [
+          171,
+          172,
+          173
+        ],
+        "split_logic": [
+          175,
+          213,
+          275,
+          281
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 13,
+        "masking": 1,
+        "target_labels": 3,
+        "split_logic": 4
+      },
+      "priority_score": 59
+    },
+    {
+      "file": "scripts/phase_c/train_rgcn_v1.py",
+      "line_count": 353,
+      "matches": {
+        "graph_construction": [
+          45,
+          57,
+          115,
+          119,
+          136,
+          145,
+          146,
+          149,
+          150,
+          206,
+          244,
+          273,
+          299
+        ],
+        "masking": [
+          155
+        ],
+        "target_labels": [
+          167,
+          168,
+          169
+        ],
+        "split_logic": [
+          171,
+          209,
+          271,
+          277
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 13,
+        "masking": 1,
+        "target_labels": 3,
+        "split_logic": 4
+      },
+      "priority_score": 59
+    },
+    {
+      "file": "scripts/graph/assemble_extended_graph.py",
+      "line_count": 173,
+      "matches": {
+        "clinpgx_source": [
+          8,
+          10,
+          41,
+          142,
+          165
+        ],
+        "provenance": [
+          44,
+          66,
+          85,
+          89,
+          96,
+          122,
+          156,
+          173
+        ],
+        "target_labels": [
+          92
+        ],
+        "masking": [
+          156
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 5,
+        "provenance": 8,
+        "target_labels": 1,
+        "masking": 1
+      },
+      "priority_score": 58
+    },
+    {
+      "file": "scripts/phase_c/audit_provenance_code_v1.py",
+      "line_count": 150,
+      "matches": {
+        "provenance": [
+          8,
+          26,
+          88,
+          103,
+          115,
+          150
+        ],
+        "clinpgx_source": [
+          21,
+          84,
+          132,
+          138
+        ],
+        "target_labels": [
+          22
+        ],
+        "split_logic": [
+          23
+        ],
+        "graph_construction": [
+          24
+        ],
+        "masking": [
+          25,
+          87
+        ]
+      },
+      "category_counts": {
+        "provenance": 6,
+        "clinpgx_source": 4,
+        "target_labels": 1,
+        "split_logic": 1,
+        "graph_construction": 1,
+        "masking": 2
+      },
+      "priority_score": 58
+    },
+    {
+      "file": "scripts/phase_c/molecular_matched_v1/train_seed101.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          43,
+          68,
+          72,
+          73,
+          82,
+          137,
+          138
+        ],
+        "split_logic": [
+          140,
+          154,
+          210,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 7,
+        "split_logic": 4
+      },
+      "priority_score": 55
+    },
+    {
+      "file": "scripts/phase_c/molecular_matched_v1/train_seed17.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          43,
+          68,
+          72,
+          73,
+          82,
+          137,
+          138
+        ],
+        "split_logic": [
+          140,
+          154,
+          210,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 7,
+        "split_logic": 4
+      },
+      "priority_score": 55
+    },
+    {
+      "file": "scripts/phase_c/molecular_matched_v1/train_seed29.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          43,
+          68,
+          72,
+          73,
+          82,
+          137,
+          138
+        ],
+        "split_logic": [
+          140,
+          154,
+          210,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 7,
+        "split_logic": 4
+      },
+      "priority_score": 55
+    },
+    {
+      "file": "scripts/phase_c/molecular_matched_v1/train_seed43.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          43,
+          68,
+          72,
+          73,
+          82,
+          137,
+          138
+        ],
+        "split_logic": [
+          140,
+          154,
+          210,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 7,
+        "split_logic": 4
+      },
+      "priority_score": 55
+    },
+    {
+      "file": "scripts/phase_c/molecular_matched_v1/train_seed71.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          43,
+          68,
+          72,
+          73,
+          82,
+          137,
+          138
+        ],
+        "split_logic": [
+          140,
+          154,
+          210,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 7,
+        "split_logic": 4
+      },
+      "priority_score": 55
+    },
+    {
+      "file": "scripts/phase_c/train_molecular_legacy_compatible_v1.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          43,
+          68,
+          72,
+          73,
+          82,
+          137,
+          138
+        ],
+        "split_logic": [
+          140,
+          154,
+          210,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 7,
+        "split_logic": 4
+      },
+      "priority_score": 55
+    },
+    {
+      "file": "scripts/phase_c/train_molecular_legacy_seed101_v1.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          43,
+          68,
+          72,
+          73,
+          82,
+          137,
+          138
+        ],
+        "split_logic": [
+          140,
+          154,
+          210,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 7,
+        "split_logic": 4
+      },
+      "priority_score": 55
+    },
+    {
+      "file": "scripts/phase_c/train_molecular_legacy_seed29_v1.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          43,
+          68,
+          72,
+          73,
+          82,
+          137,
+          138
+        ],
+        "split_logic": [
+          140,
+          154,
+          210,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 7,
+        "split_logic": 4
+      },
+      "priority_score": 55
+    },
+    {
+      "file": "scripts/phase_c/train_molecular_legacy_seed43_v1.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          43,
+          68,
+          72,
+          73,
+          82,
+          137,
+          138
+        ],
+        "split_logic": [
+          140,
+          154,
+          210,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 7,
+        "split_logic": 4
+      },
+      "priority_score": 55
+    },
+    {
+      "file": "scripts/phase_c/train_molecular_legacy_seed71_v1.py",
+      "line_count": 291,
+      "matches": {
+        "target_labels": [
+          43,
+          68,
+          72,
+          73,
+          82,
+          137,
+          138
+        ],
+        "split_logic": [
+          140,
+          154,
+          210,
+          213
+        ]
+      },
+      "category_counts": {
+        "target_labels": 7,
+        "split_logic": 4
+      },
+      "priority_score": 55
+    },
+    {
+      "file": "scripts/harmonisation/audit_ssi_ddi_overlap.py",
+      "line_count": 135,
+      "matches": {
+        "clinpgx_source": [
+          22,
+          29,
+          36,
+          43,
+          53,
+          87,
+          91,
+          99,
+          101,
+          119,
+          120,
+          133
+        ],
+        "provenance": [
+          48
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 12,
+        "provenance": 1
+      },
+      "priority_score": 53
+    },
+    {
+      "file": "scripts/phase_c/audit_ddi_consolidation_v1.py",
+      "line_count": 154,
+      "matches": {
+        "graph_construction": [
+          13,
+          42,
+          47,
+          58,
+          62,
+          75,
+          77,
+          97,
+          103,
+          107,
+          108,
+          113,
+          114,
+          119,
+          127,
+          128,
+          138,
+          145,
+          146,
+          149
+        ],
+        "masking": [
+          66,
+          78,
+          83,
+          86,
+          88,
+          136,
+          137,
+          141
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 20,
+        "masking": 8
+      },
+      "priority_score": 52
+    },
+    {
+      "file": "scripts/audits/trace_indirect_evidence.py",
+      "line_count": 132,
+      "matches": {
+        "masking": [
+          9
+        ],
+        "target_labels": [
+          12,
+          39
+        ],
+        "provenance": [
+          13,
+          77,
+          78,
+          80,
+          81,
+          83,
+          84,
+          86,
+          87,
+          99,
+          100,
+          106,
+          125,
+          126
+        ],
+        "clinpgx_source": [
+          25
+        ]
+      },
+      "category_counts": {
+        "masking": 1,
+        "target_labels": 2,
+        "provenance": 14,
+        "clinpgx_source": 1
+      },
+      "priority_score": 49
+    },
+    {
+      "file": "scripts/graph/build_reactome_layer.py",
+      "line_count": 333,
+      "matches": {
+        "clinpgx_source": [
+          9,
+          40,
+          45
+        ],
+        "provenance": [
+          130,
+          142,
+          166,
+          167,
+          170,
+          171,
+          181,
+          185,
+          192,
+          193,
+          301,
+          311,
+          313
+        ],
+        "masking": [
+          313
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 3,
+        "provenance": 13,
+        "masking": 1
+      },
+      "priority_score": 49
+    },
+    {
+      "file": "scripts/harmonisation/build_entity_registry.py",
+      "line_count": 191,
+      "matches": {
+        "clinpgx_source": [
+          5,
+          6,
+          21,
+          23,
+          25
+        ],
+        "masking": [
+          89,
+          91,
+          92,
+          97,
+          98,
+          101
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 5,
+        "masking": 6
+      },
+      "priority_score": 49
+    },
+    {
+      "file": "scripts/audits/audit_indirect_target_paths.py",
+      "line_count": 130,
+      "matches": {
+        "masking": [
+          6
+        ],
+        "target_labels": [
+          7,
+          33,
+          93
+        ],
+        "clinpgx_source": [
+          8,
+          38,
+          43,
+          94,
+          127
+        ],
+        "provenance": [
+          38
+        ]
+      },
+      "category_counts": {
+        "masking": 1,
+        "target_labels": 3,
+        "clinpgx_source": 5,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed101_repeat1.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed101_repeat2.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed101_repeat3.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed17_repeat1.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed17_repeat2.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed17_repeat3.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed29_repeat1.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed29_repeat2.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed29_repeat3.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed43_repeat1.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed43_repeat2.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed43_repeat3.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed71_repeat1.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed71_repeat2.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_randomized_string_v1/random_seed71_repeat3.py",
+      "line_count": 340,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          139,
+          142
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          120,
+          202,
+          265
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_string_ablation_v1/no_neighbour_seed101.py",
+      "line_count": 330,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          129,
+          132
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          111,
+          192,
+          255
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_string_ablation_v1/no_neighbour_seed17.py",
+      "line_count": 330,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          129,
+          132
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          111,
+          192,
+          255
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_string_ablation_v1/no_neighbour_seed29.py",
+      "line_count": 330,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          129,
+          132
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          111,
+          192,
+          255
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_string_ablation_v1/no_neighbour_seed43.py",
+      "line_count": 330,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          129,
+          132
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          111,
+          192,
+          255
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_string_ablation_v1/no_neighbour_seed71.py",
+      "line_count": 330,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          129,
+          132
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          111,
+          192,
+          255
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_string_ablation_v1/string_seed101.py",
+      "line_count": 328,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          127,
+          130
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          109,
+          190,
+          253
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_string_ablation_v1/string_seed17.py",
+      "line_count": 328,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          127,
+          130
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          109,
+          190,
+          253
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_string_ablation_v1/string_seed29.py",
+      "line_count": 328,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          127,
+          130
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          109,
+          190,
+          253
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_string_ablation_v1/string_seed43.py",
+      "line_count": 328,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          127,
+          130
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          109,
+          190,
+          253
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/generated_string_ablation_v1/string_seed71.py",
+      "line_count": 328,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          127,
+          130
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          109,
+          190,
+          253
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/no_neighbour_gcn_seed17_v1.py",
+      "line_count": 335,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          129,
+          132
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          111,
+          192,
+          255
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/randomized_string_gcn_seed17_v1.py",
+      "line_count": 346,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          140,
+          143
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          124,
+          203,
+          266
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/models/string_gcn_ranker_seed17_v1.py",
+      "line_count": 333,
+      "matches": {
+        "target_labels": [
+          30,
+          40,
+          127,
+          130
+        ],
+        "graph_construction": [
+          35,
+          103,
+          106,
+          107,
+          109,
+          190,
+          253
+        ],
+        "split_logic": [
+          66,
+          75
+        ],
+        "provenance": [
+          100
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 7,
+        "split_logic": 2,
+        "provenance": 1
+      },
+      "priority_score": 47
+    },
+    {
+      "file": "scripts/harmonisation/map_clinpgx_to_string.py",
+      "line_count": 209,
+      "matches": {
+        "clinpgx_source": [
+          10,
+          46,
+          131,
+          161,
+          166,
+          173,
+          197
+        ],
+        "provenance": [
+          90,
+          131,
+          179
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 7,
+        "provenance": 3
+      },
+      "priority_score": 44
+    },
+    {
+      "file": "scripts/phase_c/test_data_v1.py",
+      "line_count": 85,
+      "matches": {
+        "split_logic": [
+          19,
+          20,
+          21,
+          26,
+          80,
+          81
+        ],
+        "masking": [
+          37
+        ],
+        "target_labels": [
+          43,
+          63
+        ]
+      },
+      "category_counts": {
+        "split_logic": 6,
+        "masking": 1,
+        "target_labels": 2
+      },
+      "priority_score": 44
+    },
+    {
+      "file": "scripts/pyg/build_seed17_heterodata.py",
+      "line_count": 181,
+      "matches": {
+        "graph_construction": [
+          6,
+          35,
+          109,
+          114,
+          115,
+          119,
+          121,
+          123,
+          124,
+          127,
+          128,
+          135,
+          159,
+          178
+        ],
+        "clinpgx_source": [
+          9,
+          106
+        ],
+        "masking": [
+          54,
+          165
+        ],
+        "provenance": [
+          153,
+          175
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 14,
+        "clinpgx_source": 2,
+        "masking": 2,
+        "provenance": 2
+      },
+      "priority_score": 44
+    },
+    {
+      "file": "scripts/pyg/build_seed17_heterodata_v2.py",
+      "line_count": 181,
+      "matches": {
+        "graph_construction": [
+          6,
+          35,
+          109,
+          114,
+          115,
+          119,
+          121,
+          123,
+          124,
+          127,
+          128,
+          135,
+          159,
+          178
+        ],
+        "clinpgx_source": [
+          9,
+          106
+        ],
+        "masking": [
+          54,
+          165
+        ],
+        "provenance": [
+          153,
+          175
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 14,
+        "clinpgx_source": 2,
+        "masking": 2,
+        "provenance": 2
+      },
+      "priority_score": 44
+    },
+    {
+      "file": "scripts/pyg/generated_v1/build_heterodata_seed101.py",
+      "line_count": 181,
+      "matches": {
+        "graph_construction": [
+          6,
+          35,
+          109,
+          114,
+          115,
+          119,
+          121,
+          123,
+          124,
+          127,
+          128,
+          135,
+          159,
+          178
+        ],
+        "clinpgx_source": [
+          9,
+          106
+        ],
+        "masking": [
+          54,
+          165
+        ],
+        "provenance": [
+          153,
+          175
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 14,
+        "clinpgx_source": 2,
+        "masking": 2,
+        "provenance": 2
+      },
+      "priority_score": 44
+    },
+    {
+      "file": "scripts/pyg/generated_v1/build_heterodata_seed29.py",
+      "line_count": 181,
+      "matches": {
+        "graph_construction": [
+          6,
+          35,
+          109,
+          114,
+          115,
+          119,
+          121,
+          123,
+          124,
+          127,
+          128,
+          135,
+          159,
+          178
+        ],
+        "clinpgx_source": [
+          9,
+          106
+        ],
+        "masking": [
+          54,
+          165
+        ],
+        "provenance": [
+          153,
+          175
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 14,
+        "clinpgx_source": 2,
+        "masking": 2,
+        "provenance": 2
+      },
+      "priority_score": 44
+    },
+    {
+      "file": "scripts/pyg/generated_v1/build_heterodata_seed43.py",
+      "line_count": 181,
+      "matches": {
+        "graph_construction": [
+          6,
+          35,
+          109,
+          114,
+          115,
+          119,
+          121,
+          123,
+          124,
+          127,
+          128,
+          135,
+          159,
+          178
+        ],
+        "clinpgx_source": [
+          9,
+          106
+        ],
+        "masking": [
+          54,
+          165
+        ],
+        "provenance": [
+          153,
+          175
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 14,
+        "clinpgx_source": 2,
+        "masking": 2,
+        "provenance": 2
+      },
+      "priority_score": 44
+    },
+    {
+      "file": "scripts/pyg/generated_v1/build_heterodata_seed71.py",
+      "line_count": 181,
+      "matches": {
+        "graph_construction": [
+          6,
+          35,
+          109,
+          114,
+          115,
+          119,
+          121,
+          123,
+          124,
+          127,
+          128,
+          135,
+          159,
+          178
+        ],
+        "clinpgx_source": [
+          9,
+          106
+        ],
+        "masking": [
+          54,
+          165
+        ],
+        "provenance": [
+          153,
+          175
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 14,
+        "clinpgx_source": 2,
+        "masking": 2,
+        "provenance": 2
+      },
+      "priority_score": 44
+    },
+    {
+      "file": "scripts/audits/audit_v5_supervision.py",
+      "line_count": 183,
+      "matches": {
+        "target_labels": [
+          4,
+          122,
+          148,
+          161,
+          183
+        ],
+        "clinpgx_source": [
+          6
+        ],
+        "masking": [
+          144,
+          163
+        ],
+        "split_logic": [
+          158
+        ]
+      },
+      "category_counts": {
+        "target_labels": 5,
+        "clinpgx_source": 1,
+        "masking": 2,
+        "split_logic": 1
+      },
+      "priority_score": 43
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/combined_seed101.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/combined_seed17.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/combined_seed29.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/combined_seed43.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/combined_seed71.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/neither_seed101.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/neither_seed17.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/neither_seed29.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/neither_seed43.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/neither_seed71.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/reactome_only_seed101.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/reactome_only_seed17.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/reactome_only_seed29.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/reactome_only_seed43.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/reactome_only_seed71.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/string_only_seed101.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/string_only_seed17.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/string_only_seed29.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/string_only_seed43.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_multiseed_v1/string_only_seed71.py",
+      "line_count": 415,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_seed17_v1/combined.py",
+      "line_count": 420,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_seed17_v1/neither.py",
+      "line_count": 420,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_seed17_v1/reactome_only.py",
+      "line_count": 420,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/models/combined_context_seed17_v1/string_only.py",
+      "line_count": 420,
+      "matches": {
+        "target_labels": [
+          32,
+          42,
+          154,
+          157
+        ],
+        "graph_construction": [
+          37,
+          105,
+          121,
+          124,
+          125,
+          138
+        ],
+        "split_logic": [
+          68,
+          77
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 6,
+        "split_logic": 2
+      },
+      "priority_score": 42
+    },
+    {
+      "file": "scripts/features/audit_v5_molecular_eligibility.py",
+      "line_count": 217,
+      "matches": {
+        "clinpgx_source": [
+          9,
+          10,
+          32,
+          46,
+          51,
+          124,
+          159
+        ],
+        "provenance": [
+          41,
+          50
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 7,
+        "provenance": 2
+      },
+      "priority_score": 41
+    },
+    {
+      "file": "scripts/audits/audit_pgx_labels.py",
+      "line_count": 163,
+      "matches": {
+        "clinpgx_source": [
+          5,
+          112,
+          128,
+          129
+        ],
+        "masking": [
+          20,
+          26
+        ],
+        "provenance": [
+          121,
+          147,
+          154,
+          160
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 4,
+        "masking": 2,
+        "provenance": 4
+      },
+      "priority_score": 40
+    },
+    {
+      "file": "scripts/audits/audit_recovered_molecular_cohort.py",
+      "line_count": 134,
+      "matches": {
+        "clinpgx_source": [
+          8
+        ],
+        "target_labels": [
+          8
+        ],
+        "provenance": [
+          18,
+          19,
+          20,
+          37,
+          49,
+          50,
+          111,
+          113,
+          131,
+          132
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 1,
+        "target_labels": 1,
+        "provenance": 10
+      },
+      "priority_score": 40
+    },
+    {
+      "file": "scripts/audits/audit_ssi_ddi_edges.py",
+      "line_count": 131,
+      "matches": {
+        "clinpgx_source": [
+          27,
+          35,
+          49,
+          50,
+          119,
+          121
+        ],
+        "graph_construction": [
+          68,
+          75,
+          76,
+          95
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 6,
+        "graph_construction": 4
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/generated_reactome_multiseed_v1/no_pathway_seed101.py",
+      "line_count": 356,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/generated_reactome_multiseed_v1/no_pathway_seed17.py",
+      "line_count": 356,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/generated_reactome_multiseed_v1/no_pathway_seed29.py",
+      "line_count": 356,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/generated_reactome_multiseed_v1/no_pathway_seed43.py",
+      "line_count": 356,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/generated_reactome_multiseed_v1/no_pathway_seed71.py",
+      "line_count": 356,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/generated_reactome_multiseed_v1/reactome_seed101.py",
+      "line_count": 356,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/generated_reactome_multiseed_v1/reactome_seed17.py",
+      "line_count": 356,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/generated_reactome_multiseed_v1/reactome_seed29.py",
+      "line_count": 356,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/generated_reactome_multiseed_v1/reactome_seed43.py",
+      "line_count": 356,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/generated_reactome_multiseed_v1/reactome_seed71.py",
+      "line_count": 356,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/no_pathway_ranker_seed17_v1.py",
+      "line_count": 361,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/models/reactome_ranker_seed17_v1.py",
+      "line_count": 361,
+      "matches": {
+        "target_labels": [
+          31,
+          41,
+          134,
+          137
+        ],
+        "graph_construction": [
+          36,
+          104,
+          118,
+          281
+        ],
+        "split_logic": [
+          67,
+          76
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "graph_construction": 4,
+        "split_logic": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/phase_c/build_heterogeneous_view_v1.py",
+      "line_count": 208,
+      "matches": {
+        "graph_construction": [
+          4,
+          12,
+          20,
+          27,
+          31,
+          34,
+          42,
+          50,
+          68,
+          81,
+          91,
+          94,
+          107,
+          110,
+          111,
+          114,
+          122,
+          123,
+          149,
+          150,
+          165,
+          181
+        ],
+        "clinpgx_source": [
+          59,
+          62,
+          68
+        ],
+        "provenance": [
+          59
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 22,
+        "clinpgx_source": 3,
+        "provenance": 1
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/phase_c/test_rgcn_v1.py",
+      "line_count": 246,
+      "matches": {
+        "graph_construction": [
+          44,
+          48,
+          65,
+          70,
+          76,
+          84,
+          85,
+          87,
+          88,
+          179,
+          182,
+          183,
+          199,
+          207
+        ],
+        "masking": [
+          95,
+          135
+        ],
+        "target_labels": [
+          152,
+          153
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 14,
+        "masking": 2,
+        "target_labels": 2
+      },
+      "priority_score": 38
+    },
+    {
+      "file": "scripts/phase_c/test_chemical_path_ablation_v1.py",
+      "line_count": 127,
+      "matches": {
+        "graph_construction": [
+          28,
+          44,
+          55,
+          56,
+          59,
+          63,
+          65,
+          66,
+          101,
+          116,
+          118
+        ],
+        "masking": [
+          58,
+          72,
+          118
+        ],
+        "target_labels": [
+          94
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 11,
+        "masking": 3,
+        "target_labels": 1
+      },
+      "priority_score": 37
+    },
+    {
+      "file": "scripts/graph/build_string_extended.py",
+      "line_count": 252,
+      "matches": {
+        "clinpgx_source": [
+          18,
+          50,
+          51,
+          56,
+          234,
+          249
+        ],
+        "masking": [
+          238
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 6,
+        "masking": 1
+      },
+      "priority_score": 34
+    },
+    {
+      "file": "scripts/graph/build_ssi_ddi_restricted.py",
+      "line_count": 183,
+      "matches": {
+        "clinpgx_source": [
+          9,
+          25,
+          37,
+          155
+        ],
+        "provenance": [
+          111,
+          165,
+          167
+        ],
+        "masking": [
+          166
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 4,
+        "provenance": 3,
+        "masking": 1
+      },
+      "priority_score": 33
+    },
+    {
+      "file": "scripts/pyg/build_seed17_supervision_v1.py",
+      "line_count": 104,
+      "matches": {
+        "target_labels": [
+          9,
+          10,
+          77,
+          86,
+          96,
+          104
+        ]
+      },
+      "category_counts": {
+        "target_labels": 6
+      },
+      "priority_score": 30
+    },
+    {
+      "file": "scripts/pyg/generated_v1/build_supervision_seed101.py",
+      "line_count": 104,
+      "matches": {
+        "target_labels": [
+          9,
+          10,
+          77,
+          86,
+          96,
+          104
+        ]
+      },
+      "category_counts": {
+        "target_labels": 6
+      },
+      "priority_score": 30
+    },
+    {
+      "file": "scripts/pyg/generated_v1/build_supervision_seed29.py",
+      "line_count": 104,
+      "matches": {
+        "target_labels": [
+          9,
+          10,
+          77,
+          86,
+          96,
+          104
+        ]
+      },
+      "category_counts": {
+        "target_labels": 6
+      },
+      "priority_score": 30
+    },
+    {
+      "file": "scripts/pyg/generated_v1/build_supervision_seed43.py",
+      "line_count": 104,
+      "matches": {
+        "target_labels": [
+          9,
+          10,
+          77,
+          86,
+          96,
+          104
+        ]
+      },
+      "category_counts": {
+        "target_labels": 6
+      },
+      "priority_score": 30
+    },
+    {
+      "file": "scripts/pyg/generated_v1/build_supervision_seed71.py",
+      "line_count": 104,
+      "matches": {
+        "target_labels": [
+          9,
+          10,
+          77,
+          86,
+          96,
+          104
+        ]
+      },
+      "category_counts": {
+        "target_labels": 6
+      },
+      "priority_score": 30
+    },
+    {
+      "file": "scripts/phase_c/test_hetero_message_passing_v1.py",
+      "line_count": 239,
+      "matches": {
+        "graph_construction": [
+          44,
+          65,
+          78,
+          79,
+          80,
+          86,
+          89,
+          96,
+          132,
+          141,
+          182
+        ],
+        "masking": [
+          76
+        ],
+        "target_labels": [
+          176
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 11,
+        "masking": 1,
+        "target_labels": 1
+      },
+      "priority_score": 29
+    },
+    {
+      "file": "scripts/audits/compare_indirect_paths_by_label.py",
+      "line_count": 104,
+      "matches": {
+        "masking": [
+          6,
+          38
+        ],
+        "target_labels": [
+          7,
+          52,
+          104
+        ],
+        "clinpgx_source": [
+          41
+        ]
+      },
+      "category_counts": {
+        "masking": 2,
+        "target_labels": 3,
+        "clinpgx_source": 1
+      },
+      "priority_score": 28
+    },
+    {
+      "file": "scripts/splits/build_conservative_context_v1.py",
+      "line_count": 109,
+      "matches": {
+        "masking": [
+          6,
+          101
+        ],
+        "clinpgx_source": [
+          9,
+          50,
+          66,
+          86
+        ]
+      },
+      "category_counts": {
+        "masking": 2,
+        "clinpgx_source": 4
+      },
+      "priority_score": 28
+    },
+    {
+      "file": "scripts/graph/assemble_ssi_ddi_graph.py",
+      "line_count": 278,
+      "matches": {
+        "clinpgx_source": [
+          8,
+          10,
+          102,
+          195
+        ],
+        "provenance": [
+          246
+        ],
+        "masking": [
+          249
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 4,
+        "provenance": 1,
+        "masking": 1
+      },
+      "priority_score": 27
+    },
+    {
+      "file": "scripts/graph/build_string_restricted.py",
+      "line_count": 217,
+      "matches": {
+        "clinpgx_source": [
+          12,
+          54,
+          164,
+          186
+        ],
+        "provenance": [
+          138,
+          206
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 4,
+        "provenance": 2
+      },
+      "priority_score": 26
+    },
+    {
+      "file": "scripts/audits/audit_entity_resolution.py",
+      "line_count": 144,
+      "matches": {
+        "clinpgx_source": [
+          4,
+          16
+        ],
+        "provenance": [
+          38,
+          53,
+          69,
+          84,
+          88
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 2,
+        "provenance": 5
+      },
+      "priority_score": 25
+    },
+    {
+      "file": "scripts/baselines/gene_popularity_v1.py",
+      "line_count": 119,
+      "matches": {
+        "target_labels": [
+          6,
+          23,
+          26,
+          92
+        ],
+        "split_logic": [
+          91
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4,
+        "split_logic": 1
+      },
+      "priority_score": 25
+    },
+    {
+      "file": "scripts/baselines/molecular_ranker_multiseed_v1.py",
+      "line_count": 264,
+      "matches": {
+        "target_labels": [
+          23,
+          76,
+          78
+        ],
+        "split_logic": [
+          49,
+          57
+        ]
+      },
+      "category_counts": {
+        "target_labels": 3,
+        "split_logic": 2
+      },
+      "priority_score": 25
+    },
+    {
+      "file": "scripts/baselines/molecular_ranker_seed17_v1.py",
+      "line_count": 268,
+      "matches": {
+        "target_labels": [
+          22,
+          75,
+          77
+        ],
+        "split_logic": [
+          48,
+          56
+        ]
+      },
+      "category_counts": {
+        "target_labels": 3,
+        "split_logic": 2
+      },
+      "priority_score": 25
+    },
+    {
+      "file": "scripts/audits/audit_string_degree_popularity_v1.py",
+      "line_count": 90,
+      "matches": {
+        "graph_construction": [
+          21,
+          38
+        ],
+        "target_labels": [
+          27,
+          45,
+          46,
+          67
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 2,
+        "target_labels": 4
+      },
+      "priority_score": 24
+    },
+    {
+      "file": "scripts/splits/build_v5_cold_splits.py",
+      "line_count": 157,
+      "matches": {
+        "clinpgx_source": [
+          12,
+          36
+        ],
+        "target_labels": [
+          12
+        ],
+        "split_logic": [
+          145
+        ],
+        "masking": [
+          145
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 2,
+        "target_labels": 1,
+        "split_logic": 1,
+        "masking": 1
+      },
+      "priority_score": 24
+    },
+    {
+      "file": "scripts/audits/validate_ssi_ddi_mapping.py",
+      "line_count": 166,
+      "matches": {
+        "clinpgx_source": [
+          26,
+          54,
+          61,
+          127
+        ],
+        "provenance": [
+          112
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 4,
+        "provenance": 1
+      },
+      "priority_score": 23
+    },
+    {
+      "file": "scripts/audits/audit_cold_start_cohort.py",
+      "line_count": 175,
+      "matches": {
+        "clinpgx_source": [
+          10
+        ],
+        "target_labels": [
+          10
+        ],
+        "provenance": [
+          20,
+          56
+        ],
+        "split_logic": [
+          150
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 1,
+        "target_labels": 1,
+        "provenance": 2,
+        "split_logic": 1
+      },
+      "priority_score": 21
+    },
+    {
+      "file": "scripts/models/prepare_reactome_seed17_v1.py",
+      "line_count": 131,
+      "matches": {
+        "provenance": [
+          8
+        ],
+        "graph_construction": [
+          11,
+          14,
+          15,
+          17,
+          24,
+          38,
+          48,
+          86,
+          87
+        ]
+      },
+      "category_counts": {
+        "provenance": 1,
+        "graph_construction": 9
+      },
+      "priority_score": 21
+    },
+    {
+      "file": "scripts/features/build_v5_molecular_features.py",
+      "line_count": 118,
+      "matches": {
+        "clinpgx_source": [
+          55,
+          59
+        ],
+        "provenance": [
+          55,
+          59
+        ],
+        "masking": [
+          108
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 2,
+        "provenance": 2,
+        "masking": 1
+      },
+      "priority_score": 20
+    },
+    {
+      "file": "scripts/phase_c/test_ranking_v1.py",
+      "line_count": 156,
+      "matches": {
+        "target_labels": [
+          89,
+          114,
+          120,
+          135
+        ]
+      },
+      "category_counts": {
+        "target_labels": 4
+      },
+      "priority_score": 20
+    },
+    {
+      "file": "scripts/phase_c/test_hgt_v1.py",
+      "line_count": 189,
+      "matches": {
+        "graph_construction": [
+          33,
+          43,
+          44,
+          117
+        ],
+        "masking": [
+          51
+        ],
+        "target_labels": [
+          99
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 4,
+        "masking": 1,
+        "target_labels": 1
+      },
+      "priority_score": 17
+    },
+    {
+      "file": "scripts/audits/verify_string_expansion.py",
+      "line_count": 82,
+      "matches": {
+        "clinpgx_source": [
+          7,
+          32,
+          39
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 3
+      },
+      "priority_score": 15
+    },
+    {
+      "file": "scripts/phase_c/prepare_hgt_v1.py",
+      "line_count": 156,
+      "matches": {
+        "graph_construction": [
+          81,
+          82,
+          85,
+          86,
+          94,
+          95,
+          115
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 7
+      },
+      "priority_score": 14
+    },
+    {
+      "file": "scripts/models/prepare_combined_context_seed17_v1.py",
+      "line_count": 186,
+      "matches": {
+        "graph_construction": [
+          26,
+          42,
+          45,
+          46,
+          59,
+          171
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 6
+      },
+      "priority_score": 12
+    },
+    {
+      "file": "scripts/phase_c/test_hetero_encoder_v1.py",
+      "line_count": 61,
+      "matches": {
+        "masking": [
+          29,
+          42,
+          43
+        ]
+      },
+      "category_counts": {
+        "masking": 3
+      },
+      "priority_score": 12
+    },
+    {
+      "file": "scripts/models/prepare_combined_context_multiseed_v1.py",
+      "line_count": 80,
+      "matches": {
+        "target_labels": [
+          44,
+          45
+        ]
+      },
+      "category_counts": {
+        "target_labels": 2
+      },
+      "priority_score": 10
+    },
+    {
+      "file": "scripts/models/prepare_reactome_multiseed_v1.py",
+      "line_count": 76,
+      "matches": {
+        "target_labels": [
+          40,
+          41
+        ]
+      },
+      "category_counts": {
+        "target_labels": 2
+      },
+      "priority_score": 10
+    },
+    {
+      "file": "scripts/models/prepare_string_ablation_multiseed.py",
+      "line_count": 79,
+      "matches": {
+        "target_labels": [
+          46,
+          47
+        ]
+      },
+      "category_counts": {
+        "target_labels": 2
+      },
+      "priority_score": 10
+    },
+    {
+      "file": "scripts/phase_c/audit_heterogeneous_schema_v1.py",
+      "line_count": 120,
+      "matches": {
+        "graph_construction": [
+          18,
+          39,
+          42,
+          44
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 4
+      },
+      "priority_score": 8
+    },
+    {
+      "file": "scripts/phase_c/hetero_encoder_v1.py",
+      "line_count": 94,
+      "matches": {
+        "masking": [
+          64,
+          67
+        ]
+      },
+      "category_counts": {
+        "masking": 2
+      },
+      "priority_score": 8
+    },
+    {
+      "file": "scripts/phase_c/run_rgcn_source_seed17_v1.slurm",
+      "line_count": 36,
+      "matches": {
+        "clinpgx_source": [
+          20
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 1
+      },
+      "priority_score": 5
+    },
+    {
+      "file": "scripts/phase_c/run_rgcn_sources_remaining_v1.slurm",
+      "line_count": 52,
+      "matches": {
+        "clinpgx_source": [
+          21
+        ]
+      },
+      "category_counts": {
+        "clinpgx_source": 1
+      },
+      "priority_score": 5
+    },
+    {
+      "file": "scripts/models/prepare_randomized_string_multiseed.py",
+      "line_count": 61,
+      "matches": {
+        "graph_construction": [
+          10,
+          39
+        ]
+      },
+      "category_counts": {
+        "graph_construction": 2
+      },
+      "priority_score": 4
+    },
+    {
+      "file": "scripts/phase_c/prepare_molecular_matched_v1.py",
+      "line_count": 61,
+      "matches": {
+        "provenance": [
+          45
+        ]
+      },
+      "category_counts": {
+        "provenance": 1
+      },
+      "priority_score": 3
+    }
+  ]
+}

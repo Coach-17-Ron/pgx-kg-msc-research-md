@@ -1,0 +1,1966 @@
+{
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "node_types": [
+    "Chemical",
+    "Disease",
+    "Gene",
+    "Haplotype",
+    "Pathway",
+    "Variant"
+  ],
+  "union_relation_count": 162,
+  "common_relation_count": 130,
+  "variable_relation_count": 32,
+  "relations": [
+    {
+      "source": "Chemical",
+      "relation": "ClinPGx_Chemical_to_Chemical",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 31,
+        "29": 29,
+        "43": 28,
+        "71": 38,
+        "101": 33
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_1",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 9,
+        "29": 8,
+        "43": 7,
+        "71": 8,
+        "101": 9
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_10",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 120,
+        "29": 112,
+        "43": 127,
+        "71": 21,
+        "101": 109
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_11",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 86,
+        "29": 90,
+        "43": 95,
+        "71": 44,
+        "101": 65
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_12",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 529,
+        "29": 593,
+        "43": 611,
+        "71": 481,
+        "101": 442
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_13",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 69,
+        "29": 67,
+        "43": 74,
+        "71": 77,
+        "101": 76
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_14",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 164,
+        "29": 145,
+        "43": 182,
+        "71": 127,
+        "101": 138
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_17",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 52,
+        "29": 54,
+        "43": 53,
+        "71": 56,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_18",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 0,
+        "29": 2,
+        "43": 3,
+        "71": 4,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_19",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 3,
+        "29": 5,
+        "43": 8,
+        "71": 11,
+        "101": 8
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_2",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 9,
+        "29": 10,
+        "43": 9,
+        "71": 7,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_20",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 28,
+        "29": 27,
+        "43": 42,
+        "71": 25,
+        "101": 37
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_21",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 23,
+        "29": 22,
+        "43": 0,
+        "71": 0,
+        "101": 27
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_24",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 10,
+        "43": 11,
+        "71": 0,
+        "101": 10
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_25",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 6576,
+        "29": 5802,
+        "43": 7275,
+        "71": 6829,
+        "101": 6821
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_27",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 13,
+        "43": 10,
+        "71": 10,
+        "101": 8
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_28",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 3,
+        "29": 3,
+        "43": 2,
+        "71": 3,
+        "101": 2
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_3",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 1,
+        "29": 0,
+        "43": 1,
+        "71": 1,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_31",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 50,
+        "29": 48,
+        "43": 49,
+        "71": 59,
+        "101": 56
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_32",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 1,
+        "29": 0,
+        "43": 1,
+        "71": 0,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_34",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 369,
+        "29": 415,
+        "43": 380,
+        "71": 317,
+        "101": 343
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_35",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 1,
+        "29": 2,
+        "43": 1,
+        "71": 0,
+        "101": 2
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_36",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 74,
+        "29": 62,
+        "43": 74,
+        "71": 75,
+        "101": 66
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_37",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 38,
+        "29": 60,
+        "43": 63,
+        "71": 34,
+        "101": 34
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_38",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 15,
+        "29": 16,
+        "43": 16,
+        "71": 13,
+        "101": 11
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_39",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 7,
+        "43": 0,
+        "71": 9,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_4",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 4,
+        "29": 2,
+        "43": 1,
+        "71": 1,
+        "101": 4
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_40",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 12,
+        "29": 12,
+        "43": 0,
+        "71": 11,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_41",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 38,
+        "29": 53,
+        "43": 64,
+        "71": 58,
+        "101": 41
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_42",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 9,
+        "43": 10,
+        "71": 9,
+        "101": 9
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_43",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 11,
+        "29": 11,
+        "43": 0,
+        "71": 14,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_44",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 0,
+        "29": 2,
+        "43": 0,
+        "71": 4,
+        "101": 3
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_45",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 41,
+        "29": 29,
+        "43": 26,
+        "71": 24,
+        "101": 38
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_46",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 91,
+        "29": 140,
+        "43": 109,
+        "71": 96,
+        "101": 89
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_47",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 61,
+        "29": 52,
+        "43": 40,
+        "71": 41,
+        "101": 40
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_48",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 0,
+        "29": 13,
+        "43": 17,
+        "71": 14,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_49",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 28,
+        "29": 42,
+        "43": 32,
+        "71": 53,
+        "101": 48
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_5",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 6928,
+        "29": 6290,
+        "43": 7329,
+        "71": 6103,
+        "101": 6098
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_50",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 85,
+        "29": 101,
+        "43": 82,
+        "71": 98,
+        "101": 64
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_51",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 144,
+        "29": 132,
+        "43": 152,
+        "71": 159,
+        "101": 155
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_52",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 12,
+        "29": 13,
+        "43": 0,
+        "71": 14,
+        "101": 16
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_53",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 640,
+        "29": 464,
+        "43": 651,
+        "71": 737,
+        "101": 642
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_54",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 2,
+        "29": 6,
+        "43": 6,
+        "71": 8,
+        "101": 5
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_56",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 1,
+        "29": 1,
+        "43": 2,
+        "71": 2,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_57",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 9,
+        "43": 20,
+        "71": 9,
+        "101": 18
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_58",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 3,
+        "29": 3,
+        "43": 3,
+        "71": 2,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_6",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 809,
+        "29": 615,
+        "43": 1011,
+        "71": 928,
+        "101": 649
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_60",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 42,
+        "29": 30,
+        "43": 45,
+        "71": 41,
+        "101": 34
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_61",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 44,
+        "29": 38,
+        "43": 56,
+        "71": 58,
+        "101": 38
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_62",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 50,
+        "29": 48,
+        "43": 60,
+        "71": 63,
+        "101": 63
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_63",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 315,
+        "29": 375,
+        "43": 344,
+        "71": 327,
+        "101": 257
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_64",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 115,
+        "29": 108,
+        "43": 136,
+        "71": 89,
+        "101": 60
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_65",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 24,
+        "29": 27,
+        "43": 24,
+        "71": 16,
+        "101": 7
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_66",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 375,
+        "29": 436,
+        "43": 625,
+        "71": 580,
+        "101": 590
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_67",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 3,
+        "29": 2,
+        "43": 3,
+        "71": 4,
+        "101": 3
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_69",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 10,
+        "43": 13,
+        "71": 9,
+        "101": 12
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_7",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 4,
+        "29": 7,
+        "43": 5,
+        "71": 5,
+        "101": 3
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_70",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 1,
+        "29": 1,
+        "43": 1,
+        "71": 1,
+        "101": 1
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_71",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 67,
+        "29": 31,
+        "43": 71,
+        "71": 13,
+        "101": 41
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_72",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 22,
+        "29": 28,
+        "43": 30,
+        "71": 28,
+        "101": 31
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_73",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 146,
+        "29": 171,
+        "43": 189,
+        "71": 183,
+        "101": 204
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_75",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 980,
+        "29": 1192,
+        "43": 1168,
+        "71": 1404,
+        "101": 1433
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_76",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 40,
+        "29": 24,
+        "43": 30,
+        "71": 27,
+        "101": 27
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_77",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 90,
+        "29": 157,
+        "43": 95,
+        "71": 187,
+        "101": 185
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_78",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 126,
+        "29": 172,
+        "43": 133,
+        "71": 172,
+        "101": 164
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_8",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 766,
+        "29": 864,
+        "43": 855,
+        "71": 971,
+        "101": 569
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_80",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 68,
+        "29": 56,
+        "43": 76,
+        "71": 78,
+        "101": 32
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_81",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 15,
+        "29": 8,
+        "43": 20,
+        "71": 14,
+        "101": 16
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_83",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 14,
+        "29": 15,
+        "43": 14,
+        "71": 16,
+        "101": 18
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_84",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 7,
+        "29": 7,
+        "43": 4,
+        "71": 2,
+        "101": 7
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_85",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 14,
+        "29": 8,
+        "43": 18,
+        "71": 14,
+        "101": 18
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "SSI_DDI_type_9",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 2504,
+        "29": 2639,
+        "43": 2713,
+        "71": 2732,
+        "101": 2616
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_ClinPGx_Chemical_to_Chemical",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 31,
+        "29": 29,
+        "43": 28,
+        "71": 38,
+        "101": 33
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_1",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 9,
+        "29": 8,
+        "43": 7,
+        "71": 8,
+        "101": 9
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_10",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 120,
+        "29": 112,
+        "43": 127,
+        "71": 21,
+        "101": 109
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_11",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 86,
+        "29": 90,
+        "43": 95,
+        "71": 44,
+        "101": 65
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_12",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 529,
+        "29": 593,
+        "43": 611,
+        "71": 481,
+        "101": 442
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_13",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 69,
+        "29": 67,
+        "43": 74,
+        "71": 77,
+        "101": 76
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_14",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 164,
+        "29": 145,
+        "43": 182,
+        "71": 127,
+        "101": 138
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_17",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 52,
+        "29": 54,
+        "43": 53,
+        "71": 56,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_18",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 0,
+        "29": 2,
+        "43": 3,
+        "71": 4,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_19",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 3,
+        "29": 5,
+        "43": 8,
+        "71": 11,
+        "101": 8
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_2",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 9,
+        "29": 10,
+        "43": 9,
+        "71": 7,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_20",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 28,
+        "29": 27,
+        "43": 42,
+        "71": 25,
+        "101": 37
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_21",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 23,
+        "29": 22,
+        "43": 0,
+        "71": 0,
+        "101": 27
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_24",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 10,
+        "43": 11,
+        "71": 0,
+        "101": 10
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_25",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 6576,
+        "29": 5802,
+        "43": 7275,
+        "71": 6829,
+        "101": 6821
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_27",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 13,
+        "43": 10,
+        "71": 10,
+        "101": 8
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_28",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 3,
+        "29": 3,
+        "43": 2,
+        "71": 3,
+        "101": 2
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_3",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 1,
+        "29": 0,
+        "43": 1,
+        "71": 1,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_31",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 50,
+        "29": 48,
+        "43": 49,
+        "71": 59,
+        "101": 56
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_32",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 1,
+        "29": 0,
+        "43": 1,
+        "71": 0,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_34",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 369,
+        "29": 415,
+        "43": 380,
+        "71": 317,
+        "101": 343
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_35",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 1,
+        "29": 2,
+        "43": 1,
+        "71": 0,
+        "101": 2
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_36",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 74,
+        "29": 62,
+        "43": 74,
+        "71": 75,
+        "101": 66
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_37",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 38,
+        "29": 60,
+        "43": 63,
+        "71": 34,
+        "101": 34
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_38",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 15,
+        "29": 16,
+        "43": 16,
+        "71": 13,
+        "101": 11
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_39",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 7,
+        "43": 0,
+        "71": 9,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_4",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 4,
+        "29": 2,
+        "43": 1,
+        "71": 1,
+        "101": 4
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_40",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 12,
+        "29": 12,
+        "43": 0,
+        "71": 11,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_41",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 38,
+        "29": 53,
+        "43": 64,
+        "71": 58,
+        "101": 41
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_42",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 9,
+        "43": 10,
+        "71": 9,
+        "101": 9
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_43",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 11,
+        "29": 11,
+        "43": 0,
+        "71": 14,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_44",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 0,
+        "29": 2,
+        "43": 0,
+        "71": 4,
+        "101": 3
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_45",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 41,
+        "29": 29,
+        "43": 26,
+        "71": 24,
+        "101": 38
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_46",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 91,
+        "29": 140,
+        "43": 109,
+        "71": 96,
+        "101": 89
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_47",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 61,
+        "29": 52,
+        "43": 40,
+        "71": 41,
+        "101": 40
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_48",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 0,
+        "29": 13,
+        "43": 17,
+        "71": 14,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_49",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 28,
+        "29": 42,
+        "43": 32,
+        "71": 53,
+        "101": 48
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_5",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 6928,
+        "29": 6290,
+        "43": 7329,
+        "71": 6103,
+        "101": 6098
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_50",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 85,
+        "29": 101,
+        "43": 82,
+        "71": 98,
+        "101": 64
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_51",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 144,
+        "29": 132,
+        "43": 152,
+        "71": 159,
+        "101": 155
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_52",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 12,
+        "29": 13,
+        "43": 0,
+        "71": 14,
+        "101": 16
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_53",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 640,
+        "29": 464,
+        "43": 651,
+        "71": 737,
+        "101": 642
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_54",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 2,
+        "29": 6,
+        "43": 6,
+        "71": 8,
+        "101": 5
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_56",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 1,
+        "29": 1,
+        "43": 2,
+        "71": 2,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_57",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 9,
+        "43": 20,
+        "71": 9,
+        "101": 18
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_58",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 3,
+        "29": 3,
+        "43": 3,
+        "71": 2,
+        "101": 0
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_6",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 809,
+        "29": 615,
+        "43": 1011,
+        "71": 928,
+        "101": 649
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_60",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 42,
+        "29": 30,
+        "43": 45,
+        "71": 41,
+        "101": 34
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_61",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 44,
+        "29": 38,
+        "43": 56,
+        "71": 58,
+        "101": 38
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_62",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 50,
+        "29": 48,
+        "43": 60,
+        "71": 63,
+        "101": 63
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_63",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 315,
+        "29": 375,
+        "43": 344,
+        "71": 327,
+        "101": 257
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_64",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 115,
+        "29": 108,
+        "43": 136,
+        "71": 89,
+        "101": 60
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_65",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 24,
+        "29": 27,
+        "43": 24,
+        "71": 16,
+        "101": 7
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_66",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 375,
+        "29": 436,
+        "43": 625,
+        "71": 580,
+        "101": 590
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_67",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 3,
+        "29": 2,
+        "43": 3,
+        "71": 4,
+        "101": 3
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_69",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 10,
+        "29": 10,
+        "43": 13,
+        "71": 9,
+        "101": 12
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_7",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 4,
+        "29": 7,
+        "43": 5,
+        "71": 5,
+        "101": 3
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_70",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 1,
+        "29": 1,
+        "43": 1,
+        "71": 1,
+        "101": 1
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_71",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 67,
+        "29": 31,
+        "43": 71,
+        "71": 13,
+        "101": 41
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_72",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 22,
+        "29": 28,
+        "43": 30,
+        "71": 28,
+        "101": 31
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_73",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 146,
+        "29": 171,
+        "43": 189,
+        "71": 183,
+        "101": 204
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_75",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 980,
+        "29": 1192,
+        "43": 1168,
+        "71": 1404,
+        "101": 1433
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_76",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 40,
+        "29": 24,
+        "43": 30,
+        "71": 27,
+        "101": 27
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_77",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 90,
+        "29": 157,
+        "43": 95,
+        "71": 187,
+        "101": 185
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_78",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 126,
+        "29": 172,
+        "43": 133,
+        "71": 172,
+        "101": 164
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_8",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 766,
+        "29": 864,
+        "43": 855,
+        "71": 971,
+        "101": 569
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_80",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 68,
+        "29": 56,
+        "43": 76,
+        "71": 78,
+        "101": 32
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_81",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 15,
+        "29": 8,
+        "43": 20,
+        "71": 14,
+        "101": 16
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_83",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 14,
+        "29": 15,
+        "43": 14,
+        "71": 16,
+        "101": 18
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_84",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 7,
+        "29": 7,
+        "43": 4,
+        "71": 2,
+        "101": 7
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_85",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 14,
+        "29": 8,
+        "43": 18,
+        "71": 14,
+        "101": 18
+      }
+    },
+    {
+      "source": "Chemical",
+      "relation": "reverse_SSI_DDI_type_9",
+      "target": "Chemical",
+      "edge_counts": {
+        "17": 2504,
+        "29": 2639,
+        "43": 2713,
+        "71": 2732,
+        "101": 2616
+      }
+    },
+    {
+      "source": "Disease",
+      "relation": "ClinPGx_Disease_to_Disease",
+      "target": "Disease",
+      "edge_counts": {
+        "17": 11,
+        "29": 11,
+        "43": 11,
+        "71": 11,
+        "101": 11
+      }
+    },
+    {
+      "source": "Disease",
+      "relation": "ClinPGx_Disease_to_Gene",
+      "target": "Gene",
+      "edge_counts": {
+        "17": 3956,
+        "29": 3956,
+        "43": 3956,
+        "71": 3956,
+        "101": 3956
+      }
+    },
+    {
+      "source": "Disease",
+      "relation": "ClinPGx_Disease_to_Haplotype",
+      "target": "Haplotype",
+      "edge_counts": {
+        "17": 3089,
+        "29": 3089,
+        "43": 3089,
+        "71": 3089,
+        "101": 3089
+      }
+    },
+    {
+      "source": "Disease",
+      "relation": "ClinPGx_Disease_to_Variant",
+      "target": "Variant",
+      "edge_counts": {
+        "17": 4356,
+        "29": 4356,
+        "43": 4356,
+        "71": 4356,
+        "101": 4356
+      }
+    },
+    {
+      "source": "Disease",
+      "relation": "reverse_ClinPGx_Disease_to_Disease",
+      "target": "Disease",
+      "edge_counts": {
+        "17": 11,
+        "29": 11,
+        "43": 11,
+        "71": 11,
+        "101": 11
+      }
+    },
+    {
+      "source": "Gene",
+      "relation": "ClinPGx_Gene_to_Gene",
+      "target": "Gene",
+      "edge_counts": {
+        "17": 1276,
+        "29": 1276,
+        "43": 1276,
+        "71": 1276,
+        "101": 1276
+      }
+    },
+    {
+      "source": "Gene",
+      "relation": "ClinPGx_Gene_to_Haplotype",
+      "target": "Haplotype",
+      "edge_counts": {
+        "17": 145,
+        "29": 145,
+        "43": 145,
+        "71": 145,
+        "101": 145
+      }
+    },
+    {
+      "source": "Gene",
+      "relation": "ClinPGx_Gene_to_Variant",
+      "target": "Variant",
+      "edge_counts": {
+        "17": 390,
+        "29": 390,
+        "43": 390,
+        "71": 390,
+        "101": 390
+      }
+    },
+    {
+      "source": "Gene",
+      "relation": "Reactome_membership",
+      "target": "Pathway",
+      "edge_counts": {
+        "17": 28733,
+        "29": 28733,
+        "43": 28733,
+        "71": 28733,
+        "101": 28733
+      }
+    },
+    {
+      "source": "Gene",
+      "relation": "STRING_functional",
+      "target": "Gene",
+      "edge_counts": {
+        "17": 26870,
+        "29": 26870,
+        "43": 26870,
+        "71": 26870,
+        "101": 26870
+      }
+    },
+    {
+      "source": "Gene",
+      "relation": "reverse_ClinPGx_Disease_to_Gene",
+      "target": "Disease",
+      "edge_counts": {
+        "17": 3956,
+        "29": 3956,
+        "43": 3956,
+        "71": 3956,
+        "101": 3956
+      }
+    },
+    {
+      "source": "Gene",
+      "relation": "reverse_ClinPGx_Gene_to_Gene",
+      "target": "Gene",
+      "edge_counts": {
+        "17": 1276,
+        "29": 1276,
+        "43": 1276,
+        "71": 1276,
+        "101": 1276
+      }
+    },
+    {
+      "source": "Gene",
+      "relation": "reverse_STRING_functional",
+      "target": "Gene",
+      "edge_counts": {
+        "17": 26870,
+        "29": 26870,
+        "43": 26870,
+        "71": 26870,
+        "101": 26870
+      }
+    },
+    {
+      "source": "Haplotype",
+      "relation": "reverse_ClinPGx_Disease_to_Haplotype",
+      "target": "Disease",
+      "edge_counts": {
+        "17": 3089,
+        "29": 3089,
+        "43": 3089,
+        "71": 3089,
+        "101": 3089
+      }
+    },
+    {
+      "source": "Haplotype",
+      "relation": "reverse_ClinPGx_Gene_to_Haplotype",
+      "target": "Gene",
+      "edge_counts": {
+        "17": 145,
+        "29": 145,
+        "43": 145,
+        "71": 145,
+        "101": 145
+      }
+    },
+    {
+      "source": "Pathway",
+      "relation": "reverse_Reactome_membership",
+      "target": "Gene",
+      "edge_counts": {
+        "17": 28733,
+        "29": 28733,
+        "43": 28733,
+        "71": 28733,
+        "101": 28733
+      }
+    },
+    {
+      "source": "Variant",
+      "relation": "reverse_ClinPGx_Disease_to_Variant",
+      "target": "Disease",
+      "edge_counts": {
+        "17": 4356,
+        "29": 4356,
+        "43": 4356,
+        "71": 4356,
+        "101": 4356
+      }
+    },
+    {
+      "source": "Variant",
+      "relation": "reverse_ClinPGx_Gene_to_Variant",
+      "target": "Gene",
+      "edge_counts": {
+        "17": 390,
+        "29": 390,
+        "43": 390,
+        "71": 390,
+        "101": 390
+      }
+    }
+  ]
+}

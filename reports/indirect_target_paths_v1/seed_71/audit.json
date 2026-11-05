@@ -1,0 +1,12 @@
+{
+  "seed": 71,
+  "train_positive_pairs": 3524,
+  "pairs_with_two_hop_clinpgx_paths": 369,
+  "pairs_with_variant_paths": 202,
+  "pairs_with_haplotype_paths": 193,
+  "pairs_with_disease_paths": 0,
+  "total_shared_intermediates_by_type": {
+    "Haplotype": 474,
+    "Variant": 916
+  }
+}

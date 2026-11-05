@@ -1,0 +1,68 @@
+{
+  "audit": "clinpgx_evidence_consistency_v1",
+  "seed": 17,
+  "scope": "Retained nonchemical ClinPGx relationships",
+  "test_supervision_accessed": false,
+  "families": {
+    "Disease__Gene": {
+      "edges": 3956,
+      "unique_endpoint_pairs": 3956,
+      "pairs_with_multiple_evidence_edges": 0,
+      "pairs_with_conflicting_states": 0,
+      "association_state_patterns": {
+        "associated": 3397,
+        "ambiguous": 380,
+        "not associated": 179
+      }
+    },
+    "Gene__Gene": {
+      "edges": 1276,
+      "unique_endpoint_pairs": 1276,
+      "pairs_with_multiple_evidence_edges": 0,
+      "pairs_with_conflicting_states": 0,
+      "association_state_patterns": {
+        "associated": 1276
+      }
+    },
+    "Gene__Variant": {
+      "edges": 390,
+      "unique_endpoint_pairs": 390,
+      "pairs_with_multiple_evidence_edges": 0,
+      "pairs_with_conflicting_states": 0,
+      "association_state_patterns": {
+        "associated": 390
+      }
+    },
+    "Gene__Haplotype": {
+      "edges": 145,
+      "unique_endpoint_pairs": 145,
+      "pairs_with_multiple_evidence_edges": 0,
+      "pairs_with_conflicting_states": 0,
+      "association_state_patterns": {
+        "associated": 145
+      }
+    },
+    "Disease__Variant": {
+      "edges": 4356,
+      "unique_endpoint_pairs": 4356,
+      "pairs_with_multiple_evidence_edges": 0,
+      "pairs_with_conflicting_states": 0,
+      "association_state_patterns": {
+        "associated": 4179,
+        "not associated": 92,
+        "ambiguous": 85
+      }
+    },
+    "Disease__Haplotype": {
+      "edges": 3089,
+      "unique_endpoint_pairs": 3089,
+      "pairs_with_multiple_evidence_edges": 0,
+      "pairs_with_conflicting_states": 0,
+      "association_state_patterns": {
+        "associated": 1888,
+        "ambiguous": 706,
+        "not associated": 495
+      }
+    }
+  }
+}

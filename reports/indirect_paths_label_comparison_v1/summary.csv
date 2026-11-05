@@ -1,0 +1,11 @@
+seed,label,pairs,pairs_with_two_hop_paths,percentage_with_paths
+17,explicit_negative,158,44,27.85
+17,positive,3483,391,11.23
+29,explicit_negative,163,41,25.15
+29,positive,3336,357,10.7
+43,explicit_negative,156,44,28.21
+43,positive,3384,369,10.9
+71,explicit_negative,163,43,26.38
+71,positive,3524,369,10.47
+101,explicit_negative,166,43,25.9
+101,positive,3380,382,11.3

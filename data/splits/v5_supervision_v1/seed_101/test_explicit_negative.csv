@@ -1,0 +1,17 @@
+pair_id,drug_id,gene_id,association,source_record_count,drug_node,gene_node,partition
+e63edbce41c43704d4d0,PA10233,PA131,not associated,2,Chemical:PA10233,Gene:PA131,test
+79268f0378b3adfa8ad5,PA164747026,PA28469,not associated,2,Chemical:PA164747026,Gene:PA28469,test
+a49e9367c27d9b75f7a8,PA165860521,PA130,not associated,2,Chemical:PA165860521,Gene:PA130,test
+561b3e19234042874f1f,PA166160634,PA134963132,not associated,2,Chemical:PA166160634,Gene:PA134963132,test
+76219e36fff667476ba8,PA448771,PA130,not associated,2,Chemical:PA448771,Gene:PA130,test
+aa0a7489b83dcccbf8ca,PA448771,PA131,not associated,2,Chemical:PA448771,Gene:PA131,test
+ef990bf6cf0443ae1c3c,PA448771,PA183,not associated,2,Chemical:PA448771,Gene:PA183,test
+ce48993f580fdab4761e,PA448771,PA352,not associated,2,Chemical:PA448771,Gene:PA352,test
+196c421b694f546c4665,PA448771,PA37784,not associated,2,Chemical:PA448771,Gene:PA37784,test
+634cbd5b18d7bc9b6fd6,PA449247,PA183,not associated,2,Chemical:PA449247,Gene:PA183,test
+5eff5d00a731527cb5d1,PA449319,PA37,not associated,2,Chemical:PA449319,Gene:PA37,test
+1881a71f76309a859bf4,PA449957,PA128,not associated,2,Chemical:PA449957,Gene:PA128,test
+daaa7963203b86080521,PA450626,PA131,not associated,2,Chemical:PA450626,Gene:PA131,test
+4222931748df14f106ab,PA450947,PA28469,not associated,2,Chemical:PA450947,Gene:PA28469,test
+573a17d550db8500dd98,PA451877,PA183,not associated,2,Chemical:PA451877,Gene:PA183,test
+6b9ce95cbcf4ecff6010,PA7000,PA131,not associated,2,Chemical:PA7000,Gene:PA131,test

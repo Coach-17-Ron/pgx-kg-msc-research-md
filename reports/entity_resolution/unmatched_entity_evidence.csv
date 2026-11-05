@@ -1,0 +1,716 @@
+entity_type,entity_id,names,endpoint_records,association_states,evidence_types,connected_entity_types
+Disease,PA150516584,Homocysteinemia,2,associated,MultilinkAnnotation,Gene
+Disease,PA166120928,erythema exudativum multiforme,2,associated,MultilinkAnnotation,Gene
+Disease,PA166128826,multi-core congenital myopathy,2,associated,MultilinkAnnotation,Gene
+Disease,PA166128827,exertional rhabdomyolysis,2,associated,MultilinkAnnotation,Gene
+Disease,PA446916,"Sleep Apnea, Obstructive",2,associated,MultilinkAnnotation,Gene
+Gene,PA27114,CYP3A,6,associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA165980634,CYP2C19*1,382,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816576,CYP2D6*1,330,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165980635,CYP2C19*2,326,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,MultilinkAnnotation,VariantAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation | MultilinkAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816579,CYP2D6*4,306,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165816544,CYP2C9*3,298,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,MultilinkAnnotation,VariantAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,LabelAnnotation | GuidelineAnnotation,VariantAnnotation | LabelAnnotation | LabelAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166128219,CYP3A5*3,298,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,MultilinkAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | MultilinkAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166128213,CYP3A5*1,284,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816542,CYP2C9*1,272,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816582,CYP2D6*10,254,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165948092,CYP2D6*5,240,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166115842,UGT1A1*28,240,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,LabelAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation | LabelAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816543,CYP2C9*2,238,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,MultilinkAnnotation,VariantAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,LabelAnnotation | GuidelineAnnotation,VariantAnnotation | LabelAnnotation | LabelAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166115841,UGT1A1*1,216,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816533,CYP2C19*17,208,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816578,CYP2D6*3,204,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165980636,CYP2C19*3,202,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816577,CYP2D6*2,194,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819201,CYP3A4*1,182,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816581,CYP2D6*6,172,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165816584,CYP2D6*41,164,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166048675,GSTM1 null,140,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166048680,CYP3A4*22,140,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,MultilinkAnnotation,VariantAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166048676,GSTM1 non-null,128,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165818750,CYP2B6*1,126,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165818762,CYP2B6*6,120,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166048678,GSTT1 null,118,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166048679,GSTT1 non-null,108,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165988479,CYP2D6*1xN,106,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166116466,SLC6A4 HTTLPR short form (S allele),102,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166116465,SLC6A4 HTTLPR long form (L allele),100,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819268,TPMT*1,90,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819270,TPMT*3A,88,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816583,CYP2D6*17,84,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165958685,CYP2C8*3,84,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166115858,UGT1A1*6,84,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165988480,CYP2D6*2xN,82,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819272,TPMT*3C,80,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | GuidelineAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165948317,CYP2D6*9,80,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166242948,CYP2C8*1,70,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819269,TPMT*2,64,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | GuidelineAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165924690,CYP2A6*1,64,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951644,HLA-DRB1*07:01,62,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819265,SLCO1B1*15,60,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819240,CYP3A4*18,58,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165947827,G6PD A- 202A_376G,58,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165954769,HLA-B*15:02,58,ambiguous | associated | not associated,"ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165980914,CYP2A6*9,58,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819255,SLCO1B1*5,56,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165981641,SLCO1B1*1,56,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165816524,CYP2C19*8,54,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819244,CYP3A4*20,54,associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165924721,CYP2A6*4,54,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819221,CYP3A4*3,50,associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165952269,HLA-DRB1*15:01,50,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165987830,HLA-B*57:01,50,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation | LabelAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816525,CYP2C19*9,48,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165818760,CYP2B6*5,48,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165951320,HLA-DRB1*01:01,48,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165988487,CYP2D6*35,48,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166128233,CYP3A5*6,48,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,MultilinkAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165947826,G6PD B (reference),46,associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA165987831,HLA-B*58:01,46,ambiguous | associated | not associated,"ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166115844,UGT1A1*37,46,ambiguous | associated | not associated,"ClinicalAnnotation,GuidelineAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166181185,CYP2D6*14,46,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165924731,CYP2A6*7,44,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165954643,HLA-B*13:01,44,ambiguous | associated | not associated,"ClinicalAnnotation,MultilinkAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819271,TPMT*3B,42,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | GuidelineAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816527,CYP2C19*11,40,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165955505,HLA-B*38:02,40,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165958686,CYP2C8*4,40,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165980637,CYP2C19*4,40,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165949098,NAT2*4,38,associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165954030,HLA-A*31:01,38,ambiguous | associated | not associated,"ClinicalAnnotation,GuidelineAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation,LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166123427,HLA-A*02:01,38,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816552,CYP2C9*11,36,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819236,CYP3A4*16,36,associated | not associated,"ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Gene
+Haplotype,PA165948318,CYP2D6*29,36,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956201,HLA-B*51:01,36,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165988488,CYP2D6*36,36,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166123426,HLA-C*08:01,36,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166245585,CYP3A4*29,36,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165816547,CYP2C9*6,34,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165818757,CYP2B6*4,34,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165818807,CYP2B6*9,34,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819239,CYP3A4*17,34,associated,"ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Gene
+Haplotype,PA165957046,HLA-C*04:01,34,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165958103,HLA-DQB1*06:02,34,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166117146,SLC6A4 L allele-rs25531T,34,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA166123425,HLA-C*03:02,34,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165816526,CYP2C19*10,32,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819226,CYP3A4*8,32,associated | not associated,"ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819229,CYP3A4*11,32,associated | not associated,"ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Gene
+Haplotype,PA165819232,CYP3A4*14,32,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165951292,HLA-DQA1*02:01,32,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165955628,HLA-B*40:01,32,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166115837,CYP3A4*24,32,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165816529,CYP2C19*13,30,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165816532,CYP2C19*16,30,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165816535,CYP2C19*19,30,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165819220,CYP3A4*2,30,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165819223,CYP3A4*5,30,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165819279,TPMT*9,30,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165924735,CYP2A6*10,30,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165955543,HLA-B*39:01,30,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165957286,HLA-C*06:02,30,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165981635,NAT2*6,30,associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA165981636,NAT2*7,30,associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA166115836,CYP3A4*23,30,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166121127,"G6PD Mediterranean, Dallas, Panama, Sassari, Cagliari, Birmingham",30,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166123321,CYP2D6*81,30,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166128234,CYP3A5*7,30,associated,"ClinicalAnnotation | ClinicalAnnotation,MultilinkAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166245587,CYP3A4*31,30,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166245588,CYP3A4*32,30,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165816546,CYP2C9*5,28,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165818765,CYP2B6*7,28,associated | not associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA165949099,NAT2*16 | NAT2*5A,28,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165954745,HLA-B*15:01,28,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165958158,HLA-DQB1*02:01,28,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165958180,HLA-DQB1*03:03,28,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165971559,CYP2D6*7,28,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166115845,UGT1A1*60,28,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166121153,"G6PD Canton, Taiwan-Hakka, Gifu-like, Agrigento-like",28,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166123327,CYP2D6*87,28,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166123333,CYP2D6*93,28,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166123428,HLA-A*33:03,28,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166131620,NUDT15*2,28,associated,"ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166131621,NUDT15*3,28,associated,"ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166245590,CYP3A4*34,28,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165816549,CYP2C9*8,26,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,MultilinkAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165818808,CYP2B6*18,26,associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819222,CYP3A4*4,26,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819227,CYP3A4*9,26,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165819243,CYP3A4*19,26,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165953564,HLA-A*24:02,26,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165955500,HLA-B*38:01,26,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165955913,HLA-B*44:03,26,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165958077,HLA-DQB1*05:02,26,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165981640,NAT2*14,26,associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA166123330,CYP2D6*90,26,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166245589,CYP3A4*33,26,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165816530,CYP2C19*14,24,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165816531,CYP2C19*15,24,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165816537,CYP2C19*23,24,ambiguous | associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165819228,CYP3A4*10,24,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165819233,CYP3A4*15,24,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165951493,HLA-DRB1*04:01,24,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165954366,HLA-B*07:02,24,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165958684,CYP2C8*2,24,associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166115843,UGT1A1*36,24,ambiguous | associated,"ClinicalAnnotation,GuidelineAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA166117147,SLC6A4 L allele-rs25531C,24,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA166123336,CYP2D6*95,24,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166123339,CYP2D6*98,24,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166131619,NUDT15*1,24,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166245584,CYP3A4*28,24,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165816554,CYP2C9*13,22,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165819230,CYP3A4*12,22,associated,"ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Gene
+Haplotype,PA165819282,TPMT*12,22,associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165924744,CYP2A6*17,22,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951678,HLA-DRB1*08:03,22,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165954816,HLA-B*15:27,22,associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165955215,HLA-B*35:01,22,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956674,HLA-B*59:01,22,associated,"ClinicalAnnotation,VariantAnnotation | MultilinkAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165981634,NAT2*5,22,associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA166123331,CYP2D6*91,22,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165816522,CYP2C19*6,20,associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165816534,CYP2C19*18,20,ambiguous | associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165819231,CYP3A4*13,20,associated,"ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Gene
+Haplotype,PA165819251,SLCO1B1*37,20,ambiguous | associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951978,HLA-DRB1*13:02,20,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165952839,HLA-A*02:07,20,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165953358,HLA-A*11:01,20,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956083,HLA-B*46:01,20,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956704,HLA-C*01:02,20,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165957396,HLA-C*07:02,20,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165980638,CYP2C19*5,20,associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,LabelAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165988484,CYP2D6*21,20,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166117621,UGT1A6*2a,20,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166123329,CYP2D6*89,20,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166123338,CYP2D6*97,20,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165819225,CYP3A4*7,18,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165819276,TPMT*6,18,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165924719,CYP2A6*2,18,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165948045,CYP3A7*1A,18,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165948047,CYP3A7*1C,18,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165949138,NAT2*1 | NAT2*12A,18,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165951734,HLA-DRB1*09:01,18,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951763,HLA-DRB1*11:01,18,associated | not associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA165952609,HLA-A*01:01,18,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165952829,HLA-A*02:06,18,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954787,HLA-B*15:11,18,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165954809,HLA-B*15:21,18,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165955651,HLA-B*40:02,18,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956366,HLA-B*52:01,18,associated | not associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA165956881,HLA-C*03:04,18,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165957818,HLA-C*14:02,18,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165958073,HLA-DQB1*05:01,18,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165984975,UGT2B15*1,18,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165984976,UGT2B15*2,18,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166115865,UGT1A1*27,18,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166117639,UGT1A7*3,18,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166123328,CYP2D6*88,18,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166123429,HLA-B*48:01,18,ambiguous | associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166131623,NUDT15*5,18,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166181184,CYP2D6*114,18,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165948040,CYP2E1*5B,16,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951530,HLA-DRB1*04:06,16,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165952368,HLA-DRB1*16:02,16,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165953622,HLA-A*24:07,16,associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954547,HLA-B*08:01,16,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165954649,HLA-B*13:02,16,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165955891,HLA-B*44:02,16,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956438,HLA-B*54:01,16,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956471,HLA-B*55:02,16,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956528,HLA-B*56:01,16,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165958162,HLA-DQB1*02:02,16,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166123293,CYP2C19*30,16,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166123296,CYP2C19*33,16,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166123332,CYP2D6*92,16,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166123337,CYP2D6*96,16,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166123430,HLA-DRB1*03:01,16,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166128737,CYP2D6*94,16,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166131622,NUDT15*4,16,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166171119,DPYD c.2846A>T,16,associated,"GuidelineAnnotation | GuidelineAnnotation,LabelAnnotation | GuidelineAnnotation,LabelAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819278,TPMT*8,14,ambiguous | associated,"ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819291,TPMT*21,14,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819295,TPMT*24,14,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165924691,CYP2A6*46,14,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165924749,CYP2A6*20,14,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951275,HLA-DQA1*01:02,14,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165951930,HLA-DRB1*12:02,14,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165952289,HLA-DRB1*15:02,14,ambiguous | associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165953186,HLA-A*03:01,14,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954144,HLA-A*33:01,14,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954803,HLA-B*15:18,14,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165955030,HLA-B*18:01,14,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956463,HLA-B*55:01,14,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165957192,HLA-C*05:01,14,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165957827,HLA-C*14:03,14,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165957859,HLA-C*15:02,14,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165958117,HLA-DQB1*06:09,14,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165971569,CYP2D6*18,14,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971594,CYP2D6*40,14,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165980915,CYP2A6*12,14,ambiguous | associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166005224,TPMT*33,14,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166005225,TPMT*34,14,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166123294,CYP2C19*31,14,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166171120,"DPYD c.1129-5923C>G, c.1236G>A (HapB3)",14,associated,"GuidelineAnnotation | GuidelineAnnotation,LabelAnnotation | GuidelineAnnotation,LabelAnnotation,VariantAnnotation | GuidelineAnnotation,VariantAnnotation | LabelAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819264,SLCO1B1*14,12,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165924736,CYP2A6*11,12,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951133,HLA-DPB1*04:01,12,associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA165951340,HLA-DRB1*01:02,12,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951504,HLA-DRB1*04:03,12,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951511,HLA-DRB1*04:04,12,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165951674,HLA-DRB1*08:02,12,associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165953825,HLA-A*26:01,12,associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954812,HLA-B*15:25,12,associated | not associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA165954826,HLA-B*15:35,12,associated | not associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA165955044,HLA-B*18:02,12,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165955565,HLA-B*39:09,12,associated | not associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA165956231,HLA-B*51:02,12,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956532,HLA-B*56:02,12,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956863,HLA-C*03:03,12,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165957372,HLA-C*07:01,12,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165957658,HLA-C*08:02,12,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165958175,HLA-DQB1*03:02,12,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165971582,CYP2D6*31,12,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166001447,CYP2D6*39,12,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166123292,CYP2C19*29,12,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166123295,CYP2C19*32,12,associated,VariantAnnotation,Chemical
+Haplotype,PA166123455,CYP2D6*4xN,12,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166151814,NUDT15*6,12,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165816555,CYP2C9*14,10,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165816573,CYP2C9*29,10,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165818809,CYP2B6*22,10,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819274,TPMT*4,10,associated,"ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation",Chemical | Gene
+Haplotype,PA165819277,TPMT*7,10,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819280,TPMT*10,10,associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819283,TPMT*13,10,associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819286,TPMT*16,10,associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819287,TPMT*17,10,associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819288,TPMT*18,10,associated,"ClinicalAnnotation | ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation",Chemical | Disease | Gene
+Haplotype,PA165860685,CYP4F2*1,10,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165860687,CYP4F2*3,10,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165924748,CYP2A6*19,10,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165924752,CYP2A6*23,10,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165924756,CYP2A6*26,10,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165947830,G6PD Mediterranean Haplotype,10,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165948032,CYP2E1*1A,10,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951517,HLA-DRB1*04:05,10,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165951669,HLA-DRB1*08:01,10,associated,ClinicalAnnotation | VariantAnnotation,Chemical | Disease
+Haplotype,PA165952819,HLA-A*02:03,10,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165955262,HLA-B*35:05,10,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165955266,HLA-B*35:08,10,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165955851,HLA-B*41:01,10,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165957722,HLA-C*12:02,10,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165958462,NAT1*4,10,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165958463,NAT1*3,10,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165958465,NAT1*10,10,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165971565,CYP2D6*12,10,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971579,CYP2D6*27,10,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971584,CYP2D6*33,10,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165971617,CYP2D6*62,10,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971627,CYP2D6*75,10,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165980920,CYP2A6*35,10,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166005223,TPMT*32,10,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166117588,UGT1A4*1a,10,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166117597,UGT1A4*2,10,associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166123456,CYP2D6*10x2,10,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166171117,DPYD c.1905+1G>A (*2A),10,associated,"GuidelineAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation",Chemical | Gene
+Haplotype,PA166171118,DPYD c.1679T>G (*13),10,associated,"GuidelineAnnotation | GuidelineAnnotation,LabelAnnotation | LabelAnnotation",Chemical | Gene
+Haplotype,PA165816538,CYP2C19*24,8,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165816540,CYP2C19*26,8,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165816557,CYP2C9*16,8,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165816561,CYP2C9*33,8,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165818770,CYP2B6*11,8,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165818788,CYP2B6*26,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819224,CYP3A4*6,8,associated,"ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation | VariantAnnotation",Chemical | Gene
+Haplotype,PA165819275,TPMT*5,8,associated,"ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,VariantAnnotation",Chemical | Gene
+Haplotype,PA165819281,TPMT*11,8,associated,"GuidelineAnnotation | GuidelineAnnotation,VariantAnnotation",Chemical | Gene
+Haplotype,PA165819284,TPMT*14,8,associated,"ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation | GuidelineAnnotation,VariantAnnotation",Chemical | Gene
+Haplotype,PA165819285,TPMT*15,8,associated,"ClinicalAnnotation,GuidelineAnnotation,VariantAnnotation | GuidelineAnnotation",Chemical | Gene
+Haplotype,PA165860672,CYP1A1*1,8,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951131,HLA-DPB1*03:01,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951273,HLA-DQA1*01:01,8,associated | not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165951348,HLA-DRB1*01:03,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165951757,HLA-DRB1*10:01,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165952135,HLA-DRB1*14:01,8,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165952460,HLA-DRB5*01:01,8,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954792,HLA-B*15:12,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165954793,HLA-B*15:13,8,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165954811,HLA-B*15:24,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165954823,HLA-B*15:32,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165955118,HLA-B*27:05,8,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165955274,HLA-B*35:10,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165955559,HLA-B*39:05,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165955561,HLA-B*39:06,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165955566,HLA-B*39:10,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165956537,HLA-B*56:06,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165956680,HLA-B*67:01,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165956686,HLA-B*78:01,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165957085,HLA-C*04:03,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165957089,HLA-C*04:06,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165957090,HLA-C*04:07,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165957217,HLA-C*05:09,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165958003,HLA-C*18:01,8,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165958107,HLA-DQB1*06:04,8,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165958167,HLA-DQB1*03:01,8,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165959980,UGT1A3*1,8,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165959981,UGT1A3*2,8,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165971564,CYP2D6*11,8,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165971571,CYP2D6*20,8,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165971576,CYP2D6*24,8,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971578,CYP2D6*26,8,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971588,CYP2D6*35xN,8,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165971591,CYP2D6*37,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971596,CYP2D6*43,8,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165971600,CYP2D6*46,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165971601,CYP2D6*47,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971602,CYP2D6*48,8,ambiguous | associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971603,CYP2D6*49,8,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971604,CYP2D6*50,8,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971605,CYP2D6*51,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971608,CYP2D6*54,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971609,CYP2D6*55,8,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971619,CYP2D6*64,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971623,CYP2D6*71,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971624,CYP2D6*72,8,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165980916,CYP2A6*18,8,associated | not associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165988489,CYP2D6*45,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166117598,UGT1A4*3a,8,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166117614,UGT1A6*1a,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166117636,UGT1A7*1a,8,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA166117638,UGT1A7*2,8,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA166128210,CYP2C9*59,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166128211,CYP2C9*60,8,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166194413,DPYD c.2194G>A (*6),8,associated,GuidelineAnnotation,Chemical | Gene
+Haplotype,PA165816523,CYP2C19*7,6,associated,"ClinicalAnnotation,VariantAnnotation | LabelAnnotation",Chemical | Gene
+Haplotype,PA165818753,CYP2B6*2,6,ambiguous | associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165819183,CYP1A2*6,6,associated,GuidelineAnnotation | VariantAnnotation,Chemical | Gene
+Haplotype,PA165819184,CYP1A2*7,6,associated,"GuidelineAnnotation | GuidelineAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease | Gene
+Haplotype,PA165819293,TPMT*23,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165819296,TPMT*25,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165860673,CYP1A1*2A,6,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165924742,CYP2A6*15,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165924753,CYP2A6*24,6,ambiguous | associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165924755,CYP2A6*25,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165924757,CYP2A6*27,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165924758,CYP2A6*28,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165948041,CYP2E1*6,6,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165951282,HLA-DQA1*01:03,6,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165951501,HLA-DRB1*04:02,6,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165951926,HLA-DRB1*12:01,6,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165951968,HLA-DRB1*13:01,6,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165952201,HLA-DRB1*14:54,6,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165952297,HLA-DRB1*15:03,6,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165952408,HLA-DRB3*02:02,6,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165952475,HLA-DRB5*02:02,6,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165953920,HLA-A*29:01,6,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165953969,HLA-A*30:02,6,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954097,HLA-A*32:01,6,associated | not associated,"ClinicalAnnotation,MultilinkAnnotation,VariantAnnotation | ClinicalAnnotation,VariantAnnotation | MultilinkAnnotation",Chemical | Disease
+Haplotype,PA165954397,HLA-B*07:05,6,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954682,HLA-B*13:25,6,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954712,HLA-B*14:02,6,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954807,HLA-B*15:19,6,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165955138,HLA-B*27:09,6,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956139,HLA-B*48:04,6,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165956639,HLA-B*58:02,6,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165956777,HLA-C*02:02,6,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165956805,HLA-C*02:10,6,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165957428,HLA-C*07:04,6,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165957457,HLA-C*07:27,6,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165957868,HLA-C*15:05,6,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165957927,HLA-C*16:01,6,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165957985,HLA-C*17:01,6,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165958080,HLA-DQB1*05:03,6,ambiguous | associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165958097,HLA-DQB1*06:01,6,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165958105,HLA-DQB1*06:03,6,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165958226,HLA-DQB1*04:02,6,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165971560,CYP2D6*8,6,associated,ClinicalAnnotation | VariantAnnotation,Chemical
+Haplotype,PA165971606,CYP2D6*52,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971607,CYP2D6*53,6,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971614,CYP2D6*59,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166048683,CYP2C9*37,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166048685,CYP2C9*39,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166048688,CYP2C9*42,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166048689,CYP2C9*43,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166048691,CYP2C9*45,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166048692,CYP2C9*46,6,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166048696,CYP2C9*50,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166048698,CYP2C9*52,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166048701,CYP2C9*55,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166117272,CYP2B6*30,6,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166117278,CYP2B6*38,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA166119185,TPMT*37,6,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166129427,IFNL3 rs12979860 reference (C),6,associated,GuidelineAnnotation,Chemical
+Haplotype,PA166129428,IFNL3 rs12979860T,6,associated,GuidelineAnnotation,Chemical
+Haplotype,PA166219782,CYP2C9*62,6,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166245583,CYP3A4*26,6,associated,"ClinicalAnnotation,VariantAnnotation | GuidelineAnnotation",Chemical | Gene
+Haplotype,PA166257325,CYP2C9*72,6,associated,VariantAnnotation,Chemical
+Haplotype,PA166257327,CYP2C9*74,6,associated,VariantAnnotation,Chemical
+Haplotype,PA166363479,CYP1A2*35,6,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165816536,CYP2C19*22,4,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165816539,CYP2C19*25,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165816545,CYP2C9*4,4,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165816550,CYP2C9*9,4,ambiguous | associated,VariantAnnotation,Chemical
+Haplotype,PA165816553,CYP2C9*12,4,associated | not associated,VariantAnnotation,Chemical
+Haplotype,PA165816560,CYP2C9*31,4,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165816569,CYP2C9*24,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165816571,CYP2C9*27,4,ambiguous | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical | Disease
+Haplotype,PA165816574,CYP2C9*30,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165818781,CYP2B6*17,4,associated,VariantAnnotation,Chemical
+Haplotype,PA165818784,CYP2B6*19,4,associated,VariantAnnotation,Chemical
+Haplotype,PA165818812,CYP2B6*28,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165818813,CYP2B6*29,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165819181,CYP1A2*3,4,associated,GuidelineAnnotation,Chemical | Gene
+Haplotype,PA165819182,CYP1A2*4,4,associated,GuidelineAnnotation,Chemical | Gene
+Haplotype,PA165819185,CYP1A2*8,4,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165819259,SLCO1B1*9,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165924717,CYP2A6*1x2,4,ambiguous,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165924740,CYP2A6*13,4,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165924741,CYP2A6*14,4,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165947864,SLCO1B1*23,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165947872,SLCO1B1*31,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165949124,NAT2*6J,4,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165949129,NAT2*6O,4,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA165951121,HLA-DPB1*01:01,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165951139,HLA-DPB1*05:01,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165951154,HLA-DPB1*10:01,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165951184,HLA-DPB1*13:01,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165951542,HLA-DRB1*04:10,4,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165952142,HLA-DRB1*14:05,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165952366,HLA-DRB1*16:01,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165952388,HLA-DRB3*01:01,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165952843,HLA-A*02:10,4,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165953507,HLA-A*23:01,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165953634,HLA-A*24:20,4,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165953847,HLA-A*26:02,4,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165953964,HLA-A*30:01,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954210,HLA-A*34:01,4,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954243,HLA-A*68:01,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954348,HLA-A*74:01,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165954778,HLA-B*15:05,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165955134,HLA-B*27:06,4,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165955461,HLA-B*37:01,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165955663,HLA-B*40:03,4,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165955666,HLA-B*40:06,4,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165956579,HLA-B*57:03,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165957448,HLA-C*07:18,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165957665,HLA-C*08:03,4,not associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165957729,HLA-C*12:03,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA165971568,CYP2D6*15,4,associated,ClinicalAnnotation,Chemical
+Haplotype,PA165971574,CYP2D6*22,4,ambiguous | associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971575,CYP2D6*23,4,ambiguous | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971577,CYP2D6*25,4,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971580,CYP2D6*28,4,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971581,CYP2D6*30,4,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971583,CYP2D6*32,4,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971616,CYP2D6*61,4,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971618,CYP2D6*63,4,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971620,CYP2D6*65,4,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165971622,CYP2D6*70,4,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA165981617,CYP2E1*1,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA165988676,SLCO1B1*20,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA166048682,CYP2C9*36,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166048684,CYP2C9*38,4,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166048686,CYP2C9*40,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166048690,CYP2C9*44,4,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166048693,CYP2C9*47,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166048694,CYP2C9*48,4,associated | not associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166048699,CYP2C9*53,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166048700,CYP2C9*54,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166048703,CYP2C9*57,4,associated,VariantAnnotation,Chemical
+Haplotype,PA166115675,CYP2C19*28,4,associated | not associated,VariantAnnotation,Chemical
+Haplotype,PA166115839,NAT2*7G,4,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA166115850,UGT1A1*80,4,associated,GuidelineAnnotation,Chemical | Gene
+Haplotype,PA166117264,CYP2A6*38,4,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166117265,CYP2A6*39,4,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA166117267,CYP2A6*41,4,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA166117589,UGT1A4*1b,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166117625,UGT1A6*3a,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166117627,UGT1A6*4a,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166117633,UGT1A6*8,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166117680,UGT1A9*3a,4,associated,VariantAnnotation,Chemical | Disease
+Haplotype,PA166220483,UGT1A1*80+*28,4,associated,GuidelineAnnotation,Chemical | Gene
+Haplotype,PA166228161,CYP2D6*2x2,4,associated,LabelAnnotation,Chemical | Gene
+Haplotype,PA166245586,CYP3A4*30,4,associated,"ClinicalAnnotation,VariantAnnotation | VariantAnnotation",Chemical
+Haplotype,PA166257326,CYP2C9*73,4,associated,VariantAnnotation,Chemical
+Haplotype,PA166288241,HLA-B*35:02,4,associated,"ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166290060,CYP2B6*46,4,associated,VariantAnnotation,Chemical
+Haplotype,PA166290061,CYP2B6*47,4,associated,VariantAnnotation,Chemical
+Haplotype,PA166309214,CYP2A6*55,4,associated,"ClinicalAnnotation | ClinicalAnnotation,VariantAnnotation",Chemical | Disease
+Haplotype,PA166319541,HLA-DQA1*05,4,associated,ClinicalAnnotation,Chemical | Disease
+Haplotype,PA166363474,CYP1A2*30,4,associated,GuidelineAnnotation,Chemical | Gene
+Haplotype,PA165816551,CYP2C9*10,2,associated,VariantAnnotation,Chemical
+Haplotype,PA165816562,CYP2C9*34,2,not associated,VariantAnnotation,Chemical
+Haplotype,PA165816564,CYP2C9*19,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165816568,CYP2C9*23,2,not associated,VariantAnnotation,Chemical
+Haplotype,PA165818773,CYP2B6*13,2,not associated,VariantAnnotation,Chemical
+Haplotype,PA165818789,CYP2B6*27,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA165819262,SLCO1B1*12,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165819263,SLCO1B1*13,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165819290,TPMT*20,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165819292,TPMT*22,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165860675,CYP1A1*2C,2,associated,VariantAnnotation,Chemical
+Haplotype,PA165860677,CYP1A1*4,2,associated,VariantAnnotation,Chemical
+Haplotype,PA165924724,CYP2A6*47,2,associated,VariantAnnotation,Chemical
+Haplotype,PA165924729,CYP2A6*5,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165924730,CYP2A6*6,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165924743,CYP2A6*16,2,not associated,VariantAnnotation,Chemical
+Haplotype,PA165924750,CYP2A6*21,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165924751,CYP2A6*22,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165949164,SLCO1B1*16,2,not associated,VariantAnnotation,Chemical
+Haplotype,PA165951284,HLA-DQA1*01:04,2,associated,VariantAnnotation,Chemical
+Haplotype,PA165955249,HLA-B*35:03,2,associated,VariantAnnotation,Chemical
+Haplotype,PA165959982,UGT1A3*3,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165971585,CYP2D6*34,2,associated,VariantAnnotation,Chemical
+Haplotype,PA165971589,CYP2D6*36xN,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA165971592,CYP2D6*38,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA165971595,CYP2D6*42,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA165971597,CYP2D6*44,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA165971621,CYP2D6*69,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA165988481,CYP2D6*13,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA165988494,CYP2D6*56,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166005216,TPMT*19,2,ambiguous,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166005217,TPMT*26,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166005218,TPMT*27,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166005221,TPMT*30,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166005222,TPMT*31,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166048687,CYP2C9*41,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166048695,CYP2C9*49,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166048697,CYP2C9*51,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166048702,CYP2C9*56,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166115835,CYP3A4*21,2,associated,"ClinicalAnnotation,VariantAnnotation",Chemical
+Haplotype,PA166117652,UGT1A8*1a,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166117654,UGT1A8*2,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166117655,UGT1A8*3,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166122566,CYP2C9*58,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166123324,CYP2D6*84,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA166123340,CYP2D6*100,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA166123341,CYP2D6*101,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA166128094,CYP2C19*35,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166169821,CYP2D6*99,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166183240,CYP2D6*134,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA166257328,CYP2C9*75,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166274898,CYP2D6*153,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA166281715,CYP2D6*169,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA166299961,CYP2D6*4x2,2,associated,ClinicalAnnotation,Chemical
+Haplotype,PA166313069,CYP3A4*39,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166313070,CYP3A4*40,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166313071,CYP3A4*41,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166313072,CYP3A4*42,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166313073,CYP3A4*43,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166313074,CYP3A4*44,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166313076,CYP3A4*46,2,associated,VariantAnnotation,Chemical
+Haplotype,PA166363465,CYP1A2*1,2,associated,ClinicalAnnotation,Chemical
+Variant,PA166157959,G6PD deficiency,116,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157927,CYP2D6 poor metabolizer,60,ambiguous | associated | not associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157931,DPYD deficiency,24,ambiguous | associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157938,CYP2C19 poor metabolizer,20,associated | not associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157932,CYP2C9 poor metabolizer,14,associated | not associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157948,NAT2 slow acetylator,12,ambiguous | associated,VariantAnnotation,Chemical | Disease
+Variant,PA166252941,rs155333,12,associated,MultilinkAnnotation,Chemical | Disease
+Variant,PA166252981,rs6465938,12,associated,MultilinkAnnotation,Chemical | Disease
+Variant,PA166157904,TPMT poor metabolizer,10,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166200741,rs60910145,10,not associated,MultilinkAnnotation,Chemical | Disease
+Variant,PA166200761,rs73885319,10,not associated,MultilinkAnnotation,Chemical | Disease
+Variant,PA166200762,rs71785313,10,not associated,MultilinkAnnotation,Chemical | Disease
+Variant,PA166157958,DPYD poor metabolizer,8,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166337441,rs2229300,8,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157902,CYB5R3 deficiency,6,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157953,CYP2D6 poor metabolizers and intermediate metabolizers,6,not associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157954,CYP1A2 high activity,6,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166337421,rs2228224,6,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166394241,rs59569490,6,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157895,CYP2D6 poor metabolizers,4,associated,VariantAnnotation,Chemical
+Variant,PA166157901,CYP2C19 poor metabolizers and intermediate metabolizers,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157913,CYP2C19 intermediate metabolizer,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157923,EPHX1 poor metabolizer,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157939,CYP3A5 deficiency,4,not associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157942,CYP2C19 ultrarapid metabolizer,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157960,CYP2C19 poor metabolizer and intermediate metabolizer genotypes,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166157966,CYP1A2 low activity,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166161134,CYP2D6 normal metabolizer and ultrarapid metabolizer,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166161831,TPMT intermediate activity,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166161835,CYP2C19 extensive metabolizer,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166161836,TPMT low activity,4,associated,VariantAnnotation,Chemical
+Variant,PA166176886,rs116692768,4,associated,MultilinkAnnotation,Chemical
+Variant,PA166176887,rs76191705,4,associated,MultilinkAnnotation,Chemical
+Variant,PA166328661,rs1154831,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166350825,rs1282926098,4,associated,VariantAnnotation,Chemical
+Variant,PA166350830,rs373442191,4,associated,VariantAnnotation,Chemical
+Variant,PA166350832,rs1969136524,4,associated,VariantAnnotation,Chemical
+Variant,PA166350842,rs142421637,4,associated,VariantAnnotation,Chemical
+Variant,PA166350843,rs752695347,4,associated,VariantAnnotation,Chemical
+Variant,PA166350862,rs553968231,4,associated,VariantAnnotation,Chemical
+Variant,PA166350903,rs773494867,4,associated,VariantAnnotation,Chemical
+Variant,PA166350922,rs1969376664,4,associated,VariantAnnotation,Chemical
+Variant,PA166396181,rs1009122956,4,associated,VariantAnnotation,Chemical
+Variant,PA166396182,rs1621378,4,associated,VariantAnnotation,Chemical
+Variant,PA166396241,rs199654337,4,associated,VariantAnnotation,Chemical
+Variant,PA166396244,rs61555831,4,not associated,VariantAnnotation,Chemical
+Variant,PA166412241,rs10916819,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166412243,rs17103168,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166412244,rs2396243,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166412262,rs5841,4,associated,VariantAnnotation,Chemical | Disease
+Variant,PA166155419,rs4803418,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166157896,CYP2D6 extensive metabolizer genotype,2,associated,VariantAnnotation,Chemical
+Variant,PA166157897,CYP2C19 poor metabolizers,2,associated,VariantAnnotation,Chemical
+Variant,PA166157911,NAT2 deficiency,2,associated,VariantAnnotation,Disease
+Variant,PA166157917,CYP2D6 intermediate metabolizer,2,associated,VariantAnnotation,Chemical
+Variant,PA166157951,BCHE deficiency,2,associated,VariantAnnotation,Chemical
+Variant,PA166161055,rs137852330,2,associated,VariantAnnotation,Disease
+Variant,PA166161136,rs6941263,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166161137,rs113878252,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166161138,rs6065221,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166161875,rs11541076,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166162701,rs121908745,2,not associated,VariantAnnotation,Chemical
+Variant,PA166180454,rs533586,2,not associated,MultilinkAnnotation,Chemical
+Variant,PA166181038,rs168201,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166182152,rs7195994,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166184290,rs7824175,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166184291,rs10504151,2,not associated,MultilinkAnnotation,Chemical
+Variant,PA166184292,rs7836120,2,not associated,MultilinkAnnotation,Chemical
+Variant,PA166184294,rs1365098,2,not associated,MultilinkAnnotation,Chemical
+Variant,PA166184845,rs9891146,2,associated,MultilinkAnnotation,Disease
+Variant,PA166184846,rs17552189,2,associated,MultilinkAnnotation,Disease
+Variant,PA166184847,rs2381356,2,associated,MultilinkAnnotation,Disease
+Variant,PA166184886,rs4001926,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166184887,rs7247903,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166186234,rs3132297,2,not associated,MultilinkAnnotation,Chemical
+Variant,PA166186235,rs3818740,2,not associated,MultilinkAnnotation,Chemical
+Variant,PA166186236,rs6902771,2,not associated,MultilinkAnnotation,Chemical
+Variant,PA166197641,rs34066662,2,associated,MultilinkAnnotation,Disease
+Variant,PA166197642,rs58801820,2,associated,MultilinkAnnotation,Disease
+Variant,PA166197643,rs75168521,2,associated,MultilinkAnnotation,Disease
+Variant,PA166197644,rs78886294,2,associated,MultilinkAnnotation,Disease
+Variant,PA166197645,rs1890881,2,associated,MultilinkAnnotation,Disease
+Variant,PA166197646,rs74611272,2,associated,MultilinkAnnotation,Disease
+Variant,PA166197661,rs34214870,2,associated,MultilinkAnnotation,Disease
+Variant,PA166197841,rs7821592,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166197842,rs1577857,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166197843,rs77804065,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166197844,rs2291317,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166197845,rs7931459,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166197846,rs61667602,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166197861,rs1360983,2,associated,MultilinkAnnotation,Chemical
+Variant,PA166334141,rs777924668,2,associated,VariantAnnotation,Chemical
+Variant,PA166334144,rs527454384,2,associated,VariantAnnotation,Chemical
+Variant,PA166334146,rs777140014,2,associated,VariantAnnotation,Chemical
+Variant,PA166334161,rs746398875,2,associated,VariantAnnotation,Chemical
+Variant,PA166334162,rs762765702,2,associated,VariantAnnotation,Chemical
+Variant,PA166334163,rs774212320,2,associated,VariantAnnotation,Chemical
+Variant,PA166336961,rs4294451,2,associated,VariantAnnotation,Chemical
+Variant,PA166339141,rs137852517,2,associated,VariantAnnotation,Disease
+Variant,PA166350621,rs1968919352,2,associated,VariantAnnotation,Chemical
+Variant,PA166350821,rs141666881,2,associated,VariantAnnotation,Chemical
+Variant,PA166350823,rs750671397,2,associated,VariantAnnotation,Chemical
+Variant,PA166350826,rs1969255598,2,associated,VariantAnnotation,Chemical
+Variant,PA166350828,rs1248477767,2,associated,VariantAnnotation,Chemical
+Variant,PA166350901,rs772413158,2,associated,VariantAnnotation,Chemical
+Variant,PA166350925,rs138264188,2,associated,VariantAnnotation,Chemical
+Variant,PA166353341,rs11140490,2,associated,VariantAnnotation,Chemical
+Variant,PA166366421,rs397508166,2,associated,VariantAnnotation,Chemical
+Variant,PA166403561,rs1466428833,2,associated,VariantAnnotation,Chemical
+Variant,PA166410301,rs1361528097,2,associated,VariantAnnotation,Chemical
+Variant,PA166410323,rs1431015009,2,associated,VariantAnnotation,Chemical
+Variant,PA166410325,rs1393133490,2,associated,VariantAnnotation,Chemical
+Variant,PA166410361,rs1230912765,2,associated,VariantAnnotation,Chemical
+Variant,PA166410382,rs1058171,2,associated,VariantAnnotation,Chemical

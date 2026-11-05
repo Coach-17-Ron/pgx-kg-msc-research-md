@@ -1,0 +1,18 @@
+{
+  "ssi_drugs_with_candidate_matches": 562,
+  "source_ddi_rows": 191870,
+  "rows_both_drugs_matched": 42196,
+  "rows_exactly_one_drug_matched": 93724,
+  "rows_neither_drug_matched": 55950,
+  "matched_ddi_types": 74,
+  "unknown_interaction_type_rows": 18,
+  "directed_duplicate_rows": 0,
+  "reverse_direction_same_type_overlap": 0,
+  "matched_unique_drugs": 553,
+  "source_splits": {
+    "training": 115185,
+    "validation": 38348,
+    "testing": 38337
+  },
+  "status": "candidate_identity_matches_only"
+}

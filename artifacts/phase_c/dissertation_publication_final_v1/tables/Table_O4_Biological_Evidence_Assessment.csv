@@ -1,0 +1,4 @@
+Drug,Gene,Phenotype context,Evidence assessment,Interpretation,Selected PMID,Incident ClinPGx edges,Edges containing selected PMID,Publication overlap,Limitation
+Ketanserin,ABCB1,Drug disposition / exposure,Indirect transporter-based plausibility,No drug-specific genotype effect established,24084745,95,0,False,No overlap for selected PMID in audited incident edges
+Quinapril,ACE,Vascular or treatment response,Published drug-specific pharmacogenetic investigation,Clinical actionability not established by this analysis,15526248,40,0,False,No overlap for selected PMID in audited incident edges
+Iloperidone,EPM2A,Antipsychotic response / disease context,Indirect biological context with publication overlap,Not independently validated,27092952,1,1,True,Selected PMID already represented in audited edges

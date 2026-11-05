@@ -1,0 +1,80 @@
+{
+  "full": {
+    "edges": 183758,
+    "metrics": {
+      "MRR": 0.3874601223175109,
+      "Hits@1": 0.2631578947368421,
+      "Hits@5": 0.5473684210526316,
+      "Hits@10": 0.6631578947368421,
+      "Recall@10": 0.4539454697349434,
+      "evaluated_drugs": 95.0,
+      "total_drugs": 95.0,
+      "positive_pairs": 396.0
+    }
+  },
+  "remove_STRING": {
+    "edges": 130018,
+    "metrics": {
+      "MRR": 0.39033921344246936,
+      "Hits@1": 0.2631578947368421,
+      "Hits@5": 0.5578947368421052,
+      "Hits@10": 0.6736842105263158,
+      "Recall@10": 0.45131389078757495,
+      "evaluated_drugs": 95.0,
+      "total_drugs": 95.0,
+      "positive_pairs": 396.0
+    }
+  },
+  "remove_Reactome": {
+    "edges": 126292,
+    "metrics": {
+      "MRR": 0.3734476495469144,
+      "Hits@1": 0.23157894736842105,
+      "Hits@5": 0.5473684210526316,
+      "Hits@10": 0.6842105263157895,
+      "Recall@10": 0.4627173995595048,
+      "evaluated_drugs": 95.0,
+      "total_drugs": 95.0,
+      "positive_pairs": 396.0
+    }
+  },
+  "remove_ClinPGx": {
+    "edges": 157250,
+    "metrics": {
+      "MRR": 0.3459218696588728,
+      "Hits@1": 0.23157894736842105,
+      "Hits@5": 0.5052631578947369,
+      "Hits@10": 0.6526315789473685,
+      "Recall@10": 0.4327842333105491,
+      "evaluated_drugs": 95.0,
+      "total_drugs": 95.0,
+      "positive_pairs": 396.0
+    }
+  },
+  "remove_SSI_DDI": {
+    "edges": 137714,
+    "metrics": {
+      "MRR": 0.3874601223175109,
+      "Hits@1": 0.2631578947368421,
+      "Hits@5": 0.5473684210526316,
+      "Hits@10": 0.6631578947368421,
+      "Recall@10": 0.4539454697349434,
+      "evaluated_drugs": 95.0,
+      "total_drugs": 95.0,
+      "positive_pairs": 396.0
+    }
+  },
+  "no_edges": {
+    "edges": 0,
+    "metrics": {
+      "MRR": 0.3064600665541633,
+      "Hits@1": 0.14736842105263157,
+      "Hits@5": 0.47368421052631576,
+      "Hits@10": 0.6210526315789474,
+      "Recall@10": 0.39058042834358625,
+      "evaluated_drugs": 95.0,
+      "total_drugs": 95.0,
+      "positive_pairs": 396.0
+    }
+  }
+}

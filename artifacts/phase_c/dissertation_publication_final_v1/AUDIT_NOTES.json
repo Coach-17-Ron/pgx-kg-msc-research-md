@@ -1,0 +1,21 @@
+{
+  "primary_seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "primary_evaluation": "Drug-disjoint",
+  "metric_uncertainty": "Standard deviation across five seeds",
+  "special_scopes": {
+    "Figure 4.8": "Seed 17 only",
+    "Appendix A": "Seed 17 only",
+    "Objective 4 evidence": "Contextualisation, not clinical validation"
+  },
+  "source_verification_limitations": [
+    "Biological evidence categories are interpretive summaries and must be checked against the original cited papers.",
+    "Source attribution of graph relations requires original construction provenance; no automatic attribution made.",
+    "Figure visual collisions must be inspected in rendered output."
+  ]
+}

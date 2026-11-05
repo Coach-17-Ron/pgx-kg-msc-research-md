@@ -1,0 +1,16 @@
+seed,partition,drugs,positive_pairs,explicit_negative_pairs,ambiguous_pairs,distinct_positive_genes
+17,train,757,3483,158,533,1078
+17,validation,95,396,26,108,233
+17,test,95,389,18,30,233
+29,train,756,3336,163,545,1068
+29,validation,97,422,13,70,234
+29,test,94,510,26,56,321
+43,train,757,3384,156,558,1041
+43,validation,96,399,24,53,261
+43,test,94,485,22,60,296
+71,train,758,3524,163,536,1069
+71,validation,95,355,15,67,194
+71,test,94,389,24,68,249
+101,train,757,3380,166,540,1059
+101,validation,95,461,20,59,290
+101,test,95,427,16,72,266

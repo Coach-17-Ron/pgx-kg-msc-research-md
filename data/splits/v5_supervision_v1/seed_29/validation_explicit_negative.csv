@@ -1,0 +1,14 @@
+pair_id,drug_id,gene_id,association,source_record_count,drug_node,gene_node,partition
+8d25e7eb3ba4ece8ecb8,PA165110778,PA420,not associated,2,Chemical:PA165110778,Gene:PA420,validation
+8259a25a56ba56c40df8,PA165980594,PA244,not associated,2,Chemical:PA165980594,Gene:PA244,validation
+37ce6b5dd47f578c0ede,PA166183939,PA128,not associated,2,Chemical:PA166183939,Gene:PA128,validation
+51314796753da8711ac4,PA448817,PA124,not associated,2,Chemical:PA448817,Gene:PA124,validation
+f2e574ffd6bba3056953,PA448817,PA126,not associated,2,Chemical:PA448817,Gene:PA126,validation
+51752dbf74e352d3defe,PA449061,PA139,not associated,2,Chemical:PA449061,Gene:PA139,validation
+27d1da3d1b85df066711,PA449256,PA121,not associated,2,Chemical:PA449256,Gene:PA121,validation
+a6797bb5f4aad1c16dab,PA450911,PA35055,not associated,2,Chemical:PA450911,Gene:PA35055,validation
+ac0a23c70122ce63dfc7,PA450911,PA35072,not associated,2,Chemical:PA450911,Gene:PA35072,validation
+0b3fba487e1ef813b839,PA451201,PA139,not associated,2,Chemical:PA451201,Gene:PA139,validation
+480df7efab12992a35e6,PA451257,PA122,not associated,2,Chemical:PA451257,Gene:PA122,validation
+76d8a629eb2c0ae47e19,PA451257,PA139,not associated,2,Chemical:PA451257,Gene:PA139,validation
+4a504ca66694b239c203,PA451788,PA28469,not associated,2,Chemical:PA451788,Gene:PA28469,validation

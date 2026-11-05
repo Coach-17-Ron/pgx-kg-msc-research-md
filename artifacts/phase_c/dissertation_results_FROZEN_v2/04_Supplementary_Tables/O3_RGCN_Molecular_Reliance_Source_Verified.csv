@@ -1,0 +1,4 @@
+Condition,Validation_MRR,Seed,Analysis
+Original features,0.3874601223175109,17,Post-training input perturbation
+Fingerprints masked,0.19800597027805908,17,Post-training input perturbation
+Descriptors masked,0.35756233297595164,17,Post-training input perturbation

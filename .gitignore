@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+data/raw/
+data/processed/
+*.pt
+*.pth
+*.ckpt
+*.out
+*.err
+*.log
+.DS_Store
+
+# Source-derived graph exports pending redistribution review
+artifacts/graphs/
+
+# Slurm export job
+prepare_github_export.slurm
+github_export_*.out
+github_export_*.err
+
+# Archives requiring separate review
+*.zip
+
+# Editor backups
+*.bak

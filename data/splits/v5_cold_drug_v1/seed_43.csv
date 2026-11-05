@@ -1,0 +1,948 @@
+node_key,clinpgx_id,name,chemical_type,canonical_smiles,smiles_provenance,newly_recovered,positive_targets,structure_group,n_positive,split
+Chemical:PA10005,PA10005,adefovir dipivoxil,Prodrug,CC(C)(C)C(=O)OCOP(=O)(COCCn1cnc2c(N)ncnc21)OCOC(=O)C(C)(C)C,ClinPGx,False,7,80a50bca94b7bbb10939,7,validation
+Chemical:PA10026,PA10026,aripiprazole,Drug,O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1,ClinPGx,False,8,7a44fe9e062367594e5a,8,train
+Chemical:PA10034,PA10034,bosentan,Drug,COc1ccccc1Oc1c(NS(=O)(=O)c2ccc(C(C)(C)C)cc2)nc(-c2ncccn2)nc1OCCO,ClinPGx,False,2,8cbcb186e038a5a07965,2,validation
+Chemical:PA10035,PA10035,bromazepam,Drug,O=C1CN=C(c2ccccn2)c2cc(Br)ccc2N1,ClinPGx,False,2,84ef061faa52647d70a1,2,train
+Chemical:PA10049,PA10049,cyproterone,Drug,CC(=O)[C@@]1(O)CC[C@H]2[C@@H]3C=C(Cl)C4=CC(=O)[C@@H]5C[C@@H]5[C@]4(C)[C@H]3CC[C@@]21C,ClinPGx,False,1,365d972155f2e2d8baba,1,train
+Chemical:PA10066,PA10066,duloxetine,Drug,CNCC[C@H](Oc1cccc2ccccc12)c1cccs1,ClinPGx,False,13,4db02cee248d53ef2eee,13,train
+Chemical:PA10074,PA10074,escitalopram,Drug,CN(C)CCC[C@@]1(c2ccc(F)cc2)OCc2cc(C#N)ccc21,ClinPGx,False,13,5177d130c758ea477261,13,test
+Chemical:PA10075,PA10075,esomeprazole,Drug,COc1ccc2nc(S(=O)Cc3ncc(C)c(OC)c3C)[nH]c2c1,ClinPGx,False,2,65355663774c57b84300,2,validation
+Chemical:PA10079,PA10079,fenoterol,Drug,CC(Cc1ccc(O)cc1)NCC(O)c1cc(O)cc(O)c1,ClinPGx,False,1,24c5909c9d987a85455b,1,train
+Chemical:PA10084,PA10084,fosamprenavir,Drug,CC(C)CN(C[C@@H](OP(=O)(O)O)[C@H](Cc1ccccc1)NC(=O)O[C@H]1CCOC1)S(=O)(=O)c1ccc(N)cc1,ClinPGx,False,1,5de250d60240e7314fe3,1,train
+Chemical:PA10202,PA10202,telithromycin,Drug,CC[C@H]1OC(=O)[C@H](C)C(=O)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C)[C@H]2O)[C@@](C)(OC)C[C@@H](C)C(=O)[C@H](C)[C@H]2N(CCCCn3cnc(-c4cccnc4)c3)C(=O)O[C@]12C,ClinPGx,False,2,7ea7d85428fe20c08f06,2,train
+Chemical:PA10204,PA10204,tenofovir,Prodrug,C[C@H](Cn1cnc2c(N)ncnc21)OCP(=O)(O)O,ClinPGx,False,12,a7550e29b78bfcb20316,12,validation
+Chemical:PA10226,PA10226,valdecoxib,Drug,Cc1onc(-c2ccccc2)c1-c1ccc(S(N)(=O)=O)cc1,ClinPGx,False,1,61ce01add3b8e3712d22,1,validation
+Chemical:PA10227,PA10227,valganciclovir,Drug,CC(C)[C@H](N)C(=O)OCC(CO)OCn1cnc2c(=O)nc(N)[nH]c21,ClinPGx,False,2,3db83ae284671a6bda53,2,train
+Chemical:PA10229,PA10229,vardenafil,Drug,CCCc1nc(C)c2c(=O)nc(-c3cc(S(=O)(=O)N4CCN(CC)CC4)ccc3OCC)[nH]n12,ClinPGx,False,1,52ea39c4c7cdf50a3749,1,train
+Chemical:PA10232,PA10232,vindesine,Drug,CC[C@]1(O)C[C@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(N)=O)[C@H](O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1,ClinPGx,False,2,caea56d0bbcc7a28a2e7,2,train
+Chemical:PA10233,PA10233,voriconazole,Drug,C[C@@H](c1ncncc1F)[C@](O)(Cn1cncn1)c1ccc(F)cc1F,ClinPGx,False,2,d7c5e44f66fe041f3ed7,2,train
+Chemical:PA10235,PA10235,zoledronate,Drug,O=P(O)(O)C(O)(Cn1ccnc1)P(=O)(O)O,ClinPGx,False,3,5596f666414d92b5030b,3,train
+Chemical:PA10239,PA10239,clodronate,Drug,O=P(O)(O)C(Cl)(Cl)P(=O)(O)O,ClinPGx,False,2,04a41865b62629545f0c,2,train
+Chemical:PA10251,PA10251,atazanavir,Drug,COC(=O)N[C@H](C(=O)N[C@@H](Cc1ccccc1)[C@@H](O)CN(Cc1ccc(-c2ccccn2)cc1)NC(=O)[C@@H](NC(=O)OC)C(C)(C)C)C(C)(C)C,ClinPGx,False,6,a7cc73a0db4769a31e75,6,test
+Chemical:PA10252,PA10252,bortezomib,Drug,CC(C)C[C@@H](NC(=O)[C@@H](Cc1ccccc1)NC(=O)c1cnccn1)B(O)O,ClinPGx,False,1,fbaeb6e5c62f54a47770,1,validation
+Chemical:PA10268,PA10268,flupenthixol,Drug,OCCN1CCN(CCC=C2c3ccccc3Sc3ccc(C(F)(F)F)cc32)CC1,ClinPGx,False,2,01741d84213793033ae6,2,train
+Chemical:PA10323,PA10323,l-tryptophan,"Drug, Biological Intermediate",N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O,ClinPGx,False,1,0414751689808774a6ed,1,train
+Chemical:PA10333,PA10333,tadalafil,Drug,CN1CC(=O)N2[C@H](c3ccc4c(c3)OCO4)c3[nH]c4ccccc4c3C[C@@H]2C1=O,ClinPGx,False,1,1475824b1915987c9181,1,validation
+Chemical:PA10344,PA10344,acamprosate,Drug,CC(=O)NCCCS(=O)(=O)O,ClinPGx,False,1,cd1d05e9eee14d0e62da,1,train
+Chemical:PA10352,PA10352,palonosetron,Drug,O=C1c2cccc3c2[C@@H](CCC3)CN1[C@@H]1CN2CCC1CC2,ClinPGx,False,2,35a5b17fde83196aa3cf,2,train
+Chemical:PA10364,PA10364,memantine,Drug,CC12CC3CC(C)(C1)CC(N)(C3)C2,ClinPGx,False,1,0afd1a68ae2979847f2f,1,train
+Chemical:PA10799,PA10799,anakinra,Drug,C=CC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)/C(=N\OCOC(=O)C(C)(C)C)c3csc(N)n3)C2SC1,PubChem_provisional,True,2,1a3415b72ebfe7bca568,2,train
+Chemical:PA10804,PA10804,imatinib,Drug,Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1,ClinPGx,False,27,b00b6dcc21c3bf4d9320,27,train
+Chemical:PA10810,PA10810,pemetrexed,Drug,Nc1nc(=O)c2c(CCc3ccc(C(=O)N[C@H](CCC(=O)O)C(=O)O)cc3)c[nH]c2[nH]1,ClinPGx,False,10,b570ce74b561891796e7,10,train
+Chemical:PA10816,PA10816,ezetimibe,Drug,O=C1[C@H](CC[C@H](O)c2ccc(F)cc2)[C@@H](c2ccc(O)cc2)N1c1ccc(F)cc1,ClinPGx,False,1,d7de016363424bb8ceed,1,train
+Chemical:PA10888,PA10888,clobazam,Drug,CN1C(=O)CC(=O)N(c2ccccc2)c2cc(Cl)ccc21,ClinPGx,False,2,57fb1a5214784620c00b,2,train
+Chemical:PA10892,PA10892,gliclazide,Drug,Cc1ccc(S(=O)(=O)NC(=O)NN2CC3CCCC3C2)cc1,ClinPGx,False,3,746f2299bdd1a4a2dac7,3,train
+Chemical:PA127840611,PA127840611,troleandomycin,Drug,CO[C@H]1C[C@H](O[C@H]2[C@H](C)[C@@H](O[C@@H]3O[C@H](C)C[C@H](N(C)C)[C@H]3OC(C)=O)[C@@H](C)C[C@@]3(CO3)C(=O)[C@H](C)[C@@H](OC(C)=O)[C@@H](C)[C@@H](C)OC(=O)[C@@H]2C)O[C@@H](C)[C@@H]1OC(C)=O,ClinPGx,False,1,38af9c60924f0acbbdc4,1,train
+Chemical:PA128406956,PA128406956,fluorouracil,Drug,O=c1[nH]cc(F)c(=O)[nH]1,ClinPGx,False,75,38e62f91f7de5fa84eaa,75,test
+Chemical:PA130150436,PA130150436,perhexiline,Drug,C1CCC(C(CC2CCCCN2)C2CCCCC2)CC1,ClinPGx,False,1,d9fdab810753d75789cf,1,train
+Chemical:PA131053734,PA131053734,ketanserin,Drug,O=C(c1ccc(F)cc1)C1CCN(CCn2c(=O)[nH]c3ccccc3c2=O)CC1,PubChem_provisional,True,1,da859f640a84a0de439a,1,train
+Chemical:PA131301952,PA131301952,gefitinib,Drug,COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1,ClinPGx,False,16,d3cd41e66be72a4a6e33,16,train
+Chemical:PA131625240,PA131625240,raltitrexed,Drug,Cc1nc(=O)c2cc(CN(C)c3ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)s3)ccc2[nH]1,ClinPGx,False,2,a97335fbf8b6c5157898,2,test
+Chemical:PA131887008,PA131887008,"3,4-methylenedioxymethamphetamine",Drug,CNC(C)Cc1ccc2c(c1)OCO2,ClinPGx,False,4,ca7bc3529cfaf9ce62d8,4,train
+Chemical:PA131890625,PA131890625,tenoxicam,Drug,CN1/C(=C(\O)Nc2ccccn2)C(=O)c2sccc2S1(=O)=O,ClinPGx,False,1,3a3667f59ffe9c2b57c6,1,train
+Chemical:PA131890628,PA131890628,tranilast,Drug,COc1ccc(/C=C/C(=O)Nc2ccccc2C(=O)O)cc1OC,PubChem_provisional,True,1,f1399e62159f5c1d157e,1,train
+Chemical:PA132595336,PA132595336,calcein,Drug,O=C(O)CN(CC(=O)O)Cc1cc2c(cc1O)Oc1cc(O)c(CN(CC(=O)O)CC(=O)O)cc1C21OC(=O)c2ccccc21,PubChem_provisional,True,1,af580f2e15065f4a047d,1,train
+Chemical:PA134308647,PA134308647,rosuvastatin,Drug,CC(C)c1nc(N(C)S(C)(=O)=O)nc(-c2ccc(F)cc2)c1/C=C/[C@H](O)C[C@@H](O)CC(=O)O,ClinPGx,False,14,42148fc3b52e3319a9e0,14,train
+Chemical:PA134521193,PA134521193,coumarin,Drug,O=c1ccc2ccccc2o1,PubChem_provisional,True,2,b66459934f5276fb66a7,2,train
+Chemical:PA134687907,PA134687907,formoterol,Drug,COc1ccc(CC(C)NCC(O)c2ccc(O)c(NC=O)c2)cc1,ClinPGx,False,3,31df5b139d21d1a33ab7,3,train
+Chemical:PA134687924,PA134687924,erlotinib,Drug,C#Cc1cccc(Nc2ncnc3cc(OCCOC)c(OCCOC)cc23)c1,ClinPGx,False,8,f99cb62860a4576f9af9,8,validation
+Chemical:PA134687937,PA134687937,mianserin,Drug,CN1CCN2c3ccccc3Cc3ccccc3C2C1,ClinPGx,False,2,9f0ec90b241b036ba79a,2,validation
+Chemical:PA134687947,PA134687947,eletriptan,Drug,CN1CCC[C@@H]1Cc1c[nH]c2ccc(CCS(=O)(=O)c3ccccc3)cc12,ClinPGx,False,1,7b6222c8102de49a5577,1,train
+Chemical:PA134688071,PA134688071,atomoxetine,Drug,CNCC[C@@H](Oc1ccccc1C)c1ccccc1,ClinPGx,False,1,77fdefa2cc106c612a7f,1,train
+Chemical:PA134698661,PA134698661,pranlukast,Drug,O=C(Nc1ccc2c(=O)cc(-c3nn[nH]n3)oc2c1)c1ccc(OCCCCc2ccccc2)cc1,ClinPGx,False,1,1f8d84faf9bdf56df63c,1,train
+Chemical:PA134711056,PA134711056,domperidone,Drug,O=c1[nH]c2ccccc2n1CCCN1CCC(n2c(=O)[nH]c3cc(Cl)ccc32)CC1,ClinPGx,False,1,2ea0156e484b75cdb4e6,1,test
+Chemical:PA134852920,PA134852920,benzbromarone,Drug,CCc1oc2ccccc2c1C(=O)c1cc(Br)c(O)c(Br)c1,PubChem_provisional,True,1,93f8cb3bf9b6c34a61fa,1,train
+Chemical:PA135057240,PA135057240,bupivacaine,Drug,CCCCN1CCCCC1C(=O)Nc1c(C)cccc1C,ClinPGx,False,2,d69d826ffdb84d0e860b,2,train
+Chemical:PA137179528,PA137179528,nimesulide,Drug,CS(=O)(=O)Nc1ccc([N+](=O)[O-])cc1Oc1ccccc1,ClinPGx,False,1,0688bcdda7866903c838,1,train
+Chemical:PA140222719,PA140222719,tetrabenazine,Drug,COc1cc2c(cc1OC)C1CC(=O)C(CC(C)C)CN1CC2,ClinPGx,False,1,943858a46c39f18547ef,1,train
+Chemical:PA142650384,PA142650384,pitavastatin,Drug,O=C(O)C[C@H](O)C[C@H](O)/C=C/c1c(C2CC2)nc2ccccc2c1-c1ccc(F)cc1,PubChem_provisional,True,11,dd0f2b28a08604f944f4,11,train
+Chemical:PA143414738,PA143414738,atrasentan,Drug,CCCCN(CCCC)C(=O)CN1C[C@H](c2ccc3c(c2)OCO3)[C@@H](C(=O)O)[C@@H]1c1ccc(OC)cc1,PubChem_provisional,True,1,a35747380d3b162445c9,1,test
+Chemical:PA143487910,PA143487910,aliskiren,Drug,COCCCOc1cc(C[C@@H](C[C@H](N)[C@@H](O)C[C@H](C(=O)NCC(C)(C)C(N)=O)C(C)C)C(C)C)ccc1OC,ClinPGx,False,1,5438d1436d06aa08e497,1,validation
+Chemical:PA146096020,PA146096020,nitrendipine,Drug,CCOC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1cccc([N+](=O)[O-])c1,ClinPGx,False,3,6046607238342427e599,3,train
+Chemical:PA146096022,PA146096022,forskolin,Drug,C=C[C@@]1(C)CC(=O)[C@]2(O)[C@@]3(C)[C@@H](O)CCC(C)(C)[C@@H]3[C@H](O)[C@H](OC(C)=O)[C@@]2(C)O1,ClinPGx,False,1,f0485c1402169bfdeb1d,1,train
+Chemical:PA151186253,PA151186253,nemonapride,Drug,CNc1cc(OC)c(C(=O)N[C@@H]2CCN(Cc3ccccc3)[C@@H]2C)cc1Cl,PubChem_provisional,True,2,b14b3b9988317a8f28c9,2,train
+Chemical:PA151917011,PA151917011,valinomycin,Drug,CC(C)[C@@H]1NC(=O)[C@H](C)OC(=O)[C@@H](C(C)C)NC(=O)[C@@H](C(C)C)OC(=O)[C@H](C(C)C)NC(=O)[C@H](C)OC(=O)[C@@H](C(C)C)NC(=O)[C@@H](C(C)C)OC(=O)[C@H](C(C)C)NC(=O)[C@H](C)OC(=O)[C@@H](C(C)C)NC(=O)[C@@H](C(C)C)OC1=O,PubChem_provisional,True,1,6fc0139f9fb65829897f,1,test
+Chemical:PA151958426,PA151958426,nebivolol,Drug,OC(CNCC(O)C1CCc2cc(F)ccc2O1)C1CCc2cc(F)ccc2O1,ClinPGx,False,5,5a34000cf033b2e387ce,5,train
+Chemical:PA151958574,PA151958574,posaconazole,Drug,CC[C@@H]([C@H](C)O)n1ncn(-c2ccc(N3CCN(c4ccc(OCC5CO[C@@](Cn6cncn6)(c6ccc(F)cc6F)C5)cc4)CC3)cc2)c1=O,ClinPGx,False,1,ce9cf1a81e695b491247,1,train
+Chemical:PA151958596,PA151958596,curcumin,Drug,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,PubChem_provisional,True,3,16b10569d6f0625e0589,3,train
+Chemical:PA152031327,PA152031327,geldanamycin,Drug,COC1=C2C[C@H](C)C[C@@H](OC)[C@H](O)[C@H](C)/C=C(/C)[C@@H](OC(N)=O)[C@H](OC)/C=C\C=C(\C)C(=O)NC(=CC1=O)C2=O,ClinPGx,False,1,3cc0cfac6e88fc76c0e3,1,train
+Chemical:PA152241907,PA152241907,lapatinib,Drug,CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1,ClinPGx,False,14,76003f2212a5de6157ea,14,test
+Chemical:PA152432599,PA152432599,itopride,Drug,COc1ccc(C(=O)NCc2ccc(OCCN(C)C)cc2)cc1OC,PubChem_provisional,True,1,a303caaeb628e744932c,1,train
+Chemical:PA153619853,PA153619853,dronedarone,Drug,CCCCc1oc2ccc(NS(C)(=O)=O)cc2c1C(=O)c1ccc(OCCCN(CCCC)CCCC)cc1,PubChem_provisional,True,2,dd37700cb76211518de7,2,train
+Chemical:PA154410481,PA154410481,prasugrel,Drug,CC(=O)Oc1cc2c(s1)CCN(C(C(=O)C1CC1)c1ccccc1F)C2,ClinPGx,False,3,babbce6cf56c6737b228,3,train
+Chemical:PA161199368,PA161199368,iloperidone,Drug,COc1cc(C(C)=O)ccc1OCCCN1CCC(c2noc3cc(F)ccc23)CC1,PubChem_provisional,True,5,3ece6fc496ae04e54098,5,train
+Chemical:PA161925594,PA161925594,tropisetron,Drug,CN1[C@@H]2CC[C@H]1C[C@@H](OC(=O)c1c[nH]c3ccccc13)C2,SSI-DDI_DrugBank_derived,True,3,0d4d9933bba5e7643389,3,train
+Chemical:PA162356187,PA162356187,muraglitazar,Drug,COc1ccc(OC(=O)N(CC(=O)O)Cc2ccc(OCCc3nc(-c4ccccc4)oc3C)cc2)cc1,PubChem_provisional,True,3,d27ecce1e330f1fa5fca,3,train
+Chemical:PA162363968,PA162363968,lenalidomide,Drug,Nc1cccc2c1CN(C1CCC(=O)NC1=O)C2=O,ClinPGx,False,3,55e5b8a492256dcff7ec,3,train
+Chemical:PA162372840,PA162372840,sunitinib,Drug,CCN(CC)CCNC(=O)c1c(C)[nH]c(/C=C2\C(=O)Nc3ccc(F)cc32)c1C,ClinPGx,False,17,7a62945bd2c985c81591,17,train
+Chemical:PA162372878,PA162372878,dasatinib,Drug,Cc1nc(Nc2ncc(C(=O)Nc3c(C)cccc3Cl)s2)cc(N2CCN(CCO)CC2)n1,ClinPGx,False,3,fd8926639e328dcdf2fd,3,test
+Chemical:PA162565877,PA162565877,amisulpride,Drug,CCN1CCCC1CNC(=O)c1cc(S(=O)(=O)CC)c(N)cc1OC,ClinPGx,False,7,08d922d318677af89348,7,train
+Chemical:PA162630444,PA162630444,eszopiclone,Drug,CN1CCN(C(=O)O[C@H]2c3nccnc3C(=O)N2c2ccc(Cl)cn2)CC1,ClinPGx,False,1,ffd2cd12bf8f1962d9ab,1,train
+Chemical:PA163518919,PA163518919,paliperidone,"Drug, Metabolite",Cc1nc2n(c(=O)c1CCN1CCC(c3noc4cc(F)ccc34)CC1)CCCC2O,ClinPGx,False,4,8bb1197960ef0da4d170,4,train
+Chemical:PA163522472,PA163522472,darunavir,Drug,CC(C)CN(C[C@@H](O)[C@H](Cc1ccccc1)NC(=O)O[C@H]1CO[C@H]2OCC[C@H]21)S(=O)(=O)c1ccc(N)cc1,ClinPGx,False,1,52ac820b0f4990d0639b,1,train
+Chemical:PA163522473,PA163522473,tipranavir,Drug,CCC[C@@]1(CCc2ccccc2)CC(=O)C([C@H](CC)c2cccc(NS(=O)(=O)c3ccc(C(F)(F)F)cn3)c2)=C(O)O1,ClinPGx,False,1,51525b266f84519fcb58,1,train
+Chemical:PA164712582,PA164712582,calcium,"Drug, Ion",[Ca+2],ClinPGx,False,1,561732356b8592f747ba,1,train
+Chemical:PA164742949,PA164742949,pramipexole,Drug,CCCN[C@@H]1CCc2nc(N)sc2C1,ClinPGx,False,1,0d502ff33ba208afe696,1,train
+Chemical:PA164742950,PA164742950,olmesartan,Drug,CCCc1nc(C(C)(C)O)c(C(=O)OCc2oc(=O)oc2C)n1Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1,ClinPGx,False,1,9d4f58ccf3f7958ac424,1,train
+Chemical:PA164742970,PA164742970,carbimazole,Prodrug,CCOC(=O)n1ccn(C)c1=S,ClinPGx,False,2,f6b776d7812e2e4094e5,2,validation
+Chemical:PA164742987,PA164742987,clavulanate,Drug,O=C(O)[C@H]1/C(=C/CO)O[C@@H]2CC(=O)N21,ClinPGx,False,6,94abeb0402add5a4067c,6,test
+Chemical:PA164743013,PA164743013,caspofungin,Drug,CCC(C)CC(C)CCCCCCCCC(=O)N[C@H]1C[C@@H](O)[C@@H](NCCN)NC(=O)[C@@H]2[C@@H](O)CCN2C(=O)[C@H]([C@H](O)CCN)NC(=O)[C@H]([C@H](O)[C@@H](O)c2ccc(O)cc2)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@H]([C@@H](C)O)NC1=O,ClinPGx,False,1,91d8e3ba6fbec7921bcc,1,train
+Chemical:PA164743028,PA164743028,dihydroergotamine,Drug,CN1C[C@H](C(=O)N[C@]2(C)O[C@@]3(O)[C@@H]4CCCN4C(=O)[C@H](Cc4ccccc4)N3C2=O)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21,ClinPGx,False,1,97f2cd9967ffff488906,1,train
+Chemical:PA164743137,PA164743137,permethrin,Drug,CC1(C)C(C=C(Cl)Cl)C1C(=O)OCc1cccc(Oc2ccccc2)c1,ClinPGx,False,1,b23bd310654343a9a5db,1,train
+Chemical:PA164743150,PA164743150,labetalol,Drug,CC(CCc1ccccc1)NCC(O)c1ccc(O)c(C(N)=O)c1,ClinPGx,False,7,83ffeac36de30db8f9c1,7,validation
+Chemical:PA164743265,PA164743265,methysergide,Drug,CC[C@@H](CO)NC(=O)[C@@H]1C=C2c3cccc4c3c(cn4C)C[C@H]2N(C)C1,ClinPGx,False,1,c18861b0a4ddd636570e,1,train
+Chemical:PA164743977,PA164743977,arformoterol,Drug,COc1ccc(C[C@@H](C)NC[C@H](O)c2ccc(O)c(NC=O)c2)cc1,ClinPGx,False,2,c75a9471fe0c4ffdb09b,2,train
+Chemical:PA164744326,PA164744326,pentazocine,Drug,CC(C)=CCN1CC[C@@]2(C)c3cc(O)ccc3C[C@@H]1[C@@H]2C,ClinPGx,False,1,7c0051f7a8e8be157d7c,1,train
+Chemical:PA164744510,PA164744510,lofexidine,Drug,CC(Oc1c(Cl)cccc1Cl)C1=NCCN1,ClinPGx,False,1,5d5bdcb26c469583b4f0,1,train
+Chemical:PA164744895,PA164744895,gliquidone,Drug,COc1ccc2c(c1)C(=O)N(CCc1ccc(S(=O)(=O)NC(=O)NC3CCCCC3)cc1)C(=O)C2(C)C,ClinPGx,False,1,aab525664729143eb997,1,train
+Chemical:PA164744924,PA164744924,trimethadione,Drug,CN1C(=O)OC(C)(C)C1=O,ClinPGx,False,1,cd89f9e43020b808ff4e,1,validation
+Chemical:PA164745398,PA164745398,butorphanol,Drug,Oc1ccc2c(c1)[C@@]13CCCC[C@@]1(O)[C@@H](C2)N(CC1CCC1)CC3,ClinPGx,False,2,86c9a9ff9ba94656040c,2,test
+Chemical:PA164745442,PA164745442,penicillin v,Drug,CC1(C)S[C@@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)O,ClinPGx,False,2,88b8adb273682069ab5d,2,train
+Chemical:PA164745513,PA164745513,demeclocycline,Drug,CN(C)[C@@H]1C(=O)/C(=C(/N)O)C(=O)[C@@]2(O)C(=O)C3=C(O)c4c(O)ccc(Cl)c4[C@@H](O)[C@H]3C[C@@H]12,ClinPGx,False,1,364a6ee9fb64b0b37685,1,test
+Chemical:PA164745551,PA164745551,quinacrine,Drug,CCN(CC)CCCC(C)Nc1c2ccc(Cl)cc2nc2ccc(OC)cc12,ClinPGx,False,1,4ac2ff8f66392b135363,1,train
+Chemical:PA164745614,PA164745614,calcidiol,"Drug, Metabolite, Biological Intermediate",C=C1CC[C@@H](O)C/C1=C/C=C1\CCC[C@@]2(C)C1CC[C@@H]2[C@H](C)CCCC(C)(C)O,ClinPGx,False,1,aacf167ead63e4922292,1,train
+Chemical:PA164746007,PA164746007,ranolazine,Drug,COc1ccccc1OCC(O)CN1CCN(CC(=O)Nc2c(C)cccc2C)CC1,ClinPGx,False,3,1f9a3be8a7ded8886c35,3,train
+Chemical:PA164746010,PA164746010,econazole,Drug,Clc1ccc(COC(Cn2ccnc2)c2ccc(Cl)cc2Cl)cc1,ClinPGx,False,1,a6cc199767a87d0c1f9f,1,train
+Chemical:PA164746058,PA164746058,albendazole,Drug,CCCSc1ccc2nc(NC(=O)OC)[nH]c2c1,ClinPGx,False,2,d8af0642aa32ed64ce86,2,test
+Chemical:PA164746157,PA164746157,mitotane,Drug,Clc1ccc(C(c2ccccc2Cl)C(Cl)Cl)cc1,ClinPGx,False,1,54cd1c02669cc70baa89,1,train
+Chemical:PA164746311,PA164746311,everolimus,Drug,CO[C@H]1C[C@@H]2CC[C@@H](C)[C@@](O)(O2)C(=O)C(=O)N2CCCC[C@H]2C(=O)O[C@H]([C@H](C)C[C@@H]2CC[C@@H](OCCO)[C@H](OC)C2)CC(=O)[C@H](C)/C=C(\C)[C@@H](O)[C@@H](OC)C(=O)[C@H](C)C[C@H](C)/C=C/C=C/C=C/1C,ClinPGx,False,8,9e7e5de5de9a589b1c71,8,train
+Chemical:PA164746334,PA164746334,cilostazol,Drug,O=C1CCc2cc(OCCCCc3nnnn3C3CCCCC3)ccc2N1,ClinPGx,False,1,ec574bb4b441547e2697,1,test
+Chemical:PA164746384,PA164746384,nalidixic acid,Drug,CCn1cc(C(=O)O)c(=O)c2ccc(C)nc21,ClinPGx,False,1,50eb2a1561f9453445a6,1,train
+Chemical:PA164746757,PA164746757,tolterodine,Drug,Cc1ccc(O)c([C@@H](CCN(C(C)C)C(C)C)c2ccccc2)c1,ClinPGx,False,1,ea499c340b32bd6ce631,1,validation
+Chemical:PA164746760,PA164746760,furazolidone,Drug,O=C1OCCN1N=Cc1ccc([N+](=O)[O-])o1,ClinPGx,False,1,1787c5c93d53148996c6,1,train
+Chemical:PA164746820,PA164746820,fosphenytoin,Prodrug,O=C1NC(c2ccccc2)(c2ccccc2)C(=O)N1COP(=O)(O)O,ClinPGx,False,2,5f1aa545f4b1c25f142e,2,train
+Chemical:PA164746890,PA164746890,temsirolimus,Drug,CO[C@H]1CC2CC[C@@H](C)[C@@](O)(O2)C(=O)C(=O)N2CCCC[C@H]2C(=O)O[C@H]([C@H](C)C[C@@H]2CC[C@@H](OC(=O)C(C)(CO)CO)[C@H](OC)C2)CC(=O)[C@H](C)/C=C(\C)[C@@H](O)[C@@H](OC)C(=O)[C@H](C)C[C@H](C)/C=C/C=C/C=C/1C,ClinPGx,False,2,158e9656b136cd25a04e,2,train
+Chemical:PA164746899,PA164746899,phenazopyridine,Drug,Nc1ccc(N=Nc2ccccc2)c(N)n1,ClinPGx,False,1,52738f4366b3808e328a,1,train
+Chemical:PA164747026,PA164747026,trihexyphenidyl,Drug,OC(CCN1CCCCC1)(c1ccccc1)C1CCCCC1,ClinPGx,False,1,ed9181751e8ab33a33bc,1,train
+Chemical:PA164747039,PA164747039,aprepitant,Drug,C[C@@H](O[C@@H]1OCCN(Cc2nc(=O)[nH][nH]2)[C@@H]1c1ccc(F)cc1)c1cc(C(F)(F)F)cc(C(F)(F)F)c1,ClinPGx,False,1,7cb26a82fe5353f99b8b,1,train
+Chemical:PA164747170,PA164747170,fulvestrant,Drug,C[C@]12CC[C@@H]3c4ccc(O)cc4C[C@@H](CCCCCCCCCS(=O)CCCC(F)(F)C(F)(F)F)[C@H]3[C@@H]1CC[C@@H]2O,ClinPGx,False,4,2bb154df555f7c785485,4,train
+Chemical:PA164747674,PA164747674,goserelin,Drug,CC(C)CC(NC(=O)C(COC(C)(C)C)NC(=O)C(Cc1ccc(O)cc1)NC(=O)C(CO)NC(=O)C(Cc1c[nH]c2ccccc12)NC(=O)C(Cc1cnc[nH]1)NC(=O)C1CCC(=O)N1)C(=O)NC(CCCN=C(N)N)C(=O)N1CCCC1C(=O)NNC(N)=O,ClinPGx,False,3,6fd5b32dc8f5efc0e80e,3,train
+Chemical:PA164748224,PA164748224,vorinostat,Drug,O=C(CCCCCCC(=O)Nc1ccccc1)NO,ClinPGx,False,2,d4030381944ba4b0eae5,2,test
+Chemical:PA164748726,PA164748726,entacapone,Drug,CCN(CC)C(=O)/C(C#N)=C/c1cc(O)c(O)c([N+](=O)[O-])c1,ClinPGx,False,1,05bef87191d9809b2d03,1,train
+Chemical:PA164748728,PA164748728,mycophenolic acid,Drug,COc1c(C)c2c(c(O)c1C/C=C(\C)CCC(=O)O)C(=O)OC2,ClinPGx,False,16,84cf9adee0da2f23cf77,16,train
+Chemical:PA164748741,PA164748741,mepivacaine,Drug,Cc1cccc(C)c1NC(=O)C1CCCCN1C,ClinPGx,False,1,960304790e2ff80170bc,1,train
+Chemical:PA164748765,PA164748765,dorzolamide,Drug,CCNC1CC(C)S(=O)(=O)c2sc(S(N)(=O)=O)cc21,ClinPGx,False,1,2c945359903ab291d91a,1,train
+Chemical:PA164748865,PA164748865,vecuronium,Drug,CC(=O)O[C@H]1C[C@@H]2CC[C@@H]3[C@H](CC[C@@]4(C)[C@H]3C[C@H]([N+]3(C)CCCCC3)[C@@H]4OC(C)=O)[C@@]2(C)C[C@@H]1N1CCCCC1,ClinPGx,False,1,eb431ba3a2ed6f505928,1,train
+Chemical:PA164748964,PA164748964,sulfisoxazole,Drug,Cc1noc(NS(=O)(=O)c2ccc(N)cc2)c1C,ClinPGx,False,2,19bde7944f48eb53516b,2,train
+Chemical:PA164748978,PA164748978,sitagliptin,Drug,N[C@@H](CC(=O)N1CCn2c(nnc2C(F)(F)F)C1)Cc1cc(F)c(F)cc1F,ClinPGx,False,1,3d0e77d5a7c6b330b4e9,1,train
+Chemical:PA164749035,PA164749035,ropinirole,Drug,CCCN(CCC)CCc1cccc2c1CC(=O)N2,ClinPGx,False,1,b20b8289d65b6f765632,1,validation
+Chemical:PA164749044,PA164749044,eplerenone,Drug,COC(=O)[C@@H]1CC2=CC(=O)CC[C@]2(C)[C@@]23OC2C[C@@]2(C)[C@@H](CC[C@@]24CCC(=O)O4)C13,ClinPGx,False,1,f20f7a9d7d66177d7856,1,train
+Chemical:PA164749056,PA164749056,danazol,Drug,C#C[C@]1(O)CC[C@H]2[C@@H]3CCC4=Cc5oncc5C[C@]4(C)[C@H]3CC[C@@]21C,ClinPGx,False,1,058fcb4401d5445aba54,1,train
+Chemical:PA164749136,PA164749136,desflurane,Drug,FC(F)OC(F)C(F)(F)F,ClinPGx,False,2,fd23b43cccaf6a526479,2,train
+Chemical:PA164749137,PA164749137,cefaclor,Drug,NC(C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(Cl)CS[C@H]12)c1ccccc1,ClinPGx,False,1,b012f52d4b60e27d2a3d,1,train
+Chemical:PA164749649,PA164749649,dicloxacillin,Drug,Cc1onc(-c2c(Cl)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,ClinPGx,False,2,46c349c9252dd1aa167b,2,train
+Chemical:PA164749650,PA164749650,pyridoxal phosphate,Drug,Cc1ncc(COP(=O)(O)O)c(C=O)c1O,ClinPGx,False,1,a5280134dc4adf0aefd9,1,train
+Chemical:PA164752250,PA164752250,bexarotene,Drug,C=C(c1ccc(C(=O)O)cc1)c1cc2c(cc1C)C(C)(C)CCC2(C)C,ClinPGx,False,1,7802e211dc87cc2768a1,1,train
+Chemical:PA164752812,PA164752812,milnacipran,Drug,CCN(CC)C(=O)[C@]1(c2ccccc2)C[C@@H]1CN,ClinPGx,False,4,fc7ce18287f2dccab961,4,train
+Chemical:PA164754742,PA164754742,oxiconazole,Drug,Clc1ccc(CO/N=C(/Cn2ccnc2)c2ccc(Cl)cc2Cl)c(Cl)c1,ClinPGx,False,1,bde7e0fef2a3af7816d5,1,train
+Chemical:PA164754754,PA164754754,cevimeline,Drug,C[C@@H]1O[C@@]2(CS1)CN1CCC2CC1,ClinPGx,False,1,1a17544661082b8d1bbf,1,train
+Chemical:PA164754755,PA164754755,bepridil,Drug,CC(C)COCC(CN(Cc1ccccc1)c1ccccc1)N1CCCC1,ClinPGx,False,2,097efa108235d8c0cd2e,2,train
+Chemical:PA164754814,PA164754814,pregabalin,Drug,CC(C)C[C@H](CN)CC(=O)O,ClinPGx,False,1,06dc79d1f0f31addd0c5,1,train
+Chemical:PA164754877,PA164754877,nitrofurazone,Drug,NC(=O)N/N=C/c1ccc([N+](=O)[O-])o1,ClinPGx,False,1,abf82e47f8a6f7fa9f48,1,train
+Chemical:PA164754913,PA164754913,netilmicin,Drug,CCN[C@@H]1C[C@H](N)[C@@H](O[C@H]2OC(CN)=CC[C@H]2N)[C@H](O)[C@H]1O[C@H]1OC[C@](C)(O)[C@H](NC)[C@H]1O,ClinPGx,False,1,652c03f7781fd89e5956,1,train
+Chemical:PA164754992,PA164754992,rocuronium,Drug,C=CC[N+]1([C@H]2C[C@H]3[C@@H]4CC[C@H]5C[C@H](O)[C@@H](N6CCOCC6)C[C@]5(C)[C@H]4CC[C@]3(C)[C@H]2OC(C)=O)CCCC1,ClinPGx,False,4,dfa5694c08affffba69a,4,train
+Chemical:PA164754994,PA164754994,s-adenosylmethionine,"Drug, Biological Intermediate",C[S+](CC[C@H](N)C(=O)O)C[C@H]1O[C@@H](n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1O,ClinPGx,False,1,9f722f99702f83536b46,1,train
+Chemical:PA164760843,PA164760843,deferasirox,Drug,O=C1C=CC=C/C1=C1\N/C(=C2/C=CC=CC2=O)N(c2ccc(C(=O)O)cc2)N1,ClinPGx,False,10,0ad93dbde7dc06d47ce7,10,test
+Chemical:PA164764584,PA164764584,rasagiline,Drug,C#CCN[C@@H]1CCc2ccccc21,ClinPGx,False,1,c24f741e87091fc44a06,1,validation
+Chemical:PA164768820,PA164768820,daptomycin,Drug,CCCCCCCCCC(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CC(=O)O)C(=O)NC1C(=O)NCC(=O)N[C@@H](CCCN)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@H](C)C(=O)N[C@@H](CC(=O)O)C(=O)NCC(=O)N[C@H](CO)C(=O)N[C@@H](C(C)CC(=O)O)C(=O)N[C@@H](CC(=O)c2ccccc2N)C(=O)OC1C,ClinPGx,False,1,05c05ffd320bf27ced7a,1,train
+Chemical:PA164768835,PA164768835,maraviroc,Drug,Cc1nnc(C(C)C)n1C1C[C@H]2CC[C@@H](C1)N2CC[C@H](NC(=O)C1CCC(F)(F)CC1)c1ccccc1,ClinPGx,False,2,48ae32f750d918940ad4,2,train
+Chemical:PA164769031,PA164769031,lumiracoxib,Drug,Cc1ccc(Nc2c(F)cccc2Cl)c(CC(=O)O)c1,ClinPGx,False,5,6c6343ba4f5db2aa21be,5,train
+Chemical:PA164771231,PA164771231,etonogestrel,Drug,C#C[C@]1(O)CCC2C3CCC4=CC(=O)CCC4C3C(=C)CC21CC,ClinPGx,False,1,ab034943e86f6884e0c7,1,train
+Chemical:PA164774763,PA164774763,latanoprost,Drug,CC(C)OC(=O)CCC/C=C/C[C@@H]1[C@@H](CC[C@@H](O)CCc2ccccc2)[C@H](O)C[C@@H]1O,ClinPGx,False,3,8b66884e3e5dd7a0b4db,3,train
+Chemical:PA164774901,PA164774901,darifenacin,Drug,NC(=O)C(c1ccccc1)(c1ccccc1)[C@@H]1CCN(CCc2ccc3c(c2)CCO3)C1,ClinPGx,False,1,fb625f80bc4476c4173e,1,test
+Chemical:PA164774902,PA164774902,tolazamide,Drug,Cc1ccc(S(=O)(=O)NC(=O)NN2CCCCCC2)cc1,ClinPGx,False,1,ab729505b74c0db8fbbd,1,train
+Chemical:PA164776853,PA164776853,etoricoxib,Drug,Cc1ccc(-c2ncc(Cl)cc2-c2ccc(S(C)(=O)=O)cc2)cn1,ClinPGx,False,1,3c041adf9385c93de396,1,train
+Chemical:PA164776964,PA164776964,desloratadine,Drug,Clc1ccc2c(c1)CCc1cccnc1C2=C1CCNCC1,ClinPGx,False,3,58f2c657ec4c58f4b676,3,test
+Chemical:PA164777036,PA164777036,hydroxychloroquine,Drug,CCN(CCO)CCCC(C)Nc1ccnc2cc(Cl)ccc12,ClinPGx,False,3,6fcbb8630f55f56bb340,3,train
+Chemical:PA164778866,PA164778866,liothyronine,Drug,N[C@@H](Cc1cc(I)c(Oc2ccc(O)c(I)c2)c(I)c1)C(=O)O,ClinPGx,False,1,f539f69ccede25ac7dc7,1,train
+Chemical:PA164778930,PA164778930,creatine,Drug,CN(CC(=O)O)C(=N)N,ClinPGx,False,1,2fb111e6c4dc21cf0a55,1,train
+Chemical:PA164781042,PA164781042,flucloxacillin,Drug,Cc1onc(-c2c(F)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,ClinPGx,False,8,29e7c957a8a804bdaac9,8,train
+Chemical:PA164781320,PA164781320,flunitrazepam,Drug,CN1C(=O)CN=C(c2ccccc2F)c2cc([N+](=O)[O-])ccc21,ClinPGx,False,3,c014a5a010bd5b8f488f,3,train
+Chemical:PA164781343,PA164781343,varenicline,Drug,c1cnc2cc3c(cc2n1)[C@@H]1CNC[C@H]3C1,ClinPGx,False,2,f2df0801f38ad301de10,2,train
+Chemical:PA164781375,PA164781375,ibritumomab,Drug,CNC(=O)Nc1ccc(C[C@@H](CN(CC(=O)O)CC(C)N(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O)cc1,PubChem_provisional,True,1,2e6d8f48138c7b5b3993,1,train
+Chemical:PA164783809,PA164783809,rifapentine,Drug,CO[C@H]1/C=C/O[C@@]2(C)Oc3c(C)c(O)c4c(c3C2=O)C(=O)/C(=C/NN2CCN(C3CCCC3)CC2)C(=C4O)NC(=O)/C(C)=C\C=C\[C@H](C)[C@H](O)[C@@H](C)[C@@H](O)[C@@H](C)[C@H](OC(C)=O)[C@@H]1C,ClinPGx,False,2,a6239373435afbb3c044,2,train
+Chemical:PA164784002,PA164784002,sertindole,Drug,O=C1NCCN1CCN1CCC(c2cn(-c3ccc(F)cc3)c3ccc(Cl)cc23)CC1,ClinPGx,False,3,f84827d2f0198e89bff2,3,train
+Chemical:PA164784021,PA164784021,ethambutol,Drug,CCC(CO)NCCNC(CC)CO,ClinPGx,False,5,b4e6c0b5852caee87ab1,5,train
+Chemical:PA164784023,PA164784023,paromomycin,Drug,NC[C@@H]1O[C@H](O[C@H]2[C@@H](O)[C@H](O[C@@H]3[C@@H](O)[C@H](N)C[C@H](N)[C@H]3O[C@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3N)O[C@@H]2CO)[C@H](N)[C@@H](O)[C@@H]1O,ClinPGx,False,1,7916c16e711860fd9a4c,1,test
+Chemical:PA164888966,PA164888966,raltegravir,Drug,Cc1nnc(C(=O)NC(C)(C)c2nc(C(=O)NCc3ccc(F)cc3)c(O)c(=O)n2C)o1,SSI-DDI_DrugBank_derived,True,1,c62c8858c8b2efcb92ca,1,train
+Chemical:PA164920420,PA164920420,olaparib,Drug,O=C(c1cc(Cc2n[nH]c(=O)c3ccccc23)ccc1F)N1CCN(C(=O)C2CC2)CC1,PubChem_provisional,True,7,0801bc360fb1d4dcca6e,7,train
+Chemical:PA164924487,PA164924487,aldosterone,Biological Intermediate,C[C@]12CCC(=O)C=C1CC[C@@H]1[C@@H]2[C@@H](O)C[C@]2(C=O)[C@@H](C(=O)CO)CC[C@@H]12,ClinPGx,False,1,3137c9b1045d06d6360a,1,test
+Chemical:PA164924492,PA164924492,brivanib,Drug,Cc1cc2c(F)c(Oc3ncnn4cc(OC[C@@H](C)O)c(C)c34)ccc2[nH]1,PubChem_provisional,True,9,f082ef663240efd9578e,9,train
+Chemical:PA164924493,PA164924493,axitinib,Drug,CNC(=O)c1ccccc1Sc1ccc2c(/C=C/c3ccccn3)n[nH]c2c1,PubChem_provisional,True,3,62740952d58fe13b94e0,3,train
+Chemical:PA164924560,PA164924560,Biricodar,Drug,COc1cc(C(=O)C(=O)N2CCCC[C@H]2C(=O)OC(CCCc2cccnc2)CCCc2cccnc2)cc(OC)c1OC,ClinPGx,False,1,728985ee9f3be27f6eaf,1,train
+Chemical:PA164924561,PA164924561,celiprolol,Drug,CCN(CC)C(=O)Nc1ccc(OCC(O)CNC(C)(C)C)c(C(C)=O)c1,PubChem_provisional,True,1,f6d11dad8561b40c979f,1,validation
+Chemical:PA164924562,PA164924562,elacridar,Drug,COc1cc2c(cc1OC)CN(CCc1ccc(NC(=O)c3cccc4c(=O)c5cccc(OC)c5[nH]c34)cc1)CC2,PubChem_provisional,True,2,f1160f32600c36a6ba36,2,train
+Chemical:PA164924563,PA164924563,ontogen,Drug,CCOC/C=C/c1ccc(-c2nc(-c3ccc(NC(C)C)cc3)c(-c3ccc(NC(C)C)cc3)[nH]2)cc1,PubChem_provisional,True,1,95384fb3e5619d2d5806,1,test
+Chemical:PA164924564,PA164924564,laniquidar,Drug,COC(=O)C1CN=C2C(=C3CCN(CCc4ccc(OCc5ccc6ccccc6n5)cc4)CC3)c3ccccc3CCN21,PubChem_provisional,True,1,aaf88fba68bdc7bf03cc,1,train
+Chemical:PA164924565,PA164924565,valspodar,Drug,C/C=C/C[C@@H](C)C(=O)[C@H]1C(=O)N[C@@H](C(C)C)C(=O)N(C)CC(=O)N(C)[C@@H](CC(C)C)C(=O)N[C@@H](C(C)C)C(=O)N(C)[C@@H](CC(C)C)C(=O)N[C@@H](C)C(=O)N[C@H](C)C(=O)N(C)[C@@H](CC(C)C)C(=O)N(C)[C@@H](CC(C)C)C(=O)N(C)[C@@H](C(C)C)C(=O)N1C,PubChem_provisional,True,1,c1dbbe3919d0791dce98,1,validation
+Chemical:PA164924566,PA164924566,XR9051,Drug,COc1cc2c(cc1OC)CN(CCc1ccc(NC(=O)c3cccc(/C=c4\[nH]c(=O)/c(=C/c5ccccc5)n(C)c4=O)c3)cc1)CC2,PubChem_provisional,True,1,119050000c5d2f7d2310,1,train
+Chemical:PA164924567,PA164924567,Zosuquidar,Drug,O[C@@H](COc1cccc2ncccc12)CN1CCN(C2c3ccccc3[C@@H]3[C@H](c4ccccc42)C3(F)F)CC1,PubChem_provisional,True,1,c3dc8f8836093bae8e94,1,train
+Chemical:PA165109660,PA165109660,genistein,Drug,O=c1c(-c2ccc(O)cc2)coc2cc(O)cc(O)c12,ClinPGx,False,1,68234627a0347bff858d,1,train
+Chemical:PA165110439,PA165110439,ixabepilone,Drug,C/C(=C\c1csc(C)n1)[C@@H]1C[C@@H]2O[C@]2(C)CCC[C@H](C)[C@H](O)[C@H](C)C(=O)C(C)(C)[C@H](O)CC(=O)N1,ClinPGx,False,4,efe3d765e895891d0e44,4,train
+Chemical:PA165110775,PA165110775,SN-38,Metabolite,CCc1c2c(nc3ccc(O)cc13)-c1cc3c(c(=O)n1C2)COC(=O)[C@]3(O)CC,ClinPGx,False,15,14a0b678de5225028eb4,15,validation
+Chemical:PA165110778,PA165110778,tipifarnib,Drug,Cn1cncc1[C@@](N)(c1ccc(Cl)cc1)c1ccc2c(c1)c(-c1cccc(Cl)c1)cc(=O)n2C,PubChem_provisional,True,1,5c8520f90ab24954911a,1,train
+Chemical:PA165111696,PA165111696,artemisinin,Drug,C[C@@H]1CC[C@H]2[C@@H](C)C(=O)O[C@@H]3O[C@@]4(C)CC[C@@H]1[C@]32OO4,ClinPGx,False,4,1837424b596bfad3b359,4,train
+Chemical:PA165111697,PA165111697,artesunate,Drug,C[C@H]1[C@@H](OC(=O)CCC(=O)O)O[C@@H]2OC3(C)CC[C@H]4[C@H](C)CC[C@@H]1[C@@]24OO3,ClinPGx,False,3,ece8b4a257d4263c6d52,3,train
+Chemical:PA165111698,PA165111698,artemether,Drug,CO[C@H]1O[C@@H]2O[C@]3(C)CC[C@H]4[C@H](C)CC[C@@H]([C@H]1C)[C@@]24OO3,ClinPGx,False,3,b9f0d614a7e938f3b5b0,3,train
+Chemical:PA165111722,PA165111722,lumefantrine,Drug,CCCCN(CCCC)CC(O)c1cc(Cl)cc2c1-c1ccc(Cl)cc1/C2=C/c1ccc(Cl)cc1,ClinPGx,False,3,1adf9e1c586da2c3fe21,3,validation
+Chemical:PA165260403,PA165260403,arteether,Drug,CCO[C@H]1O[C@@H]2OC3(C)CC[C@H]4[C@H](C)CC[C@@H]([C@H]1C)[C@@]24OO3,ClinPGx,False,3,3a4eed15131cce2b580b,3,validation
+Chemical:PA165282096,PA165282096,tariquidar,Drug,COc1cc2c(cc1OC)CN(CCc1ccc(NC(=O)c3cc(OC)c(OC)cc3NC(=O)c3cnc4ccccc4c3)cc1)CC2,PubChem_provisional,True,1,7b99086cadc4719828cb,1,train
+Chemical:PA165282097,PA165282097,bromperidol,Drug,O=C(CCCN1CCC(O)(c2ccc(Br)cc2)CC1)c1ccc(F)cc1,PubChem_provisional,True,2,12bc0626435b73cf2f84,2,validation
+Chemical:PA165290931,PA165290931,nutlin-3,Small Molecule,COc1ccc(C2=NC(c3ccc(Cl)cc3)C(c3ccc(Cl)cc3)N2C(=O)N2CCNC(=O)C2)c(OC(C)C)c1,PubChem_provisional,True,1,dcd8aa871b019210e2cc,1,train
+Chemical:PA165291472,PA165291472,neratinib,Drug,CCOc1cc2ncc(C#N)c(Nc3ccc(OCc4ccccn4)c(Cl)c3)c2cc1NC(=O)/C=C/CN(C)C,PubChem_provisional,True,5,e945688cb6e6a3a79330,5,train
+Chemical:PA165291922,PA165291922,doxorubicinol,Metabolite,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)([C@@H](O)CO)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1,ClinPGx,False,3,c807c232dd1018c041aa,3,train
+Chemical:PA165374673,PA165374673,ticagrelor,Drug,CCCSc1nc(N[C@@H]2C[C@H]2c2ccc(F)c(F)c2)c2nnn([C@@H]3C[C@H](OCCO)[C@@H](O)[C@H]3O)c2n1,ClinPGx,False,8,02bbf8b456100947256a,8,train
+Chemical:PA165815771,PA165815771,farglitazar,Drug,Cc1oc(-c2ccccc2)nc1CCOc1ccc(C[C@H](Nc2ccccc2C(=O)c2ccccc2)C(=O)O)cc1,PubChem_provisional,True,1,b34c6c03a969e758f351,1,train
+Chemical:PA165816878,PA165816878,methylcholanthrene,Drug,Cc1ccc2cc3c(ccc4ccccc43)c3c2c1CC3,PubChem_provisional,True,1,7dc99db37766ce4c3304,1,validation
+Chemical:PA165817938,PA165817938,prenylamine,Drug,CC(Cc1ccccc1)NCCC(c1ccccc1)c1ccccc1,PubChem_provisional,True,1,16d6e2b42b43529b74da,1,test
+Chemical:PA165817939,PA165817939,pyrilamine,Drug,COc1ccc(CN(CCN(C)C)c2ccccn2)cc1,ClinPGx,False,1,b349a4b5ab354ac8d449,1,test
+Chemical:PA165817950,PA165817950,terodiline,Drug,CC(CC(c1ccccc1)c1ccccc1)NC(C)(C)C,ClinPGx,False,1,8ff6b55dd7756edc7ed3,1,train
+Chemical:PA165818137,PA165818137,lidoflazine,Drug,Cc1cccc(C)c1NC(=O)CN1CCN(CCCC(c2ccc(F)cc2)c2ccc(F)cc2)CC1,ClinPGx,False,1,dd952671d6f0994647a3,1,train
+Chemical:PA165823907,PA165823907,hydroxyphenytoin,Metabolite,O=C1NC(=O)C(c2ccccc2)(c2ccc(O)cc2)N1,ClinPGx,False,1,944d5bf46d886577f32d,1,train
+Chemical:PA165857067,PA165857067,chlorproguanil,Drug,CC(C)N=C(N)/N=C(\N)Nc1ccc(Cl)c(Cl)c1,ClinPGx,False,1,2e1ebe0ddcce6b370ec2,1,validation
+Chemical:PA165858618,PA165858618,3-aminopyridine-2-carboxaldehyde thiosemicarbazone,Drug,NC(=S)N/N=C/c1ncccc1N,ClinPGx,False,1,f5fb17587a1827a1bc21,1,train
+Chemical:PA165860521,PA165860521,ambrisentan,Drug,COC(c1ccccc1)(c1ccccc1)[C@H](Oc1nc(C)cc(C)n1)C(=O)O,PubChem_provisional,True,1,653464d9b20f178a2a88,1,train
+Chemical:PA165860788,PA165860788,evodiamine,Drug,CN1c2ccccc2C(=O)N2CCc3c([nH]c4ccccc34)[C@H]21,PubChem_provisional,True,1,aca172b1562f67953a54,1,train
+Chemical:PA165860812,PA165860812,berberine,Drug,COc1ccc2cc3[n+](cc2c1OC)CCc1cc2c(cc1-3)OCO2,ClinPGx,False,1,e8216e9af4fcda58a3e2,1,train
+Chemical:PA165906891,PA165906891,cabozantinib,Drug,COc1cc2nccc(Oc3ccc(NC(=O)C4(C(=O)Nc5ccc(F)cc5)CC4)cc3)c2cc1OC,PubChem_provisional,True,1,74f0ff9a99bcd6d47a3a,1,train
+Chemical:PA165945763,PA165945763,cangrelor,Drug,CSCCNc1nc(SCCC(F)(F)F)nc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)C(Cl)(Cl)P(=O)(O)O)[C@@H](O)[C@H]1O,ClinPGx,False,1,84c2b4ff3f56aeb6a552,1,train
+Chemical:PA165945764,PA165945764,bucindolol,Drug,CC(C)(Cc1c[nH]c2ccccc12)NCC(O)COc1ccccc1C#N,ClinPGx,False,2,56c88699168f2fd98f53,2,test
+Chemical:PA165946122,PA165946122,crizotinib,Drug,C[C@@H](Oc1cc(-c2cnn(C3CCNCC3)c2)cnc1N)c1c(Cl)ccc(F)c1Cl,ClinPGx,False,3,bebdfb480821a2487dd7,3,validation
+Chemical:PA165946747,PA165946747,hydroxyamitriptyline,Metabolite,CN(C)CC/C=C1/c2ccccc2CC(O)c2ccccc21,ClinPGx,False,1,3a2e3363bb8aa47fedbc,1,validation
+Chemical:PA165946873,PA165946873,vemurafenib,Drug,CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(-c4ccc(Cl)cc4)cc23)c1F,ClinPGx,False,7,3df96f47f0d2d7fe81d5,7,validation
+Chemical:PA165948052,PA165948052,roflumilast,Drug,O=C(Nc1c(Cl)cncc1Cl)c1ccc(OC(F)F)c(OCC2CC2)c1,ClinPGx,False,1,2e271fc73ab26c5e8bda,1,train
+Chemical:PA165948902,PA165948902,boceprevir,Drug,CC(C)(C)NC(=O)N[C@H](C(=O)N1C[C@H]2[C@@H]([C@H]1C(=O)NC(CC1CCC1)C(=O)C(N)=O)C2(C)C)C(C)(C)C,ClinPGx,False,5,b53f25d2fb1ea89b880b,5,train
+Chemical:PA165950341,PA165950341,ivacaftor,Drug,CC(C)(C)c1cc(C(C)(C)C)c(NC(=O)c2c[nH]c3ccccc3c2=O)cc1O,ClinPGx,False,1,3c4e49d2efc9f0238c33,1,test
+Chemical:PA165958345,PA165958345,nilotinib,Drug,Cc1cn(-c2cc(NC(=O)c3ccc(C)c(Nc4nccc(-c5cccnc5)n4)c3)cc(C(F)(F)F)c2)cn1,ClinPGx,False,5,7938ccd3b1a1dba34ddc,5,validation
+Chemical:PA165958346,PA165958346,vildagliptin,Drug,N#C[C@@H]1CCCN1C(=O)CNC12CC3CC(CC(O)(C3)C1)C2,ClinPGx,False,1,56c3f37d0c2327c6547a,1,train
+Chemical:PA165958348,PA165958348,indacaterol,Drug,CCc1cc2c(cc1CC)CC(NC[C@H](O)c1ccc(O)c3[nH]c(=O)ccc13)C2,ClinPGx,False,1,6a786ffc0dcb2831926f,1,train
+Chemical:PA165958354,PA165958354,telaprevir,Drug,CCC[C@H](NC(=O)[C@@H]1[C@H]2CCC[C@H]2CN1C(=O)[C@@H](NC(=O)[C@@H](NC(=O)c1cnccn1)C1CCCCC1)C(C)(C)C)C(=O)C(=O)NC1CC1,ClinPGx,False,3,fea580e19d79f0fc0f47,3,train
+Chemical:PA165958360,PA165958360,rivaroxaban,Drug,O=C(NC[C@H]1CN(c2ccc(N3CCOCC3=O)cc2)C(=O)O1)c1ccc(Cl)s1,PubChem_provisional,True,4,56033d0b698e8b765663,4,train
+Chemical:PA165958363,PA165958363,agomelatine,Drug,COc1ccc2cccc(CCNC(C)=O)c2c1,ClinPGx,False,1,5bd5af880d7096b89280,1,train
+Chemical:PA165958364,PA165958364,liraglutide,Drug,CCCCCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)O)C(=O)NCCCC[C@H](NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@H](CCC(N)=O)NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)NC(=O)[C@@H](N)Cc1cnc[nH]1)[C@@H](C)O)[C@@H](C)O)C(C)C)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@H](C(=O)N[C@@H](C)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)O)C(C)C)[C@@H](C)CC,ClinPGx,False,1,ddd071e17573069662f7,1,train
+Chemical:PA165958374,PA165958374,desvenlafaxine,"Drug, Metabolite",CN(C)CC(c1ccc(O)cc1)C1(O)CCCCC1,ClinPGx,False,3,20ca1b8d5689174c1564,3,train
+Chemical:PA165958376,PA165958376,fesoterodine,Prodrug,CC(C)C(=O)Oc1ccc(CO)cc1[C@H](CCN(C(C)C)C(C)C)c1ccccc1,ClinPGx,False,2,e6fa8896ec2304b83c75,2,train
+Chemical:PA165958382,PA165958382,methacholine,Drug,CC(=O)OC(C)C[N+](C)(C)C,ClinPGx,False,1,754b66ebadcb4ef3fbb7,1,validation
+Chemical:PA165958395,PA165958395,lornoxicam,Drug,CN1/C(=C(/O)Nc2ccccn2)C(=O)c2sc(Cl)cc2S1(=O)=O,ClinPGx,False,1,edceecf6a622821ba0d1,1,train
+Chemical:PA165958401,PA165958401,cabazitaxel,Drug,CO[C@H]1C(=O)[C@]2(C)[C@@H](OC)C[C@H]3OC[C@@]3(OC(C)=O)[C@H]2[C@H](OC(=O)c2ccccc2)[C@]2(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)OC(C)(C)C)c3ccccc3)C(C)=C1C2(C)C,ClinPGx,False,1,c76570a4d9e2c8722117,1,train
+Chemical:PA165958402,PA165958402,carglumic acid,Drug,NC(=O)N[C@@H](CCC(=O)O)C(=O)O,ClinPGx,False,1,0bee734ae261212364d0,1,test
+Chemical:PA165958406,PA165958406,dimercaprol,Drug,OCC(S)CS,ClinPGx,False,1,ff837e3857145f0ccf03,1,test
+Chemical:PA165958521,PA165958521,febuxostat,Drug,Cc1nc(-c2ccc(OCC(C)C)c(C#N)c2)sc1C(=O)O,PubChem_provisional,True,11,401b7b690baef1e0f76b,11,train
+Chemical:PA165980594,PA165980594,ponatinib,Drug,Cc1ccc(C(=O)Nc2ccc(CN3CCN(C)CC3)c(C(F)(F)F)c2)cc1C#Cc1cnc2cccnn12,ClinPGx,False,2,6163bc2446d218292454,2,validation
+Chemical:PA165980614,PA165980614,fluindione,Drug,O=C1c2ccccc2C(=O)C1c1ccc(F)cc1,PubChem_provisional,True,1,81a4baf441d732e77b57,1,train
+Chemical:PA165981154,PA165981154,afatinib,Drug,CN(C)C/C=C/C(=O)Nc1cc2c(Nc3ccc(F)c(Cl)c3)ncnc2cc1O[C@H]1CCOC1,ClinPGx,False,1,74d361edad70d9242799,1,train
+Chemical:PA166014703,PA166014703,etravirine,Drug,Cc1cc(C#N)cc(C)c1Oc1nc(Nc2ccc(C#N)cc2)nc(N)c1Br,ClinPGx,False,1,e515dcf076df44eb9418,1,train
+Chemical:PA166049185,PA166049185,aceclofenac,Drug,O=C(O)COC(=O)Cc1ccccc1Nc1c(Cl)cccc1Cl,ClinPGx,False,1,0a66e5bd18d32afda959,1,validation
+Chemical:PA166104276,PA166104276,ABT-751,Drug,COc1ccc(S(=O)(=O)Nc2cccnc2Nc2ccc(O)cc2)cc1,PubChem_provisional,True,2,a04e9a68a462e21f4ea1,2,train
+Chemical:PA166109554,PA166109554,angiotensin II,Biological Intermediate,CC[C@H](C)C(NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H](NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@@H](N)CC(=O)O)C(C)C)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1ccccc1)C(=O)O,ClinPGx,False,1,4b5123ade53d7367e373,1,train
+Chemical:PA166110257,PA166110257,dexlansoprazole,Drug,Cc1c(OCC(F)(F)F)ccnc1C[S@@](=O)c1nc2ccccc2[nH]1,ClinPGx,False,1,1cbce1f27226fa04d20e,1,train
+Chemical:PA166114414,PA166114414,cotinine,Metabolite,CN1C(=O)CC[C@H]1c1cccnc1,ClinPGx,False,9,9dbc73876ad8cf942800,9,train
+Chemical:PA166114434,PA166114434,sipoglitazar,Drug,CCOc1nn(Cc2ccc(OCc3csc(-c4ccccc4)n3)cc2)cc1CCC(=O)O,ClinPGx,False,1,1236d4b5816385e50b10,1,validation
+Chemical:PA166114460,PA166114460,icotinib,Drug,C#Cc1cccc(Nc2ncnc3cc4c(cc23)OCCOCCOCCO4)c1,ClinPGx,False,1,d70393bde4a8139f8edd,1,train
+Chemical:PA166114484,PA166114484,XK469,Drug,CC(Oc1ccc(Oc2cnc3ccc(Cl)cc3n2)cc1)C(=O)O,ClinPGx,False,1,399f17ea0e4174ef5d80,1,train
+Chemical:PA166114906,PA166114906,bosutinib,Drug,COc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,PubChem_provisional,True,3,921e8c8807fd807f1b1d,3,test
+Chemical:PA166114922,PA166114922,lomitapide,Drug,O=C(NC1CCN(CCCCC2(C(=O)NCC(F)(F)F)c3ccccc3-c3ccccc32)CC1)c1ccccc1-c1ccc(C(F)(F)F)cc1,SSI-DDI_DrugBank_derived,True,3,de3e73d01c49d99ea182,3,train
+Chemical:PA166114925,PA166114925,mafenide,Drug,NCc1ccc(S(N)(=O)=O)cc1,PubChem_provisional,True,1,567710a0c4df24c9475a,1,validation
+Chemical:PA166114961,PA166114961,dolutegravir,Drug,C[C@@H]1CCO[C@H]2Cn3cc(C(=O)NCc4ccc(F)cc4F)c(=O)c(O)c3C(=O)N12,ClinPGx,False,5,1ef1b575f3c84fcc9f23,5,train
+Chemical:PA166115364,PA166115364,trametinib,Drug,CC(=O)Nc1cccc(-n2c(=O)n(C3CC3)c(=O)c3c(Nc4ccc(I)cc4F)n(C)c(=O)c(C)c32)c1,ClinPGx,False,5,cc379d9df7af3d9120c0,5,train
+Chemical:PA166115521,PA166115521,trichloroethylene,Drug,ClC=C(Cl)Cl,ClinPGx,False,1,59d6181855ae24acb72a,1,validation
+Chemical:PA166115579,PA166115579,pamaquine,Drug,CCN(CC)CCCC(C)Nc1cc(OC)cc2cccnc12,ClinPGx,False,1,80648dbd351a5397542b,1,train
+Chemical:PA166115580,PA166115580,tafenoquine,Drug,COc1cc(C)c2c(Oc3cccc(C(F)(F)F)c3)c(OC)cc(NC(C)CCCN)c2n1,ClinPGx,False,1,80311f60f1066ac0e65d,1,train
+Chemical:PA166115581,PA166115581,sitamaquine,Drug,CCN(CC)CCCCCCNc1cc(OC)cc2c(C)ccnc12,ClinPGx,False,1,c67f16831ef0fb2c3ee5,1,train
+Chemical:PA166118041,PA166118041,deferiprone,Drug,Cc1c(O)c(=O)ccn1C,ClinPGx,False,1,01227623634752c3fbc4,1,train
+Chemical:PA166118340,PA166118340,motesanib,Drug,CC1(C)CNc2cc(NC(=O)c3cccnc3NCc3ccncc3)ccc21,ClinPGx,False,2,f194b19c7a463e2d7705,2,test
+Chemical:PA166118341,PA166118341,vandetanib,Drug,COc1cc2c(Nc3ccc(Br)cc3F)ncnc2cc1OCC1CCN(C)CC1,ClinPGx,False,4,fc97d4677cd8c3d3e8af,4,validation
+Chemical:PA166119201,PA166119201,daniquidone,Drug,Nc1ccc2c(c1)CN1C(=O)c3ccccc3C1=N2,ClinPGx,False,1,4a7ae9aacbc82a04a81f,1,train
+Chemical:PA166121346,PA166121346,ibrutinib,Drug,C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1,ClinPGx,False,3,d99fc32ad5113b224834,3,train
+Chemical:PA166122590,PA166122590,simeprevir,Drug,COc1ccc2c(O[C@H]3CC4C(=O)N(C)CCCC/C=C\[C@@H]5C[C@@]5(C(=O)NS(=O)(=O)C5CC5)NC(=O)[C@@H]4C3)cc(-c3nc(C(C)C)cs3)nc2c1C,ClinPGx,False,2,a6432a9154d84a1abae3,2,train
+Chemical:PA166122593,PA166122593,sofosbuvir,Drug,CC(C)OC(=O)[C@H](C)N[P@](=O)(OC[C@H]1O[C@@H](n2ccc(=O)[nH]c2=O)[C@](C)(F)[C@@H]1O)Oc1ccccc1,ClinPGx,False,1,b1852d7a93fa580a886f,1,train
+Chemical:PA166122595,PA166122595,vortioxetine,Drug,Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,ClinPGx,False,3,cb000a1ce3b0360dae7c,3,train
+Chemical:PA166122627,PA166122627,chlorocresol,Drug,Cc1cc(O)ccc1Cl,ClinPGx,False,1,cbfb9fb1fb9d8b24d851,1,train
+Chemical:PA166123047,PA166123047,3-cyano-7-ethoxycoumarin,Drug,CCOc1ccc2cc(C#N)c(=O)oc2c1,ClinPGx,False,1,a04a4616d2dda12988ed,1,train
+Chemical:PA166123346,PA166123346,bilirubin,Biological Intermediate,C=CC1=C(C)/C(=C/c2[nH]c(Cc3[nH]c(/C=C4\NC(=O)C(C)=C4C=C)c(C)c3CCC(=O)O)c(CCC(=O)O)c2C)NC1=O,ClinPGx,False,2,1f018fc8179083ca84fa,2,test
+Chemical:PA166123386,PA166123386,ruxolitinib,Drug,N#CC[C@H](C1CCCC1)n1cc(-c2ncnc3[nH]ccc23)cn1,ClinPGx,False,1,f76a559c2d3bf524ca98,1,train
+Chemical:PA166123389,PA166123389,fampridine,Drug,Nc1ccncc1,ClinPGx,False,1,cec5078599fe0f065a74,1,train
+Chemical:PA166123407,PA166123407,abiraterone,Drug,C[C@]12CC[C@H](O)CC1=CC[C@@H]1[C@@H]2CC[C@]2(C)C(c3cccnc3)=CC[C@@H]12,ClinPGx,False,4,61be6235a58b6bd7f455,4,test
+Chemical:PA166123415,PA166123415,ivabradine,Drug,COc1cc2c(cc1OC)CC(=O)N(CCCN(C)C[C@H]1Cc3cc(OC)c(OC)cc31)CC2,ClinPGx,False,1,e8d8627f39c39f654719,1,validation
+Chemical:PA166123486,PA166123486,eliglustat,Drug,CCCCCCCC(=O)N[C@H](CN1CCCC1)[C@H](O)c1ccc2c(c1)OCCO2,ClinPGx,False,1,4aa7338682e3673931bb,1,validation
+Chemical:PA166123566,PA166123566,bucillamine,Drug,CC(C)(S)C(=O)N[C@@H](CS)C(=O)O,ClinPGx,False,2,f434cf28ca8d93d7d2d8,2,train
+Chemical:PA166124616,PA166124616,ceritinib,Drug,Cc1cc(Nc2ncc(Cl)c(Nc3ccccc3S(=O)(=O)C(C)C)n2)c(OC(C)C)cc1C1CCNCC1,PubChem_provisional,True,1,8a2a136ddeee92af7e22,1,train
+Chemical:PA166128130,PA166128130,deleobuvir,Drug,Cn1c(C2(NC(=O)c3ccc4c(C5CCCC5)c(-c5ncc(Br)cn5)n(C)c4c3)CCC2)nc2ccc(/C=C/C(=O)O)cc21,ClinPGx,False,2,6dc7b437cdb713c20923,2,train
+Chemical:PA166128132,PA166128132,faldaprevir,Drug,C=C[C@@H]1C[C@]1(NC(=O)[C@@H]1C[C@@H](Oc2cc(-c3csc(NC(=O)C(C)C)n3)nc3c(Br)c(OC)ccc23)CN1C(=O)[C@@H](NC(=O)OC1CCCC1)C(C)(C)C)C(=O)O,ClinPGx,False,2,97cf9d6e3d3ddd30f4c3,2,train
+Chemical:PA166128166,PA166128166,ledipasvir,Drug,COC(=O)N[C@H](C(=O)N1CC2(CC2)C[C@H]1c1ncc(-c2ccc3c(c2)C(F)(F)c2cc(-c4ccc5nc([C@@H]6[C@H]7CC[C@H](C7)N6C(=O)[C@@H](NC(=O)OC)C(C)C)[nH]c5c4)ccc2-3)[nH]1)C(C)C,ClinPGx,False,2,440008e5484f96fb46c1,2,train
+Chemical:PA166128167,PA166128167,daclatasvir,Drug,COC(=O)N[C@H](C(=O)N1CCC[C@H]1c1ncc(-c2ccc(-c3ccc(-c4cnc([C@@H]5CCCN5C(=O)[C@@H](NC(=O)OC)C(C)C)[nH]4)cc3)cc2)[nH]1)C(C)C,ClinPGx,False,2,1ec06e26285d51a29d0a,2,train
+Chemical:PA166128370,PA166128370,salvianolic acid b,Drug,O=C(/C=C/c1ccc(O)c2c1[C@@H](C(=O)OC(Cc1ccc(O)c(O)c1)C(=O)O)[C@H](c1ccc(O)c(O)c1)O2)O[C@H](Cc1ccc(O)c(O)c1)C(=O)O,ClinPGx,False,2,7c58d6614f43f6bb343b,2,train
+Chemical:PA166129446,PA166129446,simvastatin acid,Metabolite,CCC(C)(C)C(=O)O[C@H]1C[C@@H](C)C=C2C=C[C@H](C)[C@H](CC[C@@H](O)C[C@@H](O)CC(=O)O)[C@H]21,ClinPGx,False,1,c1238417e84b46246309,1,train
+Chemical:PA166129466,PA166129466,lonafarnib,Drug,NC(=O)N1CCC(CC(=O)N2CCC([C@H]3c4ncc(Br)cc4CCc4cc(Cl)cc(Br)c43)CC2)CC1,ClinPGx,False,4,b5b977bcfef312a250ce,4,train
+Chemical:PA166129535,PA166129535,mizolastine,Drug,CN(c1nccc(=O)[nH]1)C1CCN(c2nc3ccccc3n2Cc2ccc(F)cc2)CC1,ClinPGx,False,1,e1bf38bb37b3cbeeefaa,1,train
+Chemical:PA166129536,PA166129536,regadenoson,Drug,CNC(=O)c1cnn(-c2nc(N)c3ncn([C@@H]4O[C@H](CO)[C@@H](O)[C@H]4O)c3n2)c1,ClinPGx,False,1,9cdc566d4f07dae5d5ec,1,test
+Chemical:PA166129539,PA166129539,silibinin,Drug,COc1cc([C@H]2Oc3cc([C@H]4Oc5cc(O)cc(O)c5C(=O)[C@@H]4O)ccc3O[C@@H]2CO)ccc1O,ClinPGx,False,1,93649a41206af5a461e3,1,train
+Chemical:PA166129557,PA166129557,lurasidone,Drug,O=C1[C@@H]2[C@H]3CC[C@H](C3)[C@@H]2C(=O)N1C[C@@H]1CCCC[C@H]1CN1CCN(c2nsc3ccccc23)CC1,ClinPGx,False,1,d5d0faaf666e7764ef3e,1,test
+Chemical:PA166129564,PA166129564,laropiprant,Drug,CS(=O)(=O)c1cc(F)cc2c3c(n(Cc4ccc(Cl)cc4)c12)[C@@H](CC(=O)O)CC3,ClinPGx,False,1,b29fc8c4148ba89bc897,1,train
+Chemical:PA166131260,PA166131260,clopidogrel thiol metabolite H4,Metabolite,COC(=O)[C@H](c1ccccc1Cl)N1CCC(S)/C(=C\C(=O)O)C1,ClinPGx,False,1,12f0d6c74bacaafd9a8e,1,train
+Chemical:PA166131262,PA166131262,3-hydroxycotinine,Metabolite,CN1C(=O)C(O)C[C@H]1c1cccnc1,ClinPGx,False,1,4c0275f1592b5645d423,1,train
+Chemical:PA166131270,PA166131270,aldophosphamide,Metabolite,NP(=O)(OCCC=O)N(CCCl)CCCl,ClinPGx,False,1,2f12ba3aeaf16d284946,1,train
+Chemical:PA166131290,PA166131290,2-oxo-clopidogrel,Metabolite,COC(=O)C(c1ccccc1Cl)N1CCC2SC(=O)C=C2C1,ClinPGx,False,1,07b3bcd45d8e4b6a44da,1,validation
+Chemical:PA166131303,PA166131303,etoposide catechol,Metabolite,Oc1ccccc1O,ClinPGx,False,1,d6044096af0493cf06b8,1,train
+Chemical:PA166131319,PA166131319,chloroacetaldehyde,Metabolite,O=CCCl,ClinPGx,False,1,5b9f7ba77439fe819215,1,train
+Chemical:PA166131338,PA166131338,tamoxifen-n-glucuronide,Metabolite,CC/C(=C(\c1ccccc1)c1ccc(OCC[N+](C)(C)[C@@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]2O)cc1)c1ccccc1,ClinPGx,False,1,dbb1cc6a9ca482e35b35,1,validation
+Chemical:PA166131342,PA166131342,noroxycodone,Metabolite,COc1ccc2c3c1O[C@H]1C(=O)CC[C@@]4(O)[C@@H](C2)NCC[C@]314,ClinPGx,False,1,1877def697196019c6b1,1,train
+Chemical:PA166131379,PA166131379,o-desmethyltramadol,Metabolite,CN(C)C[C@H]1CCCC[C@]1(O)c1cccc(O)c1,ClinPGx,False,7,a5826f979d64881bd5c6,7,train
+Chemical:PA166131388,PA166131388,4-hydroxycyclophosphamide,Metabolite,O=P1(N(CCCl)CCCl)NC(O)CCO1,ClinPGx,False,1,00d96e5d40a91a291907,1,train
+Chemical:PA166131397,PA166131397,7-hydroxy r-warfarin,Metabolite,CC(=O)C[C@H](c1ccccc1)c1c(O)c2ccc(O)cc2oc1=O,PubChem_provisional,True,1,c68b92c72bb596d372a5,1,train
+Chemical:PA166131399,PA166131399,7-hydroxy s-warfarin,Metabolite,CC(=O)C[C@@H](c1ccccc1)c1c(O)c2ccc(O)cc2oc1=O,PubChem_provisional,True,1,2e3440ea6902a266c0b1,1,train
+Chemical:PA166131439,PA166131439,fluoxetine glucuronide,Metabolite,CN(CCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1)[C@@H]1O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]1O,PubChem_provisional,True,1,62cae0def0be63c6a33d,1,test
+Chemical:PA166131493,PA166131493,n-desmethyltramadol,Metabolite,CNCC1CCCCC1(O)c1cccc(OC)c1,PubChem_provisional,True,1,81e2ec90d175bbe0d1ca,1,train
+Chemical:PA166131494,PA166131494,"n,o-didesmethyltramadol",Metabolite,CNC[C@H]1CCCC[C@]1(O)c1cccc(O)c1,ClinPGx,False,1,6587182d82fe05aae4a4,1,train
+Chemical:PA166131561,PA166131561,cotinine glucuronide,Metabolite,CN1C(=O)CC[C@H]1c1ccc[n+]([C@@H]2O[C@H](C(=O)[O-])[C@@H](O)[C@H](O)[C@H]2O)c1,PubChem_provisional,True,1,6277f12a55a3f9d74bce,1,test
+Chemical:PA166131569,PA166131569,difluorodeoxyuridine,Metabolite,O=c1ccn([C@@H]2O[C@H](CO)[C@@H](O)C2(F)F)c(=O)[nH]1,PubChem_provisional,True,1,166e9f5e2fe4f03bcebe,1,train
+Chemical:PA166131580,PA166131580,sacubitril,Prodrug,CCOC(=O)[C@H](C)C[C@@H](Cc1ccc(-c2ccccc2)cc1)NC(=O)CCC(=O)O,SSI-DDI_DrugBank_derived,True,1,a840b6ab72d43e54e2e8,1,train
+Chemical:PA166131581,PA166131581,dalcetrapib,Drug,CCC(CC)CC1(C(=O)Nc2ccccc2SC(=O)C(C)C)CCCCC1,ClinPGx,False,1,715bf15415e0d91a1ee2,1,train
+Chemical:PA166131610,PA166131610,niraparib,Drug,NC(=O)c1cccc2cn(-c3ccc([C@@H]4CCCNC4)cc3)nc12,ClinPGx,False,2,77fc88605aa7087b27d5,2,test
+Chemical:PA166131626,PA166131626,osimertinib,Drug,C=CC(=O)Nc1cc(Nc2nccc(-c3cn(C)c4ccccc34)n2)c(OC)cc1N(C)CCN(C)C,ClinPGx,False,1,2255e7269aadd8d25fb0,1,train
+Chemical:PA166151864,PA166151864,ataluren,Drug,O=C(O)c1cccc(-c2noc(-c3ccccc3F)n2)c1,ClinPGx,False,1,c4a1601b1a8edab0d0ee,1,validation
+Chemical:PA166152829,PA166152829,flupirtine,Drug,CCOC(=O)Nc1ccc(NCc2ccc(F)cc2)nc1N,ClinPGx,False,2,0562772a79bab405d5eb,2,train
+Chemical:PA166152838,PA166152838,dimethyl fumarate,Drug,COC(=O)/C=C/C(=O)OC,ClinPGx,False,1,703af18aa0b112c80bbb,1,train
+Chemical:PA166152940,PA166152940,tolperisone,Drug,Cc1ccc(C(=O)C(C)CN2CCCCC2)cc1,ClinPGx,False,1,145e3f718d0bf74864f1,1,test
+Chemical:PA166153171,PA166153171,8-oxo-dGTP,Biological Intermediate,Nc1nc(=O)c2[nH]c(=O)n([C@H]3C[C@H](O)[C@@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O3)c2[nH]1,ClinPGx,False,1,cf81753a6305933d3501,1,test
+Chemical:PA166153431,PA166153431,flibanserin,Drug,O=c1[nH]c2ccccc2n1CCN1CCN(c2cccc(C(F)(F)F)c2)CC1,ClinPGx,False,3,f6e5a2973d03412b421e,3,train
+Chemical:PA166153449,PA166153449,latonduine a,Drug,Nc1ncc2c(n1)CNC(=O)c1[nH]c(Br)c(Br)c1-2,ClinPGx,False,1,b37b23b1b4d07ed2c77a,1,train
+Chemical:PA166153469,PA166153469,palbociclib,Drug,CC(=O)c1c(C)c2cnc(Nc3ccc(N4CCNCC4)cn3)nc2n(C2CCCC2)c1=O,ClinPGx,False,5,ea74fa39640c1971d018,5,train
+Chemical:PA166153470,PA166153470,ribociclib,Drug,CN(C)C(=O)c1cc2cnc(Nc3ccc(N4CCNCC4)cn3)nc2n1C1CCCC1,ClinPGx,False,4,a83ba8a661a6bbff0f42,4,train
+Chemical:PA166153471,PA166153471,abemaciclib,Drug,CCN1CCN(Cc2ccc(Nc3ncc(F)c(-c4cc(F)c5nc(C)n(C(C)C)c5c4)n3)nc2)CC1,ClinPGx,False,5,e31f067ccb4627d85632,5,train
+Chemical:PA166153473,PA166153473,venetoclax,Drug,CC1(C)CCC(CN2CCN(c3ccc(C(=O)NS(=O)(=O)c4ccc(NCC5CCOCC5)c([N+](=O)[O-])c4)c(Oc4cnc5[nH]ccc5c4)c3)CC2)=C(c2ccc(Cl)cc2)C1,ClinPGx,False,5,3fb33de09c83215201df,5,train
+Chemical:PA166153491,PA166153491,brivaracetam,Drug,CCC[C@@H]1CC(=O)N([C@@H](CC)C(N)=O)C1,ClinPGx,False,2,ff16493a49fe979f45a1,2,train
+Chemical:PA166158935,PA166158935,corr-4a,Small Molecule,COc1ccc(Cl)cc1Nc1nc(-c2sc(NC(=O)c3ccccc3)nc2C)cs1,ClinPGx,False,1,1f1b469875fdec7d0fa7,1,test
+Chemical:PA166159659,PA166159659,nppb,Drug,O=C(O)c1cc([N+](=O)[O-])ccc1NCCCc1ccccc1,ClinPGx,False,1,8a743deab050110bc11b,1,train
+Chemical:PA166160006,PA166160006,lesinurad,Drug,O=C(O)CSc1nnc(Br)n1-c1ccc(C2CC2)c2ccccc12,ClinPGx,False,1,c4ebef977a6ab6993902,1,train
+Chemical:PA166160044,PA166160044,cobimetinib,Drug,O=C(c1ccc(F)c(F)c1Nc1ccc(I)cc1F)N1CC(O)([C@@H]2CCCCN2)C1,ClinPGx,False,1,bfbf1776bf429fafdbe5,1,train
+Chemical:PA166160048,PA166160048,lacosamide,Drug,COC[C@@H](NC(C)=O)C(=O)NCc1ccccc1,ClinPGx,False,1,d18376dafc25a2fa5269,1,test
+Chemical:PA166160050,PA166160050,alectinib,Drug,CCc1cc2c(cc1N1CCC(N3CCOCC3)CC1)C(C)(C)c1[nH]c3cc(C#N)ccc3c1C2=O,ClinPGx,False,2,c45f96a7b8f86f13e571,2,train
+Chemical:PA166160053,PA166160053,brexpiprazole,Drug,O=c1ccc2ccc(OCCCCN3CCN(c4cccc5sccc45)CC3)cc2[nH]1,ClinPGx,False,2,2fe8e2922ac6b1cba04d,2,train
+Chemical:PA166160055,PA166160055,cholic acid,Drug,C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C,ClinPGx,False,7,f773a2297c91c786ceb0,7,validation
+Chemical:PA166160623,PA166160623,thioguanosine monophosphate,Metabolite,Nc1nc(=S)c2ncn([C@@H]3O[C@H](COP(=O)(O)O)[C@@H](O)[C@H]3O)c2[nH]1,ClinPGx,False,1,fd0f3c42b64e0320a114,1,train
+Chemical:PA166160632,PA166160632,thioguanosine diphosphate,Metabolite,Nc1nc(=S)c2ncn(C3O[C@H](COP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]3O)c2[nH]1,ClinPGx,False,1,161d3ef9e81ccbe052b4,1,train
+Chemical:PA166160633,PA166160633,thioguanosine triphosphate,Metabolite,Nc1nc(=S)c2ncn([C@H]3O[C@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]3O)c2[nH]1,ClinPGx,False,1,ff79050bf0720de3aa47,1,train
+Chemical:PA166160634,PA166160634,deoxy-thioguanosine triphosphate,Metabolite,Nc1nc(=S)c2ncn([C@H]3C[C@H](O)[C@@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O3)c2[nH]1,ClinPGx,False,1,1b885f54e322c28bfe5a,1,train
+Chemical:PA166161216,PA166161216,aripiprazole lauroxil,Prodrug,CCCCCCCCCCCC(=O)OCN1C(=O)CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc21,ClinPGx,False,1,cec3fa7f802d5b81b49c,1,test
+Chemical:PA166161306,PA166161306,romidepsin,Drug,C/C=C1\NC(=O)[C@H]2CSSCC/C=C/[C@H](CC(=O)N[C@H](C(C)C)C(=O)N2)OC(=O)[C@H](C(C)C)NC1=O,ClinPGx,False,1,0ffb8a93cd24421d1998,1,train
+Chemical:PA166163161,PA166163161,lovastatin acid,Metabolite,CC[C@H](C)C(=O)O[C@H]1C[C@@H](C)C=C2C=C[C@H](C)[C@H](CC[C@@H](O)C[C@@H](O)CC(=O)O)[C@H]21,ClinPGx,False,1,e0ff68e57c68d1cca6fc,1,validation
+Chemical:PA166163264,PA166163264,thioxanthine,Metabolite,O=c1[nH]c(=S)c2[nH]cnc2[nH]1,ClinPGx,False,1,499476ad6f8150da111f,1,train
+Chemical:PA166163411,PA166163411,dasabuvir,Drug,COc1c(-c2ccc3cc(NS(C)(=O)=O)ccc3c2)cc(-n2ccc(=O)[nH]c2=O)cc1C(C)(C)C,ClinPGx,False,1,351845a746d7b98f9811,1,train
+Chemical:PA166163415,PA166163415,velpatasvir,Drug,COC[C@H]1C[C@@H](c2ncc(-c3ccc4c(c3)COc3cc5c(ccc6[nH]c([C@@H]7CC[C@H](C)N7C(=O)[C@@H](NC(=O)OC)C(C)C)nc65)cc3-4)[nH]2)N(C(=O)[C@H](NC(=O)OC)c2ccccc2)C1,ClinPGx,False,2,5f3aa50dc58e8e4e109a,2,train
+Chemical:PA166163418,PA166163418,rucaparib,Drug,CNCc1ccc(-c2[nH]c3cc(F)cc4c3c2CCNC4=O)cc1,ClinPGx,False,4,f66e33e58af14f6ce196,4,train
+Chemical:PA166163482,PA166163482,brigatinib,Drug,COc1cc(N2CCC(N3CCN(C)CC3)CC2)ccc1Nc1ncc(Cl)c(Nc2ccccc2P(C)(C)=O)n1,ClinPGx,False,1,d43197e16ba6e2b66add,1,train
+Chemical:PA166163658,PA166163658,clozapine n-oxide,Metabolite,C[N+]1([O-])CCN(C2=c3ccccc3=Nc3ccc(Cl)cc3N2)CC1,ClinPGx,False,1,3bd44f2e97092becb3c9,1,train
+Chemical:PA166163659,PA166163659,n-desmethylclozapine,Metabolite,Clc1ccc2c(c1)NC(N1CCNCC1)=c1ccccc1=N2,ClinPGx,False,3,e2083e7d94ab9d79bf92,3,train
+Chemical:PA166163690,PA166163690,desmethylnaproxen,Metabolite,CC(C(=O)O)c1ccc2cc(O)ccc2c1,ClinPGx,False,2,bc95fc6c11732750a0d0,2,train
+Chemical:PA166163692,PA166163692,diclofenac acyl glucuronide,Metabolite,O=C(Cc1ccccc1Nc1c(Cl)cccc1Cl)O[C@@H]1O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]1O,ClinPGx,False,2,315769f2294dae117ed8,2,train
+Chemical:PA166163740,PA166163740,apixaban,Drug,COc1ccc(-n2nc(C(N)=O)c3c2C(=O)N(c2ccc(N4CCCCC4=O)cc2)CC3)cc1,ClinPGx,False,3,9e73f98822b369781e88,3,train
+Chemical:PA166164916,PA166164916,desmethyl olanzapine,Metabolite,Cc1cc2c(s1)=Nc1ccccc1NC=2N1CCNCC1,ClinPGx,False,1,e4cf5991ff784fecf287,1,train
+Chemical:PA166164917,PA166164917,2-hydroxymethyl olanzapine,Metabolite,CN1CCN(C2=c3cc(CO)sc3=Nc3ccccc3N2)CC1,ClinPGx,False,1,e5b904823be6567a82dc,1,train
+Chemical:PA166164918,PA166164918,olanzapine 10-n-glucuronide,Metabolite,Cc1cc2c(s1)N([C@@H]1O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]1O)c1ccccc1N=C2N1CCN(C)CC1,ClinPGx,False,1,3b1b7cd63c6ffefd0989,1,train
+Chemical:PA166165147,PA166165147,solithromycin,Drug,CC[C@H]1OC(=O)[C@](C)(F)C(=O)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C)[C@H]2O)[C@](C)(OC)C[C@@H](C)C(=O)[C@@H](C)[C@H]2N(CCCCn3cc(-c4cccc(N)c4)nn3)C(=O)O[C@]12C,ClinPGx,False,1,646b51bf1b4c6015537a,1,train
+Chemical:PA166169881,PA166169881,deutetrabenazine,Drug,[2H]C([2H])([2H])Oc1cc2c(cc1OC([2H])([2H])[2H])[C@@H]1CC(=O)[C@@H](CC(C)C)CN1CC2,SSI-DDI_DrugBank_derived,True,1,6c9edd563b46bbbfb97d,1,train
+Chemical:PA166169917,PA166169917,midostaurin,Drug,CO[C@@H]1[C@H](N(C)C(=O)c2ccccc2)C[C@H]2O[C@]1(C)n1c3ccccc3c3c4c(c5c6ccccc6n2c5c31)C(=O)NC4,PubChem_provisional,True,3,09604d4145a7c21c17b5,3,validation
+Chemical:PA166169929,PA166169929,norclobazam,Metabolite,O=C1CC(=O)N(c2ccccc2)c2cc(Cl)ccc2N1,PubChem_provisional,True,2,c7de49a6ea0d1ba065c0,2,validation
+Chemical:PA166170051,PA166170051,valbenazine,Drug,COc1cc2c(cc1OC)[C@H]1C[C@@H](OC(=O)[C@@H](N)C(C)C)[C@H](CC(C)C)CN1CC2,SSI-DDI_DrugBank_derived,True,1,ac7a833515ef76f68632,1,train
+Chemical:PA166170627,PA166170627,alpha-MSH,Biological Intermediate,CSCC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CO)NC(C)=O)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCC(=O)N[C@@H](CCCCN)C(=O)N1CCC[C@H]1C(=O)N[C@H](C(N)=O)C(C)C,PubChem_provisional,True,1,1cac76a0345455271590,1,train
+Chemical:PA166171182,PA166171182,voxilaprevir,Drug,CC[C@@H]1[C@@H]2CN(C(=O)[C@H](C(C)(C)C)NC(=O)O[C@@H]3C[C@H]3CCCCC(F)(F)c3nc4ccc(OC)cc4nc3O2)[C@@H]1C(=O)N[C@]1(C(=O)NS(=O)(=O)C2(C)CC2)C[C@H]1C(F)F,PubChem_provisional,True,2,9816c248f3ccf9f14d84,2,validation
+Chemical:PA166175754,PA166175754,tezacaftor,Drug,CC(C)(CO)c1cc2cc(NC(=O)C3(c4ccc5c(c4)OC(F)(F)O5)CC3)c(F)cc2n1C[C@@H](O)CO,PubChem_provisional,True,1,3511551899abddfa0e00,1,train
+Chemical:PA166177476,PA166177476,cariprazine,Drug,CN(C)C(=O)NC1CCC(CCN2CCN(c3cccc(Cl)c3Cl)CC2)CC1,PubChem_provisional,True,1,2f31cbe9ca63d0db05d2,1,train
+Chemical:PA166177484,PA166177484,enasidenib,Drug,CC(C)(O)CNc1nc(Nc2ccnc(C(F)(F)F)c2)nc(-c2cccc(C(F)(F)F)n2)n1,PubChem_provisional,True,1,7a6fd73a22f5a0979d15,1,test
+Chemical:PA166177513,PA166177513,mirabegron,Drug,Nc1nc(CC(=O)Nc2ccc(CCNC[C@H](O)c3ccccc3)cc2)cs1,SSI-DDI_DrugBank_derived,True,1,f501d1775395aa2e62ef,1,train
+Chemical:PA166177519,PA166177519,umeclidinium,Drug,OC(c1ccccc1)(c1ccccc1)C12CC[N+](CCOCc3ccccc3)(CC1)CC2,PubChem_provisional,True,1,cd20eb6cc0920abb077b,1,train
+Chemical:PA166177606,PA166177606,S-EDDP,Metabolite,C/C=C1/N(C)[C@@H](C)CC1(c1ccccc1)c1ccccc1,PubChem_provisional,True,3,cbb4c0df1075465bf58a,3,train
+Chemical:PA166178312,PA166178312,(R)-methadone,Metabolite,CCC(=O)C(C[C@@H](C)N(C)C)(c1ccccc1)c1ccccc1,PubChem_provisional,True,1,e06c6d7628417b3a8877,1,validation
+Chemical:PA166178554,PA166178554,(S)-methadone,Drug,CCC(=O)C(C[C@H](C)N(C)C)(c1ccccc1)c1ccccc1,PubChem_provisional,True,1,7575cea20bdb4c2a9ad4,1,train
+Chemical:PA166178641,PA166178641,androstenedione,"Metabolite, Biological Intermediate",C[C@]12CCC(=O)C=C1CC[C@@H]1[C@@H]2CC[C@]2(C)C(=O)CC[C@@H]12,PubChem_provisional,True,1,cd6b61467c1a95634285,1,train
+Chemical:PA166178659,PA166178659,arachidonic acid,Biological Intermediate,CCCCC/C=C\C/C=C\C/C=C\C/C=C\CCCC(=O)O,PubChem_provisional,True,1,7a213ae24f1b57a5988a,1,train
+Chemical:PA166178986,PA166178986,4-hydroxyestradiol,Biological Intermediate,C[C@]12CC[C@@H]3c4ccc(O)c(O)c4CC[C@H]3[C@@H]1CC[C@@H]2O,ClinPGx,False,1,7b37061a178726bf6a5c,1,train
+Chemical:PA166179720,PA166179720,tapentadol,Drug,CC[C@@H](c1cccc(O)c1)[C@@H](C)CN(C)C,ClinPGx,False,3,58910e444040fb54ecb5,3,train
+Chemical:PA166179852,PA166179852,norfentanyl,Metabolite,CCC(=O)N(c1ccccc1)C1CCNCC1,ClinPGx,False,1,d8679165dc9c3b358ea0,1,train
+Chemical:PA166179867,PA166179867,binimetinib,Drug,Cn1cnc2c(F)c(Nc3ccc(Br)cc3F)c(C(=O)NOCCO)cc21,ClinPGx,False,2,2963a51a79e92013d5dc,2,train
+Chemical:PA166179872,PA166179872,encorafenib,Drug,COC(=O)N[C@@H](C)CNc1nccc(-c2cn(C(C)C)nc2-c2cc(Cl)cc(NS(C)(=O)=O)c2F)n1,ClinPGx,False,4,04258b4774504a7d3995,4,train
+Chemical:PA166180939,PA166180939,phenazepam,Drug,O=C1CN=C(c2ccccc2Cl)c2cc(Br)ccc2N1,ClinPGx,False,1,74892e681fc3f1767faf,1,test
+Chemical:PA166181759,PA166181759,nnk,Metabolite,CN(CCCC(=O)c1cccnc1)N=O,PubChem_provisional,True,1,1a1f34fb253bcec72755,1,train
+Chemical:PA166182150,PA166182150,levomilnacipran,Drug,CCN(CC)C(=O)[C@@]1(c2ccccc2)C[C@H]1CN,PubChem_provisional,True,2,a3c4b9eb0d400c38f9f8,2,train
+Chemical:PA166182279,PA166182279,dacomitinib,Drug,COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1NC(=O)/C=C/CN1CCCCC1,PubChem_provisional,True,1,7b3f5e506f9e12223caf,1,train
+Chemical:PA166182348,PA166182348,elagolix,Drug,COc1cccc(-c2c(C)n(Cc3c(F)cccc3C(F)(F)F)c(=O)n(C[C@H](NCCCC(=O)O)c3ccccc3)c2=O)c1F,PubChem_provisional,True,1,9a70c038348f76ca0afd,1,train
+Chemical:PA166182707,PA166182707,ivosidenib,Drug,N#Cc1ccnc(N2C(=O)CC[C@H]2C(=O)N(c2cncc(F)c2)[C@H](C(=O)NC2CC(F)(F)C2)c2ccccc2Cl)c1,PubChem_provisional,True,1,3d5fa165bc39c8542a77,1,train
+Chemical:PA166182720,PA166182720,erdafitinib,Drug,COc1cc(OC)cc(N(CCNC(C)C)c2ccc3ncc(-c4cnn(C)c4)nc3c2)c1,PubChem_provisional,True,2,3851e200eec5e2efd628,2,train
+Chemical:PA166182736,PA166182736,siponimod,Drug,CCc1cc(/C(C)=N/OCc2ccc(C3CCCCC3)c(C(F)(F)F)c2)ccc1CN1CC(C(=O)O)C1,PubChem_provisional,True,1,d715148fbd69d88508af,1,train
+Chemical:PA166182740,PA166182740,talazoparib,Drug,Cn1ncnc1[C@H]1c2n[nH]c(=O)c3cc(F)cc(c23)N[C@@H]1c1ccc(F)cc1,PubChem_provisional,True,13,8a20d661f6a022d41971,13,train
+Chemical:PA166182743,PA166182743,lorlatinib,Drug,C[C@H]1Oc2cc(cnc2N)-c2c(nn(C)c2C#N)CN(C)C(=O)c2ccc(F)cc21,PubChem_provisional,True,2,695c17095782beaa9ff4,2,validation
+Chemical:PA166182748,PA166182748,lusutrombopag,Drug,CCCCCCO[C@@H](C)c1cccc(-c2csc(NC(=O)c3cc(Cl)c(/C=C(\C)C(=O)O)c(Cl)c3)n2)c1OC,PubChem_provisional,True,5,68dfc453de7735d8d32c,5,train
+Chemical:PA166182767,PA166182767,gilteritinib,Drug,CCc1nc(C(N)=O)c(Nc2ccc(N3CCC(N4CCN(C)CC4)CC3)c(OC)c2)nc1NC1CCOCC1,PubChem_provisional,True,1,2b5d9a2ae8c3bf95ef87,1,train
+Chemical:PA166182881,PA166182881,migalastat,Drug,OC[C@H]1NC[C@H](O)[C@@H](O)[C@H]1O,PubChem_provisional,True,2,dd8de72d4e87ca2f3925,2,train
+Chemical:PA166182883,PA166182883,ospemifene,Drug,OCCOc1ccc(/C(=C(/CCCl)c2ccccc2)c2ccccc2)cc1,PubChem_provisional,True,2,a1870acc0f81bb1c4ed7,2,train
+Chemical:PA166182939,PA166182939,l-methylfolate,"Drug, Metabolite, Biological Intermediate",CN1c2c([nH]c(N)nc2=O)NC[C@@H]1CNc1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,SSI-DDI_DrugBank_derived,True,1,522cbfa347d0d80a9e15,1,train
+Chemical:PA166183788,PA166183788,metabutethamine,Drug,CC(C)CNCCOC(=O)c1cccc(N)c1,PubChem_provisional,True,1,13952daecae0436da74e,1,train
+Chemical:PA166183939,PA166183939,dextropropoxyphene,Drug,CCC(=O)O[C@](Cc1ccccc1)(c1ccccc1)[C@@H](C)CN(C)C,PubChem_provisional,True,1,65f641cb4050ee063382,1,train
+Chemical:PA166184060,PA166184060,carbocisteine,Drug,N[C@@H](CSCC(=O)O)C(=O)O,PubChem_provisional,True,1,8348982d17b7726a5238,1,train
+Chemical:PA166184081,PA166184081,nicorandil,Drug,O=C(NCCO[N+](=O)[O-])c1cccnc1,PubChem_provisional,True,1,b30b9d8070211f8662d1,1,train
+Chemical:PA166184233,PA166184233,vernakalant,Drug,COc1ccc(CCO[C@@H]2CCCC[C@H]2N2CC[C@@H](O)C2)cc1OC,PubChem_provisional,True,1,63ed88275ae20d09f2cd,1,train
+Chemical:PA166184379,PA166184379,letermovir,Drug,COc1cccc(N2CCN(C3=Nc4c(F)cccc4[C@H](CC(=O)O)N3c3cc(C(F)(F)F)ccc3OC)CC2)c1,PubChem_provisional,True,1,5c02f83912bc6c321fac,1,train
+Chemical:PA166184523,PA166184523,alpelisib,Drug,Cc1nc(NC(=O)N2CCC[C@H]2C(N)=O)sc1-c1ccnc(C(C)(C)C(F)(F)F)c1,PubChem_provisional,True,4,a0f4f759077c179980c8,4,train
+Chemical:PA166184562,PA166184562,tafamidis,Drug,O=C(O)c1ccc2nc(-c3cc(Cl)cc(Cl)c3)oc2c1,PubChem_provisional,True,1,a9c4c3f086e7989b4964,1,validation
+Chemical:PA166184711,PA166184711,mephedrone,Drug,CNC(C)C(=O)c1ccc(C)cc1,PubChem_provisional,True,1,7a9f2b18fdb8255b9f98,1,train
+Chemical:PA166185150,PA166185150,amifampridine,Drug,Nc1ccncc1N,PubChem_provisional,True,1,cbc6801a895d6c8af3c8,1,train
+Chemical:PA166185161,PA166185161,elexacaftor,Drug,Cc1nn(C)cc1S(=O)(=O)NC(=O)c1ccc(-n2ccc(OCC(C)(C)C(F)(F)F)n2)nc1N1C[C@@H](C)CC1(C)C,PubChem_provisional,True,1,7153181d5f67f0fda643,1,test
+Chemical:PA166185163,PA166185163,pitolisant,Drug,Clc1ccc(CCCOCCCN2CCCCC2)cc1,PubChem_provisional,True,2,20ebfc7871e8a7f267f4,2,train
+Chemical:PA166185957,PA166185957,estrone sulfate,"Metabolite, Biological Intermediate",C[C@]12CC[C@@H]3c4ccc(OS(=O)(=O)O)cc4CC[C@H]3[C@@H]1CCC2=O,PubChem_provisional,True,1,bef9817d6eefd038d182,1,train
+Chemical:PA166186040,PA166186040,tianeptine,Drug,CN1c2ccccc2C(NCCCCCCC(=O)O)c2ccc(Cl)cc2S1(=O)=O,PubChem_provisional,True,1,2734874712c8e3afb9c7,1,validation
+Chemical:PA166186245,PA166186245,acetaldehyde,Metabolite,CC=O,PubChem_provisional,True,4,540cc0181e112b383323,4,train
+Chemical:PA166186301,PA166186301,normeperidine,Metabolite,CCOC(=O)C1(c2ccccc2)CCNCC1,PubChem_provisional,True,1,edcce048737caac6faef,1,train
+Chemical:PA166189802,PA166189802,voxelotor,Drug,CC(C)n1nccc1-c1ncccc1COc1cccc(O)c1C=O,PubChem_provisional,True,1,facf90ad07e3231f6515,1,train
+Chemical:PA166189803,PA166189803,upadacitinib,Drug,CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2cnc3[nH]ccc3n12,PubChem_provisional,True,1,19f9f140c6ae2256a00d,1,train
+Chemical:PA166190161,PA166190161,entrectinib,Drug,CN1CCN(c2ccc(C(=O)Nc3n[nH]c4ccc(Cc5cc(F)cc(F)c5)cc34)c(NC3CCOCC3)c2)CC1,PubChem_provisional,True,4,462f135b56cd14da655e,4,train
+Chemical:PA166190621,PA166190621,trastuzumab deruxtecan,Drug,CCC1(O)C(=O)OCc2c1cc1n(c2=O)Cc2c-1nc1cc(F)c(C)c3c1c2C(NC(=O)CO)CC3,PubChem_provisional,True,3,49affce530c4117b190b,3,train
+Chemical:PA166190681,PA166190681,givosiran,Drug,CC(=O)N[C@H]1[C@H](OCCCCC(=O)NCCCNC(=O)CCOCC(COCCC(=O)NCCCNC(=O)CCCCO[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@H]2NC(C)=O)(COCCC(=O)NCCCNC(=O)CCCCO[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@H]2NC(C)=O)NC(=O)CCCCCCCCCCC(=O)N2C[C@H](O)C[C@H]2C)O[C@H](CO)[C@H](O)[C@@H]1O,PubChem_provisional,True,3,3a163b0f448c43e401ed,3,train
+Chemical:PA166197241,PA166197241,umifenovir,Drug,CCOC(=O)c1c(CSc2ccccc2)n(C)c2cc(Br)c(O)c(CN(C)C)c12,PubChem_provisional,True,1,d0fa8df0439c05d4d2c2,1,train
+Chemical:PA166197681,PA166197681,Vitamin K1,Drug,CC1=C(C/C=C(\C)CCC[C@H](C)CCC[C@H](C)CCCC(C)C)C(=O)c2ccccc2C1=O,PubChem_provisional,True,1,e27261bf65cd1525e382,1,train
+Chemical:PA166198581,PA166198581,acalabrutinib,Drug,CC#CC(=O)N1CCC[C@H]1c1nc(-c2ccc(C(=O)Nc3ccccn3)cc2)c2c(N)nccn12,PubChem_provisional,True,1,a166edc50bbafb337511,1,train
+Chemical:PA166204001,PA166204001,zanubrutinib,Drug,C=CC(=O)N1CCC([C@@H]2CCNc3c(C(N)=O)c(-c4ccc(Oc5ccccc5)cc4)nn32)CC1,PubChem_provisional,True,2,7d79578ca2bae03dcf6b,2,train
+Chemical:PA166210801,PA166210801,ethylmorphine,Drug,CCOc1ccc2c3c1O[C@H]1[C@@H](O)C=C[C@H]4[C@@H](C2)N(C)CC[C@@]341,PubChem_provisional,True,1,7e8c1aaa9b2a76465b17,1,train
+Chemical:PA166211181,PA166211181,tepotinib,Drug,CN1CCC(COc2cnc(-c3cccc(Cn4nc(-c5cccc(C#N)c5)ccc4=O)c3)nc2)CC1,PubChem_provisional,True,3,1a6e7bad8cee08312e14,3,validation
+Chemical:PA166213001,PA166213001,clozapine 5-N-glucuronide,Metabolite,CN1CCN(C2=Nc3cc(Cl)ccc3N(C3OC(C(=O)O)C(O)C(O)C3O)c3ccccc32)CC1,PubChem_provisional,True,1,1ece51d315371c57501d,1,train
+Chemical:PA166213482,PA166213482,raloxifene 6-glucuronide,Metabolite,O=C(c1ccc(OCCN2CCCCC2)cc1)c1c(-c2ccc(O)cc2)sc2cc(O[C@@H]3O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]3O)ccc12,PubChem_provisional,True,1,85bb9cf4dd00d5d8da5a,1,train
+Chemical:PA166223601,PA166223601,oliceridine,Drug,COc1ccsc1CNCC[C@@]1(c2ccccn2)CCOC2(CCCC2)C1,PubChem_provisional,True,1,8435f03fd427efbcfd5f,1,train
+Chemical:PA166223903,PA166223903,avapritinib,Drug,Cn1cc(-c2cc3c(N4CCN(c5ncc([C@@](C)(N)c6ccc(F)cc6)cn5)CC4)ncnn3c2)cn1,PubChem_provisional,True,2,4fb57e0e2d293c838a76,2,train
+Chemical:PA166224201,PA166224201,capmatinib,Drug,CNC(=O)c1ccc(-c2cnc3ncc(Cc4ccc5ncccc5c4)n3n2)cc1F,PubChem_provisional,True,1,4d55ada65156446dd886,1,validation
+Chemical:PA166225041,PA166225041,rimegepant,Drug,N[C@@H]1c2cccnc2[C@H](OC(=O)N2CCC(n3c(=O)[nH]c4ncccc43)CC2)CC[C@H]1c1cccc(F)c1F,PubChem_provisional,True,1,7c02ba1517cc53ee91ea,1,train
+Chemical:PA166225061,PA166225061,sacituzumab govitecan,Drug,CCc1c2c(nc3ccc(O)cc13)-c1cc3c(c(=O)n1C2)COC(=O)[C@@]3(CC)OC(=O)OCc1ccc(NC(=O)[C@H](CCCCN)NC(=O)COCC(=O)NCCOCCOCCOCCOCCOCCOCCOCCOCCn2cc(CNC(=O)C3CCC(CN4C(=O)CC(SC[C@H](N)C(=O)O)C4=O)CC3)nn2)cc1,PubChem_provisional,True,6,53e11983763ead0636f3,6,train
+Chemical:PA166225084,PA166225084,selpercatinib,Drug,COc1ccc(CN2C3CC2CN(c2ccc(-c4cc(OCC(C)(C)O)cn5ncc(C#N)c45)cn2)C3)cn1,PubChem_provisional,True,1,4be49215964f8b127888,1,train
+Chemical:PA166225141,PA166225141,tucatinib,Drug,Cc1cc(Nc2ncnc3ccc(NC4=NC(C)(C)CO4)cc23)ccc1Oc1ccn2ncnc2c1,PubChem_provisional,True,4,26a6c25c21a424809f3b,4,train
+Chemical:PA166226561,PA166226561,hydroxybupropion,Metabolite,CC(NC(C)(C)CO)C(=O)c1cccc(Cl)c1,PubChem_provisional,True,2,792d2b1fac7243a74515,2,test
+Chemical:PA166228921,PA166228921,plazomicin,Drug,CN[C@@H]1[C@@H](O)[C@@H](O[C@@H]2[C@@H](O)[C@H](O[C@H]3OC(CNCCO)=CC[C@H]3N)[C@@H](N)C[C@H]2NC(=O)[C@@H](O)CCN)OC[C@]1(C)O,PubChem_provisional,True,1,1c9e9be0ea83b425c950,1,train
+Chemical:PA166235281,PA166235281,lumasiran,Drug,CC(=O)N[C@H]1[C@H](OCCCCC(=O)NCCCNC(=O)CCOCC(COCCC(=O)NCCCNC(=O)CCCCO[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@H]2NC(C)=O)(COCCC(=O)NCCCNC(=O)CCCCO[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@H]2NC(C)=O)NC(=O)CCCCCCCCCCC(=O)N2C[C@H](O)C[C@H]2COP(=O)(O)O[C@H]2[C@@H](O)[C@H](n3cnc4c(N)ncnc43)O[C@@H]2CO)O[C@H](CO)[C@H](O)[C@@H]1O,PubChem_provisional,True,1,2f24a8fab1e786f76739,1,train
+Chemical:PA166235321,PA166235321,pralsetinib,Drug,COC1(C(=O)N[C@@H](C)c2ccc(-n3cc(F)cn3)nc2)CCC(c2nc(C)cc(Nc3cc(C)[nH]n3)n2)CC1,PubChem_provisional,True,1,45e2606645637fbbaf95,1,train
+Chemical:PA166235322,PA166235322,risdiplam,Drug,Cc1cn2nc(-c3cc(=O)n4cc(N5CCNC6(CC6)C5)ccc4n3)cc(C)c2n1,PubChem_provisional,True,2,72c36d48ffdcf3f1c469,2,train
+Chemical:PA166235341,PA166235341,setmelanotide,Drug,CC(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@H]1CSSC[C@@H](C(N)=O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](Cc2cnc[nH]2)NC(=O)[C@@H](C)NC1=O,PubChem_provisional,True,3,4e524171005cfb52137a,3,train
+Chemical:PA166241781,PA166241781,isepamicin,Drug,CN[C@@H]1[C@@H](O)[C@@H](O[C@@H]2[C@@H](O)[C@H](O[C@H]3O[C@H](CN)[C@@H](O)[C@H](O)[C@H]3O)[C@@H](N)C[C@H]2NC(=O)[C@@H](O)CN)OC[C@]1(C)O,PubChem_provisional,True,2,4869cbea0ce050629329,2,train
+Chemical:PA166241801,PA166241801,micronomicin,Drug,CNC[C@@H]1CC[C@@H](N)[C@@H](O[C@H]2[C@H](O)[C@@H](O[C@H]3OC[C@](C)(O)[C@H](NC)[C@H]3O)[C@H](N)C[C@@H]2N)O1,PubChem_provisional,True,2,74525876e84ccc3d21cb,2,train
+Chemical:PA166242401,PA166242401,hygromycin b,Drug,CN[C@H]1C[C@@H](N)[C@H](O)[C@@H](O[C@@H]2O[C@H](CO)[C@H](O)[C@@H]3OC4(O[C@H]23)O[C@H](C(N)CO)[C@H](O)[C@H](O)[C@H]4O)[C@@H]1O,PubChem_provisional,True,1,f20226db8ed653178ee0,1,test
+Chemical:PA166242461,PA166242461,dihydrostreptomycin,Drug,CN[C@@H]1[C@H](O[C@H]2[C@H](O[C@H]3[C@H](O)[C@@H](O)[C@H](N=C(N)N)[C@@H](O)[C@@H]3N=C(N)N)O[C@@H](C)[C@]2(O)CO)O[C@@H](CO)[C@H](O)[C@H]1O,PubChem_provisional,True,1,93b1666e0e5452bd6094,1,train
+Chemical:PA166246421,PA166246421,adagrasib,Drug,C=C(F)C(=O)N1CCN(c2nc(OC[C@@H]3CCCN3C)nc3c2CCN(c2cccc4cccc(Cl)c24)C3)C[C@@H]1CC#N,PubChem_provisional,True,1,d6811c3c32687b95d075,1,train
+Chemical:PA166246441,PA166246441,sotorasib,Drug,C=CC(=O)N1CCN(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4c(O)cccc4F)c(F)cc23)[C@@H](C)C1,PubChem_provisional,True,1,c87667f01ab2fee50c2c,1,train
+Chemical:PA166247521,PA166247521,R-EDDP,Metabolite,CC=C1N(C)[C@H](C)CC1(c1ccccc1)c1ccccc1,PubChem_provisional,True,1,18215ff4601e33baa3be,1,train
+Chemical:PA166248041,PA166248041,pemigatinib,Drug,CCN1C(=O)N(c2c(F)c(OC)cc(OC)c2F)Cc2cnc3[nH]c(CN4CCOCC4)cc3c21,PubChem_provisional,True,2,d6790bb5cedd27e1c3a2,2,train
+Chemical:PA166248083,PA166248083,daunorubicinol,Metabolite,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(C)O)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1,PubChem_provisional,True,1,ecdf23ef14beaf105ea3,1,train
+Chemical:PA166251541,PA166251541,casimersen,Drug,CN(C)P(=O)(OC[C@@H]1CNC[C@H](n2ccc(N)nc2=O)O1)N1CCN(C(=O)OCCOCCOCCO)CC1,PubChem_provisional,True,1,c0bf93b1a0a159018ce4,1,train
+Chemical:PA166251581,PA166251581,viloxazine,Drug,CCOc1ccccc1OCC1CNCCO1,PubChem_provisional,True,2,4251bd5063846d55a082,2,train
+Chemical:PA166252061,PA166252061,infigratinib,Drug,CCN1CCN(c2ccc(Nc3cc(N(C)C(=O)Nc4c(Cl)c(OC)cc(OC)c4Cl)ncn3)cc2)CC1,PubChem_provisional,True,1,fa1a67a574ec0d0ee9e2,1,validation
+Chemical:PA166252761,PA166252761,fosdenopterin,Drug,Nc1nc2c(c(=O)[nH]1)N[C@@H]1[C@H](N2)O[C@@H]2COP(=O)(O)O[C@@H]2C1(O)O,PubChem_provisional,True,1,9a8830d59c8c1149162c,1,validation
+Chemical:PA166254461,PA166254461,"3,4-dehydrocilostazol",Metabolite,O=c1ccc2cc(OCCCCc3nnnn3C3CCCCC3)ccc2[nH]1,PubChem_provisional,True,1,ba60d1072b14c618ddd6,1,validation
+Chemical:PA166264701,PA166264701,desmethylclozapine glucuronide,Metabolite,O=C(O)C1OC(N2CCN(C3=Nc4cc(Cl)ccc4Nc4ccccc43)CC2)C(O)C(O)C1O,PubChem_provisional,True,1,4e3914dc11a89d0f1754,1,test
+Chemical:PA166268761,PA166268761,belzutifan,Drug,CS(=O)(=O)c1ccc(Oc2cc(F)cc(C#N)c2)c2c1[C@H](O)[C@H](F)[C@@H]2F,ClinPGx,False,3,7b045b7822454da3ccba,3,train
+Chemical:PA166268801,PA166268801,glycerol phenylbutyrate,Drug,O=C(CCCc1ccccc1)OCC(COC(=O)CCCc1ccccc1)OC(=O)CCCc1ccccc1,ClinPGx,False,6,8cef4716b9ec13a320f5,6,train
+Chemical:PA166268802,PA166268802,inclisiran,Drug,CC(=O)N[C@H]1[C@H](OCCCCC(=O)NCCCNC(=O)CCOCC(COCCC(=O)NCCCNC(=O)CCCCO[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@H]2NC(C)=O)(COCCC(=O)NCCCNC(=O)CCCCO[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@H]2NC(C)=O)NC(=O)CCCCCCCCCCC(=O)N2C[C@H](O)C[C@H]2COP(=O)(O)O)O[C@H](CO)[C@H](O)[C@@H]1O,PubChem_provisional,True,3,ebe31fe6d31cdba0414a,3,validation
+Chemical:PA166268803,PA166268803,maralixibat,Drug,CCCCC1(CCCC)CS(=O)(=O)c2ccc(N(C)C)cc2[C@@H](c2ccc(OCc3ccc(C[N+]45CCN(CC4)CC5)cc3)cc2)[C@H]1O,ClinPGx,False,6,30fe28bd532705a6feed,6,train
+Chemical:PA166268804,PA166268804,mobocertinib,Drug,C=CC(=O)Nc1cc(Nc2ncc(C(=O)OC(C)C)c(-c3cn(C)c4ccccc34)n2)c(OC)cc1N(C)CCN(C)C,ClinPGx,False,1,5066621addf6c8fbd77c,1,train
+Chemical:PA166268805,PA166268805,odevixibat,Drug,CCCCC1(CCCC)CN(c2ccccc2)c2cc(SC)c(OCC(=O)N[C@@H](C(=O)N[C@@H](CC)C(=O)O)c3ccc(O)cc3)cc2S(=O)(=O)N1,ClinPGx,False,4,e787516d69192ad286d4,4,train
+Chemical:PA166268841,PA166268841,asciminib,Drug,O=C(Nc1ccc(OC(F)(F)Cl)cc1)c1cnc(N2CC[C@@H](O)C2)c(-c2ccn[nH]2)c1,ClinPGx,False,2,5af87992c38578c44cc5,2,train
+Chemical:PA166268921,PA166268921,ropeginterferon alfa-2b,Drug,COCCOC(=O)NCCCCC(CCN1CCC[C@H]1C(=O)O)NC(=O)OCCOC,PubChem_provisional,True,1,989297e121e962c68f0a,1,validation
+Chemical:PA166270781,PA166270781,ripretinib,Drug,CCn1c(=O)c(-c2cc(NC(=O)Nc3ccccc3)c(F)cc2Br)cc2cnc(NC)cc21,ClinPGx,False,1,65393acb7eb1e5ba953e,1,train
+Chemical:PA166272921,PA166272921,abrocitinib,Drug,CCCS(=O)(=O)NC1CC(N(C)c2ncnc3[nH]ccc23)C1,ClinPGx,False,2,e4e1f4ca0285b9a1be74,2,train
+Chemical:PA166272922,PA166272922,mavacamten,Drug,CC(C)n1c(=O)cc(N[C@@H](C)c2ccccc2)[nH]c1=O,ClinPGx,False,1,97ae1e04ea1e306fae7c,1,train
+Chemical:PA166277182,PA166277182,17beta-estradiol glucuronide,Metabolite,C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1CC[C@@H]2O[C@@H]1O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]1O,ClinPGx,False,1,4e0206790d4ed070897f,1,test
+Chemical:PA166278021,PA166278021,mitapivat,Drug,O=C(c1ccc(NS(=O)(=O)c2cccc3cccnc23)cc1)N1CCN(CC2CC2)CC1,ClinPGx,False,1,cf1c5fd94a3dd7208ce7,1,train
+Chemical:PA166278301,PA166278301,ganaxolone,Drug,CC(=O)[C@H]1CC[C@H]2[C@@H]3CC[C@H]4C[C@](C)(O)CC[C@]4(C)[C@H]3CC[C@]12C,ClinPGx,False,1,d623983f645f56532fb5,1,test
+Chemical:PA166289881,PA166289881,solanidine,Drug,C[C@H]1CC[C@@H]2[C@@H](C)[C@H]3[C@H](C[C@H]4[C@@H]5CC=C6C[C@@H](O)CC[C@]6(C)[C@H]5CC[C@]34C)N2C1,ClinPGx,False,1,6174787d24c5bb951168,1,train
+Chemical:PA166292901,PA166292901,dibekacin,Drug,NC[C@@H]1CC[C@@H](N)[C@@H](O[C@H]2[C@H](O)[C@@H](O[C@H]3O[C@H](CO)[C@@H](O)[C@H](N)[C@H]3O)[C@H](N)C[C@@H]2N)O1,ClinPGx,False,1,b969f605cf8be3604586,1,train
+Chemical:PA166292902,PA166292902,ribostamycin,Drug,NC[C@H]1O[C@H](O[C@H]2[C@H](O[C@@H]3O[C@H](CO)[C@@H](O)[C@H]3O)[C@@H](O)[C@H](N)C[C@@H]2N)[C@H](N)[C@@H](O)[C@@H]1O,ClinPGx,False,1,47c07da62fd751d97c54,1,train
+Chemical:PA166293381,PA166293381,futibatinib,Drug,C=CC(=O)N1CC[C@H](n2nc(C#Cc3cc(OC)cc(OC)c3)c3c(N)ncnc32)C1,ClinPGx,False,1,975a98e0580bf11dc544,1,train
+Chemical:PA166293721,PA166293721,mirvetuximab soravtansine,Drug,COc1cc2cc(c1Cl)N(C)C(=O)C[C@H](OC(=O)[C@H](C)N(C)C(=O)CCC(C)(C)SSCCC(C(N)=O)S(=O)(=O)O)[C@]1(C)O[C@H]1[C@H](C)[C@@H]1C[C@@](O)(NC(=O)O1)[C@H](OC)/C=C/C=C(\C)C2,ClinPGx,False,1,235f134a63a830bf954d,1,validation
+Chemical:PA166293881,PA166293881,olutasidenib,Drug,C[C@H](Nc1ccc(C#N)n(C)c1=O)c1cc2cc(Cl)ccc2[nH]c1=O,ClinPGx,False,1,a97dbd956d99d8b37157,1,train
+Chemical:PA166313324,PA166313324,trofinetide,Drug,C[C@@]1(C(=O)N[C@@H](CCC(=O)O)C(=O)O)CCCN1C(=O)CN,ClinPGx,False,1,d809df60c7030d694749,1,train
+Chemical:PA166313326,PA166313326,leniolisib,Drug,CCC(=O)N1CC[C@H](Nc2ncnc3c2CN(c2cnc(OC)c(C(F)(F)F)c2)CC3)C1,ClinPGx,False,2,0c5dd627d6610af00081,2,train
+Chemical:PA166313327,PA166313327,elacestrant,Drug,CCNCCc1ccc(CN(CC)c2cc(OC)ccc2[C@@H]2CCc3cc(O)ccc3C2)cc1,ClinPGx,False,2,8cfae4767fd25bf66c17,2,validation
+Chemical:PA166314341,PA166314341,lazertinib,Drug,C=CC(=O)Nc1cc(Nc2nccc(-n3cc(CN(C)C)c(-c4ccccc4)n3)n2)c(OC)cc1N1CCOCC1,ClinPGx,False,2,06e5a26952e9e1ff409b,2,test
+Chemical:PA166318222,PA166318222,6beta-hydroxytestosterone,"Metabolite, Biological Intermediate",C[C@]12CC[C@H]3[C@@H](C[C@@H](O)C4=CC(=O)CC[C@@]43C)[C@@H]1CC[C@@H]2O,ClinPGx,False,1,0cfed6afeed4dfcbdd42,1,train
+Chemical:PA166318241,PA166318241,16alpha-hydroxytestosterone,"Metabolite, Biological Intermediate",C[C@]12CC[C@H]3[C@@H](CCC4=CC(=O)CC[C@@]43C)[C@@H]1C[C@@H](O)[C@@H]2O,ClinPGx,False,1,aed5eed72177656fc72b,1,train
+Chemical:PA166318261,PA166318261,11alpha-hydroxytestosterone,"Metabolite, Biological Intermediate",C[C@]12C[C@@H](O)[C@H]3[C@@H](CCC4=CC(=O)CC[C@@]43C)[C@@H]1CC[C@@H]2O,ClinPGx,False,1,7fd28b4cac457087fe5a,1,train
+Chemical:PA166318321,PA166318321,16alpha-hydroxyprogesterone,"Metabolite, Biological Intermediate",CC(=O)[C@H]1[C@H](O)C[C@H]2[C@@H]3CCC4=CC(=O)CC[C@]4(C)[C@H]3CC[C@@]21C,ClinPGx,False,1,7851c4e9fe09fd13ad55,1,train
+Chemical:PA166318342,PA166318342,11a-hydroxyprogesterone,"Metabolite, Biological Intermediate",CC(=O)[C@H]1CC[C@H]2[C@@H]3CCC4=CC(=O)CC[C@]4(C)[C@H]3[C@H](O)C[C@]12C,ClinPGx,False,1,54875f425107bed8b0bd,1,train
+Chemical:PA166318343,PA166318343,6beta-hydroxyprogesterone,"Metabolite, Biological Intermediate",CC(=O)[C@H]1CC[C@H]2[C@@H]3C[C@@H](O)C4=CC(=O)CC[C@]4(C)[C@H]3CC[C@]12C,ClinPGx,False,1,e7d847aff02cfac0beab,1,train
+Chemical:PA166318362,PA166318362,desoxycortone,"Metabolite, Biological Intermediate",C[C@]12CC[C@H]3[C@@H](CCC4=CC(=O)CC[C@@]43C)[C@@H]1CC[C@@H]2C(=O)CO,ClinPGx,False,1,6b9fd37b4242bdf1f3fe,1,test
+Chemical:PA166319041,PA166319041,blonanserin,Drug,CCN1CCN(c2cc(-c3ccc(F)cc3)c3c(n2)CCCCCC3)CC1,ClinPGx,False,1,e33f1d1a7dc248ef2c9f,1,test
+Chemical:PA166321761,PA166321761,remimazolam,Drug,COC(=O)CC[C@@H]1N=C(c2ccccn2)c2cc(Br)ccc2-n2c(C)cnc21,ClinPGx,False,1,b4352d6ca8191816e3c5,1,train
+Chemical:PA166328761,PA166328761,capivasertib,Drug,NC1(C(=O)N[C@@H](CCO)c2ccc(Cl)cc2)CCN(c2ncnc3[nH]ccc23)CC1,ClinPGx,False,7,6e4b41ac6b38c0250286,7,train
+Chemical:PA166328781,PA166328781,eflornithine,Drug,NCCCC(N)(C(=O)O)C(F)F,ClinPGx,False,1,111760d65dd88910f26a,1,train
+Chemical:PA166328841,PA166328841,etrasimod,Drug,O=C(O)C[C@H]1CCc2c1[nH]c1ccc(OCc3ccc(C4CCCC4)c(C(F)(F)F)c3)cc21,ClinPGx,False,1,f8a98d977931f7b96200,1,test
+Chemical:PA166328842,PA166328842,fruquintinib,Drug,CNC(=O)c1c(C)oc2cc(Oc3ncnc4cc(OC)c(OC)cc34)ccc12,ClinPGx,False,1,6f29b1c33648c4066b13,1,train
+Chemical:PA166328844,PA166328844,nirogacestat,Drug,CCC[C@H](N[C@H]1CCc2cc(F)cc(F)c2C1)C(=O)Nc1cn(C(C)(C)CNCC(C)(C)C)cn1,ClinPGx,False,2,016f419d1754664bd6fb,2,train
+Chemical:PA166328845,PA166328845,pirtobrutinib,Drug,COc1ccc(F)cc1C(=O)NCc1ccc(-c2nn([C@@H](C)C(F)(F)F)c(N)c2C(N)=O)cc1,ClinPGx,False,3,4c16a65e042c9001a7fa,3,train
+Chemical:PA166328862,PA166328862,quizartinib,Drug,CC(C)(C)c1cc(NC(=O)Nc2ccc(-c3cn4c(n3)sc3cc(OCCN5CCOCC5)ccc34)cc2)no1,ClinPGx,False,1,c88c3ffa8b8677fe68e4,1,train
+Chemical:PA166328881,PA166328881,repotrectinib,Drug,C[C@H]1CNC(=O)c2cnn3ccc(nc23)N[C@H](C)c2cc(F)ccc2O1,ClinPGx,False,4,c351b4099f57ccd5aa53,4,train
+Chemical:PA166328901,PA166328901,zilucoplan,Drug,CCCCCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)NCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCC(=O)NCCCC[C@H](NC(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](Cc1c[nH]c2ncccc12)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H](NC(=O)[C@H](CC(=O)O)N(C)C(=O)[C@@H]1CC(=O)NCCCC[C@H](NC(C)=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc2ccccc2)C(=O)N1)C(C)(C)C)C1CCCCC1)C(=O)O)C(=O)O,ClinPGx,False,8,b4b9b13500f62dc7b8f6,8,train
+Chemical:PA166334121,PA166334121,pregnenolone,"Drug, Biological Intermediate",CC(=O)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C,ClinPGx,False,1,baabef0b99dbdd02166e,1,train
+Chemical:PA166345561,PA166345561,tovorafenib,Drug,C[C@@H](NC(=O)c1ncnc(N)c1Cl)c1ncc(C(=O)Nc2cc(C(F)(F)F)c(Cl)cn2)s1,ClinPGx,False,1,6eda6ea18bff3743886e,1,train
+Chemical:PA166350462,PA166350462,triheptanoin,Drug,CCCCCCC(=O)OCC(COC(=O)CCCCCC)OC(=O)CCCCCC,PubChem_provisional,True,4,a58a24f259b37efc38b5,4,train
+Chemical:PA166353004,PA166353004,mavorixafor,Drug,NCCCCN(Cc1nc2ccccc2[nH]1)[C@H]1CCCc2cccnc21,ClinPGx,False,1,e7a19e93e5a95cb4db37,1,train
+Chemical:PA166353181,PA166353181,resmetirom,Drug,CC(C)c1cc(Oc2c(Cl)cc(-n3nc(C#N)c(=O)[nH]c3=O)cc2Cl)n[nH]c1=O,ClinPGx,False,1,175c3132136680e69e7f,1,train
+Chemical:PA166400021,PA166400021,deuruxolitinib,Drug,[2H]C1([2H])C([C@@H](CC#N)n2cc(-c3ncnc4[nH]ccc34)cn2)C([2H])([2H])C([2H])([2H])C1([2H])[2H],ClinPGx,False,1,8e7f97c8b0515ae6ca06,1,train
+Chemical:PA166400022,PA166400022,vorasidenib,Drug,C[C@@H](Nc1nc(N[C@H](C)C(F)(F)F)nc(-c2cccc(Cl)n2)n1)C(F)(F)F,ClinPGx,False,2,4b1bb5cf0ff27d270c22,2,train
+Chemical:PA166400041,PA166400041,seladelpar,Drug,CCO[C@H](COc1ccc(C(F)(F)F)cc1)CSc1ccc(OCC(=O)O)c(C)c1,ClinPGx,False,1,83b4ed1aabc7dee9d722,1,test
+Chemical:PA166400062,PA166400062,arimoclomol,Drug,[O-][n+]1cccc(C(Cl)=NOC[C@H](O)CN2CCCCC2)c1,ClinPGx,False,2,7789613101053f085d99,2,validation
+Chemical:PA166400081,PA166400081,levacetylleucine,Drug,CC(=O)N[C@@H](CC(C)C)C(=O)O,ClinPGx,False,2,c0ec24cf974e28bb9339,2,train
+Chemical:PA166400101,PA166400101,inavolisib,Drug,C[C@H](Nc1ccc2c(c1)OCCn1cc(N3C(=O)OC[C@H]3C(F)F)nc1-2)C(N)=O,ClinPGx,False,4,25e8c845d80fa4040bbb,4,test
+Chemical:PA166400121,PA166400121,revumenib,Drug,CCN(C(=O)c1cc(F)ccc1Oc1cncnc1N1CC2(CCN(CC3CCC(NS(=O)(=O)CC)CC3)CC2)C1)C(C)C,ClinPGx,False,1,41c67d481f692a1a5a8a,1,train
+Chemical:PA166400163,PA166400163,ensartinib,Drug,C[C@@H]1CN(C(=O)c2ccc(NC(=O)c3cc(O[C@H](C)c4c(Cl)ccc(F)c4Cl)c(N)nn3)cc2)C[C@H](C)N1,ClinPGx,False,1,7b5ae17fbc8f964f3a23,1,train
+Chemical:PA448004,PA448004,abacavir,Drug,Nc1nc(NC2CC2)c2ncn([C@H]3C=C[C@@H](CO)C3)c2n1,ClinPGx,False,10,ad38c85b68571d1c366b,10,validation
+Chemical:PA448011,PA448011,acebutolol,Drug,CCCC(=O)Nc1ccc(OCC(O)CNC(C)C)c(C(C)=O)c1,ClinPGx,False,4,835b43f302422d7622e9,4,train
+Chemical:PA448015,PA448015,acetaminophen,Drug,CC(=O)Nc1ccc(O)cc1,ClinPGx,False,20,2908012d4d1af71b20b6,20,train
+Chemical:PA448018,PA448018,acetazolamide,Drug,CC(=O)Nc1nnc(S(N)(=O)=O)s1,ClinPGx,False,1,9b5e6b3ae5dd943302f6,1,train
+Chemical:PA448031,PA448031,acetylcholine,Drug,CC(=O)OCC[N+](C)(C)C,ClinPGx,False,1,84d51f4020b502d4d631,1,train
+Chemical:PA448033,PA448033,acetylcysteine,Drug,CC(=O)N[C@@H](CS)C(=O)O,ClinPGx,False,2,8c2fb03ada5f398591b6,2,test
+Chemical:PA448045,PA448045,acyclovir,Drug,Nc1nc(=O)c2ncn(COCCO)c2[nH]1,ClinPGx,False,1,828104b67bac32fe83a8,1,train
+Chemical:PA448068,PA448068,salbutamol,Drug,CC(C)(C)NCC(O)c1ccc(O)c(CO)c1,ClinPGx,False,5,b973a67080217e92d84f,5,validation
+Chemical:PA448073,PA448073,ethanol,Drug,CCO,ClinPGx,False,41,ab1de819ede91df490e6,41,train
+Chemical:PA448082,PA448082,alendronate,Drug,NCCCC(O)(P(=O)(O)O)P(=O)(O)O,ClinPGx,False,2,eb967d85adbb6e516003,2,train
+Chemical:PA448084,PA448084,alfentanil,Drug,CCC(=O)N(c1ccccc1)C1(COC)CCN(CCn2nnn(CC)c2=O)CC1,ClinPGx,False,2,addcda8c929bf01604cf,2,train
+Chemical:PA448320,PA448320,allopurinol,Drug,O=c1ncnc2[nH][nH]cc1-2,ClinPGx,False,23,3ff31eaf11ae17c69a15,23,train
+Chemical:PA448333,PA448333,alprazolam,Drug,Cc1nnc2n1-c1ccc(Cl)cc1C(c1ccccc1)=NC2,ClinPGx,False,2,33c3c1b5983dad668f3f,2,validation
+Chemical:PA448360,PA448360,amantadine,Drug,NC12CC3CC(CC(C3)C1)C2,ClinPGx,False,1,7a4d9c210824da571305,1,train
+Chemical:PA448368,PA448368,amiloride,Drug,NC(N)=NC(=O)c1nc(Cl)c(N)nc1N,ClinPGx,False,4,ad5cf88121f55201fae5,4,train
+Chemical:PA448383,PA448383,amiodarone,Drug,CCCCc1oc2ccccc2c1C(=O)c1cc(I)c(OCCN(CC)CC)c(I)c1,ClinPGx,False,9,91fc108bf5266bf67a10,9,train
+Chemical:PA448385,PA448385,amitriptyline,Drug,CN(C)CCC=C1c2ccccc2CCc2ccccc21,ClinPGx,False,1,5f30b9c5cf4c88f6e854,1,train
+Chemical:PA448388,PA448388,amlodipine,Drug,CCOC(=O)C1=C(COCCN)NC(C)=C(C(=O)OC)C1c1ccccc1Cl,ClinPGx,False,4,ce853521df945af84c37,4,train
+Chemical:PA448404,PA448404,amodiaquine,Drug,CCN(CC)Cc1cc(Nc2ccnc3cc(Cl)ccc23)ccc1O,ClinPGx,False,4,d88189f7b9cf94483ee2,4,train
+Chemical:PA448405,PA448405,amoxapine,Drug,Clc1ccc2c(c1)C(N1CCNCC1)=Nc1ccccc1O2,ClinPGx,False,1,f4a22a443a115bd3234d,1,train
+Chemical:PA448406,PA448406,amoxicillin,Drug,CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O,ClinPGx,False,10,0482604b344d4741d840,10,validation
+Chemical:PA448408,PA448408,amphetamine,Drug,C[C@H](N)Cc1ccccc1,ClinPGx,False,4,49859c004adf753392aa,4,train
+Chemical:PA448419,PA448419,ampicillin,Drug,CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O,ClinPGx,False,1,451e09dc50b72489f6f7,1,train
+Chemical:PA448422,PA448422,amprenavir,Drug,CC(C)CN(C[C@@H](O)[C@H](Cc1ccccc1)NC(=O)O[C@H]1CCOC1)S(=O)(=O)c1ccc(N)cc1,ClinPGx,False,2,7a731c66e2b28ddaa9eb,2,train
+Chemical:PA448432,PA448432,anastrozole,Drug,CC(C)(C#N)c1cc(Cn2cncn2)cc(C(C)(C)C#N)c1,ClinPGx,False,12,545166968be95073c7bb,12,train
+Chemical:PA448478,PA448478,l-arginine,Drug,NC(N)=NCCC[C@H](N)C(=O)O,ClinPGx,False,1,6781e4a671fca049cfbc,1,train
+Chemical:PA448486,PA448486,arsenic trioxide,Drug,O1[As]2O[As]1O2,ClinPGx,False,3,b919fce2c10066bcd23b,3,train
+Chemical:PA448497,PA448497,aspirin,Drug,CC(=O)Oc1ccccc1C(=O)O,ClinPGx,False,61,56de9fefcf1645df78a3,61,train
+Chemical:PA448498,PA448498,astemizole,Drug,COc1ccc(CCN2CCC(Nc3nc4ccccc4n3Cc3ccc(F)cc3)CC2)cc1,ClinPGx,False,4,ff2eba9112c8b8a0de54,4,train
+Chemical:PA448499,PA448499,atenolol,Drug,CC(C)NCC(O)COc1ccc(CC(N)=O)cc1,ClinPGx,False,30,f3defcbc31d4433bc6a5,30,train
+Chemical:PA448500,PA448500,atorvastatin,Drug,CC(C)c1c(C(=O)Nc2ccccc2)c(-c2ccccc2)c(-c2ccc(F)cc2)n1CC[C@@H](O)C[C@@H](O)CC(=O)O,ClinPGx,False,36,b6d942e5717f6a27d6b7,36,train
+Chemical:PA448515,PA448515,azathioprine,Drug,Cn1cnc([N+](=O)[O-])c1Sc1ncnc2nc[nH]c12,ClinPGx,False,17,57665893893901ed6410,17,train
+Chemical:PA448561,PA448561,benazepril,Drug,CCOC(=O)[C@H](CCc1ccccc1)N[C@H]1CCc2ccccc2N(CC(=O)O)C1=O,ClinPGx,False,6,4f62b292aae6f80f155b,6,train
+Chemical:PA448586,PA448586,benzphetamine,Drug,CC(Cc1ccccc1)N(C)Cc1ccccc1,ClinPGx,False,1,1c8ae5dde696261a7ee6,1,train
+Chemical:PA448591,PA448591,benztropine,Drug,CN1[C@@H]2CC[C@@H]1CC(OC(c1ccccc1)c1ccccc1)C2,ClinPGx,False,1,ba66895576aa9cfbfbbd,1,train
+Chemical:PA448603,PA448603,betaine,Drug,C[N+](C)(C)CC(=O)[O-],PubChem_provisional,True,3,cdf9a85ca59152226925,3,validation
+Chemical:PA448611,PA448611,betaxolol,Drug,CC(C)NCC(O)COc1ccc(CCOCC2CC2)cc1,ClinPGx,False,5,e3e17968e84eb538a903,5,train
+Chemical:PA448641,PA448641,bisoprolol,Drug,CC(C)NCC(O)COc1ccc(COCCOC(C)C)cc1,ClinPGx,False,5,52bee82b9877dcf7dcbe,5,train
+Chemical:PA448645,PA448645,bleomycin,Drug,Cc1c(N)nc([C@H](CC(N)=O)NC[C@H](N)C(N)=O)nc1C(=O)N[C@H](C(=O)N[C@H](C)[C@@H](O)[C@H](C)C(=O)N[C@H](C(=O)NCCc1nc(-c2nc(C(=O)NCCC[S+](C)C)cs2)cs1)[C@@H](C)O)[C@@H](OC1OC(CO)C(O)C(O)C1OC1OC(CO)C(O)C(OC(N)=O)C1O)c1cnc[nH]1,ClinPGx,False,7,8f47f6e57703ebb0c816,7,train
+Chemical:PA448665,PA448665,brimonidine,Drug,Brc1c(NC2=NCCN2)ccc2nccnc12,ClinPGx,False,3,a31bd93950c58351b437,3,train
+Chemical:PA448681,PA448681,budesonide,Drug,CCC[C@H]1O[C@@H]2C[C@H]3[C@@H]4CCC5=CC(=O)C=C[C@]5(C)[C@H]4[C@@H](O)C[C@]3(C)[C@]2(C(=O)CO)O1,ClinPGx,False,3,df2ab34d6dd12c0d37ca,3,train
+Chemical:PA448682,PA448682,bumetanide,Drug,CCCCNc1cc(C(=O)O)cc(S(N)(=O)=O)c1Oc1ccccc1,ClinPGx,False,5,9a20edc3c8f19e0c1f40,5,train
+Chemical:PA448685,PA448685,buprenorphine,Drug,CO[C@@]12CC[C@@]3(C[C@@H]1C(C)(O)C(C)(C)C)[C@H]1Cc4ccc(O)c5c4[C@@]3(CCN1CC1CC1)C2O5,ClinPGx,False,11,08181f174c73b30657e2,11,validation
+Chemical:PA448687,PA448687,bupropion,Drug,CC(NC(C)(C)C)C(=O)c1cccc(Cl)c1,ClinPGx,False,10,db6f02cdca78ae158b98,10,train
+Chemical:PA448691,PA448691,busulfan,Drug,CS(=O)(=O)OCCCCOS(C)(=O)=O,ClinPGx,False,9,b5e5f50ee10450907f30,9,train
+Chemical:PA448708,PA448708,cabergoline,Drug,C=CCN1C[C@H](C(=O)N(CCCN(C)C)C(=O)NCC)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21,ClinPGx,False,1,3ad42b860ead9efbc1f0,1,train
+Chemical:PA448710,PA448710,caffeine,Drug,Cn1c(=O)c2c(ncn2C)n(C)c1=O,ClinPGx,False,5,693364cb16a9ea2db249,5,train
+Chemical:PA448714,PA448714,calcipotriol,Drug,C=C1/C(=C\C=C2/CCC[C@]3(C)[C@@H]([C@H](C)/C=C/C(O)C4CC4)CC[C@@H]23)C[C@@H](O)C[C@@H]1O,ClinPGx,False,1,029c5433695b79c2e318,1,test
+Chemical:PA448717,PA448717,calcitriol,"Drug, Metabolite, Biological Intermediate",C=C1C(=CC=C2CCC[C@]3(C)[C@@H]([C@H](C)CCCC(C)(C)O)CC[C@@H]23)C[C@@H](O)C[C@@H]1O,ClinPGx,False,1,48a4b00ff780aadf96d5,1,validation
+Chemical:PA448765,PA448765,candesartan,Drug,CCOc1nc2cccc(C(=O)O)c2n1Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1,ClinPGx,False,8,140ea8efdbb8597e4927,8,train
+Chemical:PA448771,PA448771,capecitabine,Prodrug,CCCCCOC(=O)Nc1nc(=O)n([C@@H]2O[C@H](C)[C@@H](O)[C@H]2O)cc1F,ClinPGx,False,32,c06bf743d5189f4cd71e,32,train
+Chemical:PA448780,PA448780,captopril,Drug,C[C@H](CS)C(=O)N1CCC[C@H]1C(=O)O,ClinPGx,False,3,00c9a1cecef5d9d06ffd,3,train
+Chemical:PA448785,PA448785,carbamazepine,Drug,NC(=O)N1c2ccccc2C=Cc2ccccc21,ClinPGx,False,21,2cc00a666d40a3049f88,21,train
+Chemical:PA448794,PA448794,carbidopa,Drug,C[C@@](Cc1ccc(O)c(O)c1)(NN)C(=O)O,ClinPGx,False,2,e33912fd369002bf3154,2,train
+Chemical:PA448810,PA448810,carmustine,Drug,O=NN(CCCl)C(=O)NCCCl,ClinPGx,False,1,e01289c2c6291866f266,1,train
+Chemical:PA448817,PA448817,carvedilol,Drug,COc1ccccc1OCCNCC(O)COc1cccc2[nH]c3ccccc3c12,ClinPGx,False,7,02a8dd3c9491e9169922,7,train
+Chemical:PA448835,PA448835,cefadroxil,Drug,CC1=C(C(=O)O)N2C(=O)C(NC(=O)C(N)c3ccc(O)cc3)C2SC1,ClinPGx,False,1,bd9e58703d68628247bf,1,train
+Chemical:PA448852,PA448852,cefotaxime,Drug,CON=C(C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(COC(C)=O)CS[C@H]12)c1csc(N)n1,ClinPGx,False,1,72c522054ecdc3e4238d,1,train
+Chemical:PA448866,PA448866,ceftriaxone,Drug,CO/N=C(\C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(CSc3nc(=O)c(=O)[nH]n3C)CS[C@H]12)c1csc(N)n1,ClinPGx,False,4,58353e543fb9b5845d4e,4,train
+Chemical:PA448868,PA448868,cefuroxime,Drug,CO/N=C(/C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(COC(N)=O)CS[C@H]12)c1ccco1,ClinPGx,False,1,503599df84adef1665fe,1,train
+Chemical:PA448871,PA448871,celecoxib,Drug,Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1,ClinPGx,False,48,8dbce83dd566935f9221,48,validation
+Chemical:PA448883,PA448883,cephalexin,Drug,CC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)[C@H](N)c3ccccc3)[C@H]2SC1,ClinPGx,False,1,fc4db2e1fcd9f8588ce0,1,train
+Chemical:PA448890,PA448890,cefradine,Drug,CC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)[C@H](N)C3=CCC=CC3)[C@H]2SC1,ClinPGx,False,1,6351ae3b9e73ae642bf1,1,train
+Chemical:PA448897,PA448897,cerivastatin,Drug,COCc1c(C(C)C)nc(C(C)C)c(/C=C/[C@@H](O)C[C@@H](O)CC(=O)O)c1-c1ccc(F)cc1,ClinPGx,False,3,b47e582d262ee4fd29d2,3,test
+Chemical:PA448926,PA448926,chlorambucil,Drug,O=C(O)CCCc1ccc(N(CCCl)CCCl)cc1,ClinPGx,False,1,87c43cfe895b099ddcc9,1,validation
+Chemical:PA448927,PA448927,chloramphenicol,Drug,O=C(NC(CO)C(O)c1ccc([N+](=O)[O-])cc1)C(Cl)Cl,ClinPGx,False,1,1095b942d335a4ed77f2,1,test
+Chemical:PA448946,PA448946,chloroprocaine,Drug,CCN(CC)CCOC(=O)c1ccc(N)cc1Cl,ClinPGx,False,3,25ba24335e8ec3664404,3,train
+Chemical:PA448953,PA448953,chlorothiazide,Drug,NS(=O)(=O)c1cc2c(cc1Cl)NC=NS2(=O)=O,ClinPGx,False,1,dbe0c9336f27c8d4f3b3,1,train
+Chemical:PA448960,PA448960,chlorpheniramine,Drug,CN(C)CCC(c1ccc(Cl)cc1)c1ccccn1,ClinPGx,False,2,aa2a1238319f36ccc150,2,train
+Chemical:PA448964,PA448964,chlorpromazine,Drug,CN(C)CCCN1c2ccccc2Sc2ccc(Cl)cc21,ClinPGx,False,4,c711596f7b72194199fc,4,train
+Chemical:PA448966,PA448966,chlorpropamide,Drug,CCCNC(=O)NS(=O)(=O)c1ccc(Cl)cc1,ClinPGx,False,1,6692c3b64d343f3b6a96,1,validation
+Chemical:PA448970,PA448970,chlorthalidone,Drug,NS(=O)(=O)c1cc(C2(O)NC(=O)c3ccccc32)ccc1Cl,ClinPGx,False,3,32dcd9406d46ddfe5088,3,train
+Chemical:PA448971,PA448971,chlorzoxazone,Drug,O=c1[nH]c2cc(Cl)ccc2o1,ClinPGx,False,1,bb97203dd7234ecd5708,1,train
+Chemical:PA448997,PA448997,cidofovir,Drug,Nc1ccn(C[C@@H](CO)OCP(=O)(O)O)c(=O)n1,ClinPGx,False,1,1ce398e6752f6a083892,1,test
+Chemical:PA449001,PA449001,cimetidine,Drug,CN=C(NC#N)NCCSCc1nc[nH]c1C,ClinPGx,False,2,6bb19fe2e802d6cfbbb8,2,train
+Chemical:PA449009,PA449009,ciprofloxacin,Drug,O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O,ClinPGx,False,2,9c91de0a46f0501d6c51,2,test
+Chemical:PA449011,PA449011,cisapride,Drug,COc1cc(N)c(Cl)cc1C(=O)NC1CCN(CCCOc2ccc(F)cc2)CC1OC,ClinPGx,False,1,7ab20bac41b1dc0d8c81,1,validation
+Chemical:PA449015,PA449015,citalopram,Drug,CN(C)CCCC1(c2ccc(F)cc2)OCc2cc(C#N)ccc21,ClinPGx,False,26,f254f58cfa9c48f09306,26,train
+Chemical:PA449027,PA449027,cladribine,Drug,Nc1nc(Cl)nc2c1ncn2[C@H]1C[C@H](O)[C@@H](CO)O1,ClinPGx,False,4,b42c26dcd9a1ceedb887,4,validation
+Chemical:PA449028,PA449028,clarithromycin,Drug,CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@@H](O)[C@H](C)O2)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C)[C@H]2O)[C@](C)(OC)C[C@@H](C)C(=O)[C@H](C)[C@@H](O)[C@]1(C)O,ClinPGx,False,3,b6f986a2de22aeb8049c,3,train
+Chemical:PA449035,PA449035,clindamycin,Drug,CCC[C@@H]1C[C@@H](C(=O)NC(C(C)Cl)[C@H]2O[C@H](SC)[C@H](O)[C@@H](O)[C@H]2O)N(C)C1,ClinPGx,False,3,76a747a1fcca6fe04bac,3,train
+Chemical:PA449045,PA449045,clofibrate,Drug,CCOC(=O)C(C)(C)Oc1ccc(Cl)cc1,ClinPGx,False,1,226a68ed465d252d861f,1,train
+Chemical:PA449048,PA449048,clomipramine,Drug,CN(C)CCCN1c2ccccc2CCc2ccc(Cl)cc21,ClinPGx,False,7,7989eefeecfeb2756523,7,train
+Chemical:PA449050,PA449050,clonazepam,Drug,O=C1CN=C(c2ccccc2Cl)c2cc([N+](=O)[O-])ccc2N1,ClinPGx,False,2,86d437444080e30cab35,2,train
+Chemical:PA449051,PA449051,clonidine,Drug,Clc1cccc(Cl)c1NC1=NCCN1,ClinPGx,False,4,9d576fff2779f29b8e46,4,train
+Chemical:PA449053,PA449053,clopidogrel,Prodrug,COC(=O)[C@H](c1ccccc1Cl)N1CCc2sccc2C1,ClinPGx,False,26,ed20d22815c0a9a6fe95,26,train
+Chemical:PA449057,PA449057,clotrimazole,Drug,Clc1ccccc1C(c1ccccc1)(c1ccccc1)n1ccnc1,ClinPGx,False,1,5c3177faf5d64f5db47d,1,train
+Chemical:PA449061,PA449061,clozapine,Drug,CN1CCN(C2=c3ccccc3=Nc3ccc(Cl)cc3N2)CC1,ClinPGx,False,40,3df81c084f20e2354a1e,40,test
+Chemical:PA449072,PA449072,cocaine,Drug,COC(=O)[C@@H]1C2CCC(C[C@@H]1OC(=O)c1ccccc1)N2C,ClinPGx,False,14,438b67c94cf289cb139d,14,train
+Chemical:PA449088,PA449088,codeine,Prodrug,COc1ccc2c3c1O[C@H]1[C@@H](O)C=C[C@H]4[C@@H](C2)N(C)CC[C@@]341,ClinPGx,False,7,cf8d060f1d2d605f86c9,7,train
+Chemical:PA449092,PA449092,colchicine,Drug,COc1cc2c(c(OC)c1OC)-c1ccc(OC)c(=O)cc1[C@@H](NC(C)=O)CC2,ClinPGx,False,2,3e82315abfa11772ba63,2,train
+Chemical:PA449130,PA449130,cortisone acetate,Drug,CC(=O)OCC(=O)[C@@]1(O)CC[C@H]2[C@@H]3CCC4=CC(=O)CC[C@]4(C)[C@H]3C(=O)C[C@@]21C,ClinPGx,False,1,d2052b2245985f67874e,1,train
+Chemical:PA449160,PA449160,cyclobenzaprine,Drug,CN(C)CCC=C1c2ccccc2C=Cc2ccccc21,ClinPGx,False,1,63ae6f9fcd8280dc29d1,1,train
+Chemical:PA449165,PA449165,cyclophosphamide,Prodrug,O=P1(N(CCCl)CCCl)NCCCO1,ClinPGx,False,64,c1febe65424a8d1edd07,64,train
+Chemical:PA449167,PA449167,cyclosporine,Drug,C/C=C/C[C@@H](C)[C@@H](O)C1C(=O)NC(CC)C(=O)N(C)CC(=O)N(C)C(CC(C)C)C(=O)NC(C(C)C)C(=O)N(C)C(CC(C)C)C(=O)NC(C)C(=O)NC(C)C(=O)N(C)C(CC(C)C)C(=O)N(C)C(CC(C)C)C(=O)N(C)C(C(C)C)C(=O)N1C,ClinPGx,False,13,35e08e99ed064dd0714c,13,train
+Chemical:PA449171,PA449171,cysteamine,Drug,NCCS,ClinPGx,False,1,c06d63669cfde8c7f64b,1,train
+Chemical:PA449177,PA449177,cytarabine,Drug,Nc1ccn([C@@H]2O[C@H](CO)[C@@H](O)[C@@H]2O)c(=O)n1,ClinPGx,False,30,b49523e35126db967813,30,train
+Chemical:PA449197,PA449197,dacarbazine,Drug,CN(C)N/N=C1\N=CN=C1C(N)=O,ClinPGx,False,3,fedd6b9af06204bf6bd0,3,train
+Chemical:PA449208,PA449208,dantrolene,Drug,O=C1CN(N=Cc2ccc(-c3ccc([N+](=O)[O-])cc3)o2)C(=O)N1,ClinPGx,False,1,bc392fc5485b60c18ce7,1,train
+Chemical:PA449211,PA449211,dapsone,Drug,Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1,ClinPGx,False,6,47d1046846e9a8563cf1,6,train
+Chemical:PA449212,PA449212,daunorubicin,Drug,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(C)=O)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1,ClinPGx,False,28,cc7b2436ffe27c777598,28,train
+Chemical:PA449233,PA449233,desipramine,"Drug, Metabolite",CNCCCN1c2ccccc2CCc2ccccc21,ClinPGx,False,7,c7c3b08fcea030c0c7c5,7,train
+Chemical:PA449237,PA449237,desmopressin,Drug,NC(=O)CCC1NC(=O)C(Cc2ccccc2)NC(=O)C(Cc2ccc(O)cc2)NC(=O)CCSSCC(C(=O)N2CCCC2C(=O)NC(CCCN=C(N)N)C(=O)NCC(N)=O)NC(=O)C(CC(N)=O)NC1=O,ClinPGx,False,1,ac046a2bc6dedd45101b,1,train
+Chemical:PA449247,PA449247,dexamethasone,Drug,C[C@@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@]4(C)[C@@]3(F)[C@@H](O)C[C@]2(C)[C@@]1(O)C(=O)CO,ClinPGx,False,14,d98fc09cf98f57d1d1af,14,train
+Chemical:PA449256,PA449256,dexmedetomidine,Drug,Cc1cccc(C(C)c2cnc[nH]2)c1C,ClinPGx,False,2,28fa18c03340ea8a1e5b,2,train
+Chemical:PA449259,PA449259,dexrazoxane,Drug,C[C@@H](CN1CC(=O)NC(=O)C1)N1CC(=O)NC(=O)C1,ClinPGx,False,1,f2ea8c633b6f92a07618,1,train
+Chemical:PA449269,PA449269,dextroamphetamine,Drug,C[C@H](N)Cc1ccccc1,ClinPGx,False,1,49859c004adf753392aa,1,train
+Chemical:PA449273,PA449273,dextromethorphan,Drug,COc1ccc2c(c1)[C@]13CCCC[C@@H]1[C@H](C2)N(C)CC3,ClinPGx,False,4,a72d8e7482c41c56e2a8,4,test
+Chemical:PA449285,PA449285,diazoxide,Drug,CC1=NS(=O)(=O)c2cc(Cl)ccc2N1,ClinPGx,False,1,9d74139dbe23507b4f83,1,train
+Chemical:PA449293,PA449293,diclofenac,Drug,O=C(O)Cc1ccccc1Nc1c(Cl)cccc1Cl,ClinPGx,False,11,22b52a4048a4474631b3,11,train
+Chemical:PA449298,PA449298,dicumarol,Drug,O=c1c(Cc2c(O)oc3ccccc3c2=O)c(O)oc2ccccc12,ClinPGx,False,1,d9aac5ad5a39e99064bc,1,train
+Chemical:PA449301,PA449301,didanosine,Drug,O=c1nc[nH]c2c1ncn2[C@H]1CC[C@@H](CO)O1,ClinPGx,False,2,a67704b6248f8e5a91eb,2,train
+Chemical:PA449307,PA449307,diethylstilbestrol,Drug,CC/C(=C(/CC)c1ccc(O)cc1)c1ccc(O)cc1,ClinPGx,False,1,fc4c2ebf3e117ba0a668,1,train
+Chemical:PA449319,PA449319,digoxin,Drug,C[C@H]1O[C@@H](O[C@H]2[C@@H](O)C[C@H](O[C@H]3[C@@H](O)C[C@H](O[C@H]4CC[C@@]5(C)[C@H](CC[C@@H]6[C@@H]5C[C@@H](O)[C@]5(C)C(C7=CC(=O)OC7)CC[C@]65O)C4)O[C@@H]3C)O[C@@H]2C)C[C@H](O)[C@@H]1O,ClinPGx,False,4,87109db992bfec1cd0cb,4,train
+Chemical:PA449334,PA449334,diltiazem,Drug,COc1ccc([C@@H]2Sc3ccccc3N(CCN(C)C)C(=O)[C@@H]2OC(C)=O)cc1,ClinPGx,False,4,4b04f44aafaf18c3cd21,4,train
+Chemical:PA449367,PA449367,dipyridamole,Drug,OCCN(CCO)c1nc(N2CCCCC2)c2nc(N(CCO)CCO)nc(N3CCCCC3)c2n1,ClinPGx,False,1,a5676b91817830c10114,1,train
+Chemical:PA449373,PA449373,disopyramide,Drug,CC(C)N(CCC(C(N)=O)(c1ccccc1)c1ccccn1)C(C)C,ClinPGx,False,3,da3c95e3b65c72c3db4b,3,train
+Chemical:PA449376,PA449376,disulfiram,Drug,CCN(CC)C(=S)SSC(=S)N(CC)CC,ClinPGx,False,8,5ef5fef234fae98d5d5f,8,train
+Chemical:PA449381,PA449381,dobutamine,Drug,CC(CCc1ccc(O)cc1)NCCc1ccc(O)c(O)c1,ClinPGx,False,2,abeccfa28d49cc457f63,2,train
+Chemical:PA449383,PA449383,docetaxel,Drug,CC(=O)O[C@@]12CO[C@@H]1C[C@H](O)[C@@]1(C)C(=O)[C@H](O)C3=C(C)[C@@H](OC(=O)[C@H](O)[C@@H](NC(=O)OC(C)(C)C)c4ccccc4)C[C@@](O)([C@@H](OC(=O)c4ccccc4)[C@H]21)C3(C)C,ClinPGx,False,50,fd8f8ccfa1c7f8132165,50,test
+Chemical:PA449389,PA449389,dofetilide,Drug,CN(CCOc1ccc(NS(C)(=O)=O)cc1)CCc1ccc(NS(C)(=O)=O)cc1,ClinPGx,False,1,140b688cef643eddd271,1,train
+Chemical:PA449390,PA449390,dolasetron,Drug,O=C(OC1CC2CC3C[C@H](C1)N2CC3=O)c1c[nH]c2ccccc12,ClinPGx,False,2,bb3d27489d22510c091a,2,train
+Chemical:PA449394,PA449394,donepezil,Drug,COc1cc2c(cc1OC)C(=O)C(CC1CCN(Cc3ccccc3)CC1)C2,ClinPGx,False,5,ebda873e14be85b4c6c5,5,train
+Chemical:PA449396,PA449396,dopamine,"Drug, Biological Intermediate",NCCc1ccc(O)c(O)c1,ClinPGx,False,7,8c989074bc36c962545c,7,train
+Chemical:PA449409,PA449409,doxepin,Drug,CN(C)CC/C=C1\c2ccccc2COc2ccccc21,ClinPGx,False,5,9bad0487f7e7b1120db7,5,train
+Chemical:PA449412,PA449412,doxorubicin,Drug,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1,ClinPGx,False,51,1778677627a5002d551d,51,train
+Chemical:PA449415,PA449415,doxycycline,Drug,C[C@H]1c2cccc(O)c2C(O)=C2C(=O)[C@]3(O)C(=O)/C(=C(/N)O)C(=O)[C@@H](N(C)C)[C@@H]3[C@@H](O)[C@@H]21,ClinPGx,False,3,a4e17f69b41c1098aa48,3,train
+Chemical:PA449421,PA449421,dronabinol,Drug,CCCCCc1cc(O)c2c(c1)OC(C)(C)[C@@H]1CCC(C)=C[C@@H]21,ClinPGx,False,1,e96fa9101a8b27d836f1,1,train
+Chemical:PA449422,PA449422,droperidol,Drug,O=C(CCCN1CC=C(n2c(=O)[nH]c3ccccc32)CC1)c1ccc(F)cc1,ClinPGx,False,1,34e2948ac997e010cd65,1,validation
+Chemical:PA449441,PA449441,efavirenz,Drug,O=C1Nc2ccc(Cl)cc2[C@@](C#CC2CC2)(C(F)(F)F)O1,ClinPGx,False,12,90a316955dd2236da7ed,12,train
+Chemical:PA449456,PA449456,enalapril,Drug,CCOC(=O)[C@@H](CCc1ccccc1)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)O,ClinPGx,False,9,4f803043f58770e5b8ba,9,train
+Chemical:PA449461,PA449461,enflurane,Drug,FC(F)OC(F)(F)C(F)Cl,ClinPGx,False,2,a4cf7afcb82693f38cab,2,train
+Chemical:PA449466,PA449466,ephedrine,Drug,CN[C@@H](C)[C@H](O)c1ccccc1,ClinPGx,False,1,83da2f02e3241ca84b3b,1,train
+Chemical:PA449470,PA449470,epinephrine,Drug,CNC[C@H](O)c1ccc(O)c(O)c1,ClinPGx,False,8,e0d507ef3a04cb41ad9d,8,train
+Chemical:PA449476,PA449476,epirubicin,Drug,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](N)[C@@H](O)[C@H](C)O1,ClinPGx,False,24,0011edcd1599d528537d,24,train
+Chemical:PA449483,PA449483,eptifibatide,Drug,NC(=O)C1CSSCCC(=O)NC(CCCCN=C(N)N)C(=O)NCC(=O)NC(CC(=O)O)C(=O)NC(Cc2c[nH]c3ccccc23)C(=O)N2CCCC2C(=O)N1,ClinPGx,False,5,c21e0d9d7db8aefafc44,5,train
+Chemical:PA449493,PA449493,erythromycin,Drug,CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@@H](O)[C@H](C)O2)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C)[C@H]2O)[C@](C)(O)C[C@@H](C)C(=O)[C@H](C)[C@@H](O)[C@]1(C)O,ClinPGx,False,5,23111eff20714c2d4189,5,train
+Chemical:PA449500,PA449500,esmolol,Drug,COC(=O)CCc1ccc(OCC(O)CNC(C)C)cc1,ClinPGx,False,4,61ae95a8abb0cc2657e2,4,test
+Chemical:PA449503,PA449503,estradiol,"Drug, Biological Intermediate",C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1CC[C@@H]2O,ClinPGx,False,1,55be8531a4c77e10ae25,1,train
+Chemical:PA449512,PA449512,estrone,"Drug, Biological Intermediate",C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1CCC2=O,ClinPGx,False,1,d951825a4641bb336776,1,train
+Chemical:PA449527,PA449527,ethinyl estradiol,Drug,C#C[C@]1(O)CC[C@H]2[C@@H]3CCc4cc(O)ccc4[C@H]3CC[C@@]21C,ClinPGx,False,2,d001f1622ae283b1b6a5,2,train
+Chemical:PA449533,PA449533,ethosuximide,Drug,CCC1(C)CC(=O)NC1=O,ClinPGx,False,2,1312c6d9671a3dda0948,2,train
+Chemical:PA449548,PA449548,etidronic acid,Drug,CC(O)(P(=O)(O)O)P(=O)(O)O,ClinPGx,False,1,f533e08745bad20bf98b,1,train
+Chemical:PA449550,PA449550,etodolac,Drug,CCc1cccc2c3c([nH]c12)C(CC)(CC(=O)O)OCC3,ClinPGx,False,1,932305a3638c7dfc035f,1,train
+Chemical:PA449552,PA449552,etoposide,Drug,COc1cc([C@@H]2c3cc4c(cc3[C@@H](O[C@@H]3O[C@@H]5CO[C@@H](C)O[C@H]5[C@H](O)[C@H]3O)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1O,ClinPGx,False,13,650fb57b50f02bdde3a6,13,train
+Chemical:PA449563,PA449563,exemestane,Drug,C=C1C[C@@H]2[C@H](CC[C@]3(C)C(=O)CC[C@@H]23)[C@@]2(C)C=CC(=O)C=C12,ClinPGx,False,8,d7932a0e3dd6b3ffb141,8,train
+Chemical:PA449590,PA449590,felbamate,Drug,NC(=O)OCC(COC(N)=O)c1ccccc1,ClinPGx,False,2,45942dc02313c903d3a0,2,train
+Chemical:PA449591,PA449591,felodipine,Drug,CCOC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1cccc(Cl)c1Cl,ClinPGx,False,3,01799c36f36d12605944,3,train
+Chemical:PA449594,PA449594,fenofibrate,Drug,CC(C)OC(=O)C(C)(C)Oc1ccc(C(=O)c2ccc(Cl)cc2)cc1,ClinPGx,False,14,f0590475bdebf30b71ce,14,train
+Chemical:PA449599,PA449599,fentanyl,Drug,CCC(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1,ClinPGx,False,16,100b848b82ac183c7972,16,train
+Chemical:PA449621,PA449621,fexofenadine,Drug,CC(C)(C(=O)O)c1ccc(C(O)CCCN2CCC(C(O)(c3ccccc3)c3ccccc3)CC2)cc1,ClinPGx,False,2,222de3fb2a0651617629,2,train
+Chemical:PA449646,PA449646,flecainide,Drug,O=C(NCC1CCCCN1)c1cc(OCC(F)(F)F)ccc1OCC(F)(F)F,ClinPGx,False,2,8f72fce1b673a21c9505,2,train
+Chemical:PA449653,PA449653,fluconazole,Drug,OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F,ClinPGx,False,1,9594d6554481ae705e34,1,train
+Chemical:PA449654,PA449654,flucytosine,Drug,Nc1[nH]c(=O)ncc1F,ClinPGx,False,1,9de226c3be91a31018ea,1,train
+Chemical:PA449655,PA449655,fludarabine,Drug,Nc1nc(F)nc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)O)[C@@H](O)[C@@H]1O,ClinPGx,False,5,e940bda085cb1f3bdb31,5,validation
+Chemical:PA449661,PA449661,flunisolide,Drug,CC1(C)O[C@@H]2C[C@H]3[C@@H]4C[C@H](F)C5=CC(=O)C=C[C@]5(C)[C@H]4[C@@H](O)C[C@]3(C)[C@]2(C(=O)CO)O1,ClinPGx,False,2,9f09c431f39b4d7ca96a,2,train
+Chemical:PA449673,PA449673,fluoxetine,Drug,CNCCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1,ClinPGx,False,14,c0aa7fecf0f757cbb883,14,train
+Chemical:PA449676,PA449676,fluphenazine,Drug,OCCN1CCN(CCCN2c3ccccc3Sc3ccc(C(F)(F)F)cc32)CC1,ClinPGx,False,2,cfbfc6b5f7b7223487be,2,train
+Chemical:PA449683,PA449683,flurbiprofen,Drug,CC(C(=O)O)c1ccc(-c2ccccc2)c(F)c1,ClinPGx,False,2,fd5f8c81f7116884929e,2,train
+Chemical:PA449685,PA449685,flutamide,Drug,CC(C)C(=O)Nc1ccc([N+](=O)[O-])c(C(F)(F)F)c1,ClinPGx,False,3,ee335e75dea228ee8ed0,3,train
+Chemical:PA449686,PA449686,fluticasone propionate,Drug,CCC(=O)O[C@]1(C(=O)SCF)[C@H](C)C[C@H]2[C@@H]3C[C@H](F)C4=CC(=O)C=C[C@]4(C)[C@@]3(F)[C@@H](O)C[C@@]21C,ClinPGx,False,3,07b7a8070aa0a8191b1a,3,train
+Chemical:PA449688,PA449688,fluvastatin,Drug,CC(C)n1c(/C=C/[C@H](O)C[C@H](O)CC(=O)O)c(-c2ccc(F)cc2)c2ccccc21,ClinPGx,False,12,f87e53db3e88631d424b,12,train
+Chemical:PA449690,PA449690,fluvoxamine,Drug,COCCCCC(=NOCCN)c1ccc(C(F)(F)F)cc1,ClinPGx,False,7,c9bb2139fa0d16f419c4,7,train
+Chemical:PA449692,PA449692,folic acid,Drug,Nc1nc(=O)c2nc(CNc3ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc3)cnc2[nH]1,ClinPGx,False,6,5b728ca23a965cc4927f,6,train
+Chemical:PA449716,PA449716,fructose,"Drug, Biological Intermediate",O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO,ClinPGx,False,1,1f09a11df3c70a06ad98,1,validation
+Chemical:PA449719,PA449719,furosemide,Drug,NS(=O)(=O)c1cc(C(=O)O)c(NCc2ccco2)cc1Cl,ClinPGx,False,7,735ca12353622aece761,7,train
+Chemical:PA449720,PA449720,gabapentin,Drug,NCC1(CC(=O)O)CCCCC1,ClinPGx,False,1,84263e09c284dfd3b6be,1,train
+Chemical:PA449726,PA449726,galantamine,Drug,COc1ccc2c3c1O[C@H]1C[C@@H](O)C=C[C@@]31CCN(C)C2,ClinPGx,False,3,7a1ba07171542cf2ae4e,3,train
+Chemical:PA449748,PA449748,gemcitabine,Prodrug,Nc1ccn([C@@H]2O[C@H](CO)[C@@H](O)C2(F)F)c(=O)n1,ClinPGx,False,50,58c5bb60af5aa9013889,50,train
+Chemical:PA449753,PA449753,gentamicin,Drug,CNC(C)C1CCC(N)C(OC2C(N)CC(N)C(OC3OCC(C)(O)C(NC)C3O)C2O)O1,ClinPGx,False,1,5a828eaf8edbdc0c7a38,1,train
+Chemical:PA449761,PA449761,glimepiride,Drug,CCC1=C(C)CN(C(=O)NCCc2ccc(S(=O)(=O)NC(=O)NC3CCC(C)CC3)cc2)C1=O,ClinPGx,False,2,4a79191ddcf2c03746ab,2,train
+Chemical:PA449762,PA449762,glipizide,Drug,Cc1cnc(C(=O)NCCc2ccc(S(=O)(=O)NC(=O)NC3CCCCC3)cc2)cn1,ClinPGx,False,2,d5891aae6b75c9e0d17c,2,train
+Chemical:PA449782,PA449782,glyburide,Drug,COc1ccc(Cl)cc1C(=O)NCCc1ccc(S(=O)(=O)NC(=O)NC2CCCCC2)cc1,ClinPGx,False,4,a0ad0e77c6ef3973ba2d,4,validation
+Chemical:PA449808,PA449808,gramicidin d,Drug,CC(C)C[C@@H](NC(=O)[C@H](C)NC(=O)CNC(=O)[C@@H](NC=O)C(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@H](CC(C)C)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@H](CC(C)C)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@H](CC(C)C)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)NCCO)C(C)C)C(C)C)C(C)C,ClinPGx,False,1,7d95e92d0a6b111e0411,1,train
+Chemical:PA449809,PA449809,granisetron,Drug,CN1C2CCCC1CC(NC(=O)c1nn(C)c3ccccc13)C2,ClinPGx,False,7,e81c1d3517133162a876,7,train
+Chemical:PA449812,PA449812,grepafloxacin,Drug,Cc1c(F)c(N2CCNC(C)C2)cc2c1c(=O)c(C(=O)O)cn2C1CC1,ClinPGx,False,1,17f168b4b73a86b30f4d,1,train
+Chemical:PA449814,PA449814,griseofulvin,Drug,COC1=CC(=O)C[C@@H](C)[C@]12Oc1c(Cl)c(OC)cc(OC)c1C2=O,ClinPGx,False,1,5a8db458484525860bfe,1,train
+Chemical:PA449841,PA449841,haloperidol,Drug,O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1,ClinPGx,False,38,20b6f607ab288f31049f,38,train
+Chemical:PA449845,PA449845,halothane,Drug,FC(F)(F)C(Cl)Br,ClinPGx,False,2,4c91c4a81264dbc932c8,2,train
+Chemical:PA449855,PA449855,heparin,Drug,CC(=O)NC1C(O)OC(COS(=O)(=O)O)C(OC2OC(C(=O)O)C(OC3OC(CO)C(OC4OC(C(=O)O)C(O)C(O)C4OS(=O)(=O)O)C(OS(=O)(=O)O)C3NS(=O)(=O)O)C(O)C2OS(=O)(=O)O)C1O,ClinPGx,False,2,a735570c587047a4b14e,2,train
+Chemical:PA449894,PA449894,hydralazine,Drug,NNc1nncc2ccccc12,ClinPGx,False,1,ff7f2fde5e014e2757b4,1,test
+Chemical:PA449899,PA449899,hydrochlorothiazide,Drug,NS(=O)(=O)c1cc2c(cc1Cl)NCNS2(=O)=O,ClinPGx,False,33,ff4ce74394b03c34044d,33,train
+Chemical:PA449900,PA449900,hydrocodone,Drug,COc1ccc2c3c1O[C@H]1C(=O)CC[C@H]4[C@@H](C2)N(C)CC[C@]314,ClinPGx,False,5,f5b7d2399a367b5ddfea,5,test
+Chemical:PA449905,PA449905,hydrocortisone,Drug,C[C@]12CCC(=O)C=C1CC[C@@H]1[C@@H]2[C@@H](O)C[C@@]2(C)[C@H]1CC[C@]2(O)C(=O)CO,ClinPGx,False,3,af948137250823d5d705,3,train
+Chemical:PA449918,PA449918,hydromorphone,"Drug, Metabolite",CN1CC[C@]23c4c5ccc(O)c4O[C@H]2C(=O)CC[C@H]3[C@H]1C5,ClinPGx,False,4,e6bb3052c71758d1f610,4,train
+Chemical:PA449932,PA449932,hydroxyprogesterone,"Drug, Metabolite, Biological Intermediate",CC(=O)[C@@]1(O)CC[C@H]2[C@@H]3CCC4=CC(=O)CC[C@]4(C)[C@H]3CC[C@@]21C,ClinPGx,False,1,839f1b1f3129d3862fe8,1,train
+Chemical:PA449942,PA449942,hydroxyurea,Drug,NC(=O)NO,ClinPGx,False,1,cca86da38a87318d55fe,1,train
+Chemical:PA449943,PA449943,hydroxyzine,Drug,OCCOCCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1,ClinPGx,False,2,3e14698e8a59e9d0a2a7,2,test
+Chemical:PA449957,PA449957,ibuprofen,Drug,CC(C)Cc1ccc(C(C)C(=O)O)cc1,ClinPGx,False,17,572a3bb55eb3155740ca,17,train
+Chemical:PA449961,PA449961,idarubicin,Drug,CC(=O)[C@]1(O)Cc2c(O)c3c(c(O)c2[C@@H](O[C@H]2C[C@H](N)[C@H](O)[C@H](C)O2)C1)C(=O)c1ccccc1C3=O,ClinPGx,False,10,6ab41b1394f76e24c115,10,train
+Chemical:PA449964,PA449964,ifosfamide,Drug,O=P1(NCCCl)OCCCN1CCCl,ClinPGx,False,2,dba89c2f6ce6de6aab2d,2,train
+Chemical:PA449969,PA449969,imipramine,Drug,CN(C)CCCN1c2ccccc2CCc2ccccc21,ClinPGx,False,2,7b7f78b53f36f8fd1e40,2,test
+Chemical:PA449972,PA449972,imiquimod,Drug,CC(C)Cn1cnc2c(N)nc3ccccc3c21,ClinPGx,False,1,cb372ad0cf51e063333c,1,train
+Chemical:PA449977,PA449977,indinavir,Drug,CC(C)(C)NC(=O)[C@@H]1CN(Cc2cccnc2)CCN1C[C@@H](O)C[C@@H](Cc1ccccc1)C(=O)N[C@H]1c2ccccc2C[C@H]1O,ClinPGx,False,2,b8025009eb13a4940f64,2,train
+Chemical:PA449982,PA449982,indomethacin,Drug,COc1ccc2c(c1)c(CC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1,ClinPGx,False,5,74a37516f1885ca6d88e,5,train
+Chemical:PA450084,PA450084,irbesartan,Drug,CCCCC1=NC2(CCCC2)C(=O)N1Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1,ClinPGx,False,5,423e60781cf2d4e15747,5,train
+Chemical:PA450085,PA450085,irinotecan,Prodrug,CCc1c2c(nc3ccc(OC(=O)N4CCC(N5CCCCC5)CC4)cc13)-c1cc3c(c(=O)n1C2)COC(=O)[C@]3(O)CC,ClinPGx,False,33,a2fcbbcc615f93fb90c1,33,train
+Chemical:PA450106,PA450106,isoflurane,Drug,FC(F)OC(Cl)C(F)(F)F,ClinPGx,False,4,5939f1c3ee25735fb2dd,4,test
+Chemical:PA450112,PA450112,isoniazid,Drug,NNC(=O)c1ccncc1,ClinPGx,False,12,280e1ddff7d22e01587a,12,train
+Chemical:PA450121,PA450121,isoproterenol,Drug,CC(C)NCC(O)c1ccc(O)c(O)c1,ClinPGx,False,8,5bd27d1fd63ed1917729,8,validation
+Chemical:PA450125,PA450125,isosorbide dinitrate,Drug,O=[N+]([O-])O[C@H]1CO[C@H]2[C@@H]1OC[C@H]2O[N+](=O)[O-],ClinPGx,False,4,4c7cc84256b8348e179a,4,train
+Chemical:PA450126,PA450126,isosorbide mononitrate,Drug,O=[N+]([O-])O[C@@H]1CO[C@H]2[C@@H]1OC[C@@H]2O,ClinPGx,False,4,052ae1053934bd49910f,4,train
+Chemical:PA450128,PA450128,isotretinoin,Drug,CC(C=CC1=C(C)CCCC1(C)C)=CC=CC(C)=CC(=O)O,ClinPGx,False,1,cd3d5f9a84ef65b88d8c,1,train
+Chemical:PA450131,PA450131,isradipine,Drug,COC(=O)C1=C(C)NC(C)=C(C(=O)OC(C)C)C1c1cccc2nonc12,ClinPGx,False,1,8f6f6aa04ba5f1d33020,1,train
+Chemical:PA450132,PA450132,itraconazole,Drug,CCC(C)n1ncn(-c2ccc(N3CCN(c4ccc(OC[C@H]5CO[C@](Cn6cncn6)(c6ccc(Cl)cc6Cl)O5)cc4)CC3)cc2)c1=O,ClinPGx,False,3,d4eb99670fc258ab5b69,3,train
+Chemical:PA450144,PA450144,ketamine,Drug,CNC1(c2ccccc2Cl)CCCCC1=O,ClinPGx,False,1,e00d9f33df0e463ea39c,1,train
+Chemical:PA450146,PA450146,ketoconazole,Drug,CC(=O)N1CCN(c2ccc(OC[C@@H]3CO[C@@](Cn4ccnc4)(c4ccc(Cl)cc4Cl)O3)cc2)CC1,ClinPGx,False,4,c4fefe57b3d3ea338f1a,4,test
+Chemical:PA450149,PA450149,ketoprofen,Drug,CC(C(=O)O)c1cccc(C(=O)c2ccccc2)c1,ClinPGx,False,2,9fbe7469761f7b1f6e14,2,validation
+Chemical:PA450150,PA450150,ketorolac,Drug,O=C(c1ccccc1)c1ccc2n1CCC2C(=O)O,ClinPGx,False,5,22d0b0c5e313e8a2fde0,5,train
+Chemical:PA450163,PA450163,lamivudine,Prodrug,Nc1ccn([C@@H]2CS[C@H](CO)O2)c(=O)n1,ClinPGx,False,20,776107c1e5574ac18ffb,20,train
+Chemical:PA450164,PA450164,lamotrigine,Drug,Nc1nnc(-c2cccc(Cl)c2Cl)c(N)n1,ClinPGx,False,10,adca02740ad62a882101,10,train
+Chemical:PA450180,PA450180,lansoprazole,Drug,Cc1c(OCC(F)(F)F)ccnc1CS(=O)c1nc2ccccc2[nH]1,ClinPGx,False,8,a2acbeeb1d7584dfa836,8,train
+Chemical:PA450192,PA450192,leflunomide,Drug,Cc1oncc1C(=O)Nc1ccc(C(F)(F)F)cc1,ClinPGx,False,4,d398c4893b3a70adf60f,4,train
+Chemical:PA450196,PA450196,letrozole,Drug,N#Cc1ccc(C(c2ccc(C#N)cc2)n2cncn2)cc1,ClinPGx,False,7,c25bed65e12d10071e0f,7,test
+Chemical:PA450198,PA450198,leucovorin,"Drug, Biological Intermediate",Nc1nc(=O)c2c([nH]1)NCC(CNc1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1)N2C=O,ClinPGx,False,18,ded0d32238a3aeafbf8c,18,train
+Chemical:PA450206,PA450206,levetiracetam,Drug,CC[C@H](C(N)=O)N1CCCC1=O,ClinPGx,False,3,3e922236bf69510d6f71,3,train
+Chemical:PA450213,PA450213,levodopa,"Drug, Biological Intermediate",N[C@@H](Cc1ccc(O)c(O)c1)C(=O)O,ClinPGx,False,8,71b8659fc772ecf7e63b,8,train
+Chemical:PA450214,PA450214,levofloxacin,Drug,C[C@H]1COc2c(N3CCN(C)CC3)c(F)cc3c(=O)c(C(=O)O)cn1c23,ClinPGx,False,1,4805244954b8d759205b,1,train
+Chemical:PA450215,PA450215,levomethadyl acetate,Drug,CC[C@H](OC(C)=O)C(C[C@H](C)N(C)C)(c1ccccc1)c1ccccc1,ClinPGx,False,1,3090f034eca2abf34562,1,train
+Chemical:PA450221,PA450221,levothyroxine,Drug,N[C@@H](Cc1cc(I)c(Oc2cc(I)c(O)c(I)c2)c(I)c1)C(=O)O,ClinPGx,False,6,a6713dbe85d9dee796e5,6,validation
+Chemical:PA450226,PA450226,lidocaine,Drug,CCN(CC)CC(=O)Nc1c(C)cccc1C,ClinPGx,False,2,0ce23c92eaec715bb9f0,2,train
+Chemical:PA450242,PA450242,lisinopril,Drug,NCCCC[C@H](N[C@@H](CCc1ccccc1)C(=O)O)C(=O)N1CCC[C@H]1C(=O)O,ClinPGx,False,3,27453426e064006b03a9,3,train
+Chemical:PA450243,PA450243,lithium,Drug,[Li+],ClinPGx,False,29,a7557b375892dc7e581d,29,validation
+Chemical:PA450262,PA450262,loperamide,Drug,CN(C)C(=O)C(CCN1CCC(O)(c2ccc(Cl)cc2)CC1)(c1ccccc1)c1ccccc1,ClinPGx,False,1,a58cbddab1eba89d8785,1,train
+Chemical:PA450264,PA450264,lopinavir,Drug,Cc1cccc(C)c1OCC(=O)N[C@@H](Cc1ccccc1)[C@@H](O)C[C@H](Cc1ccccc1)NC(=O)[C@H](C(C)C)N1CCCNC1=O,ClinPGx,False,6,2d7c1ecc95bb2be5786d,6,train
+Chemical:PA450266,PA450266,loratadine,Drug,CCOC(=O)N1CCC(=C2c3ccc(Cl)cc3CCc3cccnc32)CC1,ClinPGx,False,1,7d64e2e631ac50069c46,1,train
+Chemical:PA450267,PA450267,lorazepam,Drug,O=C1Nc2ccc(Cl)cc2C(c2ccccc2Cl)=NC1O,ClinPGx,False,2,81712a04a0e3ff41fed1,2,train
+Chemical:PA450268,PA450268,losartan,Drug,CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1,ClinPGx,False,9,02310298eb4e22ad01a9,9,train
+Chemical:PA450272,PA450272,lovastatin,Drug,CC[C@H](C)C(=O)O[C@H]1C[C@@H](C)C=C2C=C[C@H](C)[C@H](CC[C@@H]3C[C@@H](O)CC(=O)O3)[C@H]21,ClinPGx,False,12,48a953988d0b688382d0,12,train
+Chemical:PA450322,PA450322,maprotiline,Drug,CNCCCC12CCC(c3ccccc31)c1ccccc12,ClinPGx,False,1,dfdf589822e1e1913dfd,1,validation
+Chemical:PA450338,PA450338,meclizine,Drug,Cc1cccc(CN2CCN(C(c3ccccc3)c3ccc(Cl)cc3)CC2)c1,ClinPGx,False,1,592ec5df7dee64837fc5,1,train
+Chemical:PA450344,PA450344,medroxyprogesterone,Drug,CC(=O)[C@@]1(O)CC[C@H]2[C@@H]3C[C@H](C)C4=CC(=O)CC[C@]4(C)[C@H]3CC[C@@]21C,ClinPGx,False,4,b808525c2b5545cfa793,4,validation
+Chemical:PA450348,PA450348,mefloquine,Drug,OC(c1cc(C(F)(F)F)nc2c(C(F)(F)F)cccc12)C1CCCCN1,ClinPGx,False,1,581725d4bb0aa59d56c0,1,train
+Chemical:PA450353,PA450353,meloxicam,Drug,Cc1cnc(N/C(O)=C2/C(=O)c3ccccc3S(=O)(=O)N2C)s1,ClinPGx,False,5,f0466af5ab24eef679b1,5,train
+Chemical:PA450354,PA450354,melphalan,Drug,NC(Cc1ccc(N(CCCl)CCCl)cc1)C(=O)O,ClinPGx,False,3,140204b302158173dbcd,3,train
+Chemical:PA450369,PA450369,meperidine,Drug,CCOC(=O)C1(c2ccccc2)CCN(C)CC1,ClinPGx,False,4,1ce0fa3755caea45359f,4,train
+Chemical:PA450373,PA450373,mephenytoin,Drug,CCC1(c2ccccc2)NC(=O)N(C)C1=O,ClinPGx,False,2,e8e1b5299b8c753eaa40,2,train
+Chemical:PA450374,PA450374,methylphenobarbital,Drug,CCC1(c2ccccc2)C(=O)NC(=O)N(C)C1=O,ClinPGx,False,1,694c25fe39a386d41d35,1,train
+Chemical:PA450379,PA450379,mercaptopurine,"Drug, Metabolite",S=c1nc[nH]c2nc[nH]c12,ClinPGx,False,20,bf9812ccc09d39ab68dd,20,train
+Chemical:PA450384,PA450384,mesalazine,Drug,Nc1ccc(O)c(C(=O)O)c1,ClinPGx,False,2,27088ee5952f8a12073b,2,train
+Chemical:PA450386,PA450386,mesoridazine,"Drug, Metabolite",CN1CCCCC1CCN1c2ccccc2Sc2ccc(S(C)=O)cc21,ClinPGx,False,1,5ea95941f3c5337d1ccd,1,train
+Chemical:PA450390,PA450390,orciprenaline,Drug,CC(C)NCC(O)c1cc(O)cc(O)c1,ClinPGx,False,1,58c968231a680970af96,1,train
+Chemical:PA450395,PA450395,metformin,Drug,CN(C)C(=N)N=C(N)N,ClinPGx,False,27,3dcaf9f64188c763b0ce,27,train
+Chemical:PA450401,PA450401,methadone,Drug,CCC(=O)C(CC(C)N(C)C)(c1ccccc1)c1ccccc1,ClinPGx,False,32,c116d02c14d941131ab3,32,test
+Chemical:PA450403,PA450403,methamphetamine,Drug,CN[C@@H](C)Cc1ccccc1,ClinPGx,False,12,9cf1fd2205596dc76252,12,test
+Chemical:PA450413,PA450413,methazolamide,Drug,CC(=O)N=c1sc(S(N)(=O)=O)nn1C,ClinPGx,False,2,d3d6eae8c36d171e6fc7,2,train
+Chemical:PA450422,PA450422,methimazole,Drug,Cn1cc[nH]c1=S,ClinPGx,False,2,ad8c170394bb6320caca,2,test
+Chemical:PA450423,PA450423,methionine,"Drug, Biological Intermediate",CSCC[C@H](N)C(=O)O,ClinPGx,False,5,13e4cd7ce824d8c8f4ca,5,train
+Chemical:PA450428,PA450428,methotrexate,Drug,CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,ClinPGx,False,66,e47e40ae15adf9845aa9,66,train
+Chemical:PA450431,PA450431,methoxamine,Drug,COc1ccc(OC)c(C(O)C(C)N)c1,ClinPGx,False,3,7b83bd437831bf27e703,3,train
+Chemical:PA450434,PA450434,methoxyflurane,Drug,COC(F)(F)C(Cl)Cl,ClinPGx,False,3,f07a52388068e71d855b,3,validation
+Chemical:PA450464,PA450464,methylphenidate,Drug,COC(=O)C(c1ccccc1)C1CCCCN1,ClinPGx,False,42,172d951e60ab1251c5ca,42,train
+Chemical:PA450466,PA450466,methylprednisolone,Drug,C[C@H]1C[C@@H]2[C@H]([C@@H](O)C[C@@]3(C)[C@H]2CC[C@]3(O)C(=O)CO)[C@@]2(C)C=CC(=O)C=C12,ClinPGx,False,2,ab072588670156c08f50,2,train
+Chemical:PA450475,PA450475,metoclopramide,Drug,CCN(CC)CCNC(=O)c1cc(Cl)c(N)cc1OC,ClinPGx,False,5,699efc6f5c590d771f89,5,validation
+Chemical:PA450480,PA450480,metoprolol,Drug,COCCc1ccc(OCC(O)CNC(C)C)cc1,ClinPGx,False,8,18798de5f2edca8dc6c6,8,train
+Chemical:PA450486,PA450486,metyrapone,Drug,CC(C)(C(=O)c1cccnc1)c1cccnc1,ClinPGx,False,1,4d6a1774cd7c940c9146,1,train
+Chemical:PA450487,PA450487,metyrosine,Drug,C[C@](N)(Cc1ccc(O)cc1)C(=O)O,ClinPGx,False,1,320dda16be794dc2acb2,1,train
+Chemical:PA450488,PA450488,mexiletine,Drug,Cc1cccc(C)c1OCC(C)N,ClinPGx,False,2,632b76be4c42a8f7107f,2,train
+Chemical:PA450492,PA450492,mibefradil,Drug,COCC(=O)O[C@]1(CCN(C)CCCc2nc3ccccc3[nH]2)CCc2cc(F)ccc2[C@@H]1C(C)C,ClinPGx,False,1,28991964f4ab175da7b3,1,train
+Chemical:PA450494,PA450494,miconazole,Drug,Clc1ccc(COC(Cn2ccnc2)c2ccc(Cl)cc2Cl)c(Cl)c1,ClinPGx,False,2,23d53931ea94bd23970d,2,validation
+Chemical:PA450496,PA450496,midazolam,Drug,Cc1ncc2n1-c1ccc(Cl)cc1C(c1ccccc1F)=NC2,ClinPGx,False,6,18dbe6002d7827094a03,6,test
+Chemical:PA450500,PA450500,mifepristone,Drug,CC#C[C@]1(O)CC[C@H]2[C@@H]3CCC4=CC(=O)CCC4=C3[C@@H](c3ccc(N(C)C)cc3)C[C@@]21C,ClinPGx,False,2,1d29399d9ca2089cb8c5,2,train
+Chemical:PA450519,PA450519,minocycline,Drug,CN(C)c1ccc(O)c2c1C[C@H]1C[C@H]3[C@H](N(C)C)C(=O)/C(=C(\N)O)C(=O)[C@@]3(O)C(=O)C1=C2O,ClinPGx,False,2,54832fe94a72d224580f,2,train
+Chemical:PA450521,PA450521,minoxidil,Drug,N=c1nc(N2CCCCC2)cc(N)n1O,ClinPGx,False,1,959f36c0ee4a39ae8bb4,1,train
+Chemical:PA450522,PA450522,mirtazapine,Drug,CN1CCN2c3ncccc3Cc3ccccc3C2C1,ClinPGx,False,5,7a89e38eab49707fc73c,5,train
+Chemical:PA450524,PA450524,mitomycin,Drug,CO[C@@]12[C@H](COC(N)=O)C3=C(C(=O)C(C)=C(N)C3=O)N1C[C@@H]1N[C@@H]12,ClinPGx,False,1,3ce097037ef6421fc656,1,train
+Chemical:PA450526,PA450526,mitoxantrone,Drug,O=C1c2c(O)ccc(O)c2C(=O)c2c(NCCNCCO)ccc(NCCNCCO)c21,ClinPGx,False,4,48d865b5a18a0a808a05,4,train
+Chemical:PA450528,PA450528,mivacurium,Drug,COc1cc2c(cc1OC)[C@@H](Cc1cc(OC)c(OC)c(OC)c1)[N+](C)(CCCOC(=O)CC/C=C/CCC(=O)OCCC[N+]1(C)CCc3cc(OC)c(OC)cc3[C@H]1Cc1cc(OC)c(OC)c(OC)c1)CC2,ClinPGx,False,1,2cb1a2227dc901959d56,1,train
+Chemical:PA450530,PA450530,modafinil,Drug,NC(=O)CS(=O)C(c1ccccc1)c1ccccc1,ClinPGx,False,3,fddf51fce4aca0d01aac,3,validation
+Chemical:PA450546,PA450546,montelukast,Drug,CC(C)(O)c1ccccc1CC[C@@H](SCC1(CC(=O)O)CC1)c1cccc(/C=C/c2ccc3ccc(Cl)cc3n2)c1,ClinPGx,False,13,ba3e5efc8a9fe8139f31,13,train
+Chemical:PA450550,PA450550,morphine,"Drug, Metabolite",CN1CC[C@]23c4c5ccc(O)c4O[C@H]2[C@@H](O)C=C[C@H]3[C@H]1C5,ClinPGx,False,14,4978a8f46e095afa07c2,14,validation
+Chemical:PA450555,PA450555,moxifloxacin,Drug,COc1c(N2C[C@@H]3CCCN[C@@H]3C2)c(F)cc2c(=O)c(C(=O)O)cn(C3CC3)c12,ClinPGx,False,3,560966af336bb06efe83,3,test
+Chemical:PA450566,PA450566,mycophenolate mofetil,Drug,COc1c(C)c2c(c(O)c1C/C=C(\C)CCC(=O)OCCN1CCOCC1)C(=O)OC2,ClinPGx,False,16,b3e07b9153f553828514,16,train
+Chemical:PA450572,PA450572,nabumetone,Drug,COc1ccc2cc(CCC(C)=O)ccc2c1,ClinPGx,False,2,d659260a56b713cea85c,2,train
+Chemical:PA450573,PA450573,nadolol,Drug,CC(C)(C)NCC(O)COc1cccc2c1C[C@H](O)[C@H](O)C2,ClinPGx,False,6,8518e4395721833b7878,6,train
+Chemical:PA450576,PA450576,nafcillin,Drug,CCOc1ccc2ccccc2c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,ClinPGx,False,1,5057b9eff11d89cd8be5,1,train
+Chemical:PA450586,PA450586,naloxone,Drug,C=CCN1CC[C@]23c4c5ccc(O)c4O[C@H]2C(=O)CC[C@@]3(O)[C@H]1C5,ClinPGx,False,2,b5c1059827cdc558d8aa,2,train
+Chemical:PA450588,PA450588,naltrexone,Drug,O=C1CC[C@@]2(O)[C@H]3Cc4ccc(O)c5c4[C@@]2(CCN3CC2CC2)[C@H]1O5,ClinPGx,False,10,75975d44041a511d4036,10,train
+Chemical:PA450595,PA450595,naproxen,Drug,COc1ccc2cc(C(C)C(=O)O)ccc2c1,ClinPGx,False,5,e25f5eabae8262c2e43d,5,train
+Chemical:PA450600,PA450600,nateglinide,Drug,CC(C)C1CCC(C(=O)N[C@@H](Cc2ccccc2)C(=O)O)CC1,ClinPGx,False,3,fbf3444a3e9c8dcdddc5,3,train
+Chemical:PA450601,PA450601,nedocromil,Drug,CCCc1c2oc(C(=O)O)cc(=O)c2cc2c(=O)cc(C(=O)O)n(CC)c12,ClinPGx,False,1,c798c932f3391a4f3dd2,1,train
+Chemical:PA450603,PA450603,nefazodone,Drug,CCc1nn(CCCN2CCN(c3cccc(Cl)c3)CC2)c(=O)n1CCOc1ccccc1,ClinPGx,False,4,6677521222479d853493,4,train
+Chemical:PA450606,PA450606,nelfinavir,Drug,Cc1c(O)cccc1C(=O)N[C@@H](CSc1ccccc1)[C@H](O)CN1C[C@H]2CCCC[C@H]2C[C@H]1C(=O)NC(C)(C)C,ClinPGx,False,4,dc12fa2a93aa9f451714,4,train
+Chemical:PA450608,PA450608,neomycin,Drug,NC[C@@H]1O[C@H](O[C@H]2[C@@H](O)[C@H](O[C@@H]3[C@@H](O)[C@H](N)C[C@H](N)[C@H]3O[C@H]3O[C@H](CN)[C@@H](O)[C@H](O)[C@H]3N)O[C@@H]2CO)[C@H](N)[C@@H](O)[C@@H]1O,ClinPGx,False,1,655b6fc1ae4baa7dfda4,1,train
+Chemical:PA450616,PA450616,nevirapine,Drug,Cc1ccnc2c1NC(=O)c1cccnc1N2C1CC1,ClinPGx,False,16,e2f95e0a6707cca1f655,16,train
+Chemical:PA450620,PA450620,nicardipine,Drug,COC(=O)C1=C(C)NC(C)=C(C(=O)OCCN(C)Cc2ccccc2)C1c1cccc([N+](=O)[O-])c1,ClinPGx,False,3,96e2bca98772340e2835,3,train
+Chemical:PA450626,PA450626,nicotine,Drug,CN1CCCC1c1cccnc1,ClinPGx,False,26,5b9b289468be02d118c3,26,validation
+Chemical:PA450631,PA450631,nifedipine,Drug,COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-],ClinPGx,False,4,624ca160e1638351fa0f,4,train
+Chemical:PA450633,PA450633,nimodipine,Drug,COCCOC(=O)C1=C(C)NC(C)=C(C(=O)OC(C)C)C1c1cccc([N+](=O)[O-])c1,ClinPGx,False,2,6b8f33b27cded3f2ef1a,2,train
+Chemical:PA450640,PA450640,nitrofurantoin,Drug,O=C1CN(/N=C\c2ccc([N+](=O)[O-])o2)C(=O)N1,ClinPGx,False,1,add5210c7843c24c6f6b,1,train
+Chemical:PA450644,PA450644,nitroglycerin,Drug,O=[N+]([O-])OCC(CO[N+](=O)[O-])O[N+](=O)[O-],ClinPGx,False,2,0891bdabcbf9e642300e,2,validation
+Chemical:PA450649,PA450649,norepinephrine,"Drug, Biological Intermediate",NC[C@H](O)c1ccc(O)c(O)c1,ClinPGx,False,8,1cc935a7fc46e4e97c11,8,test
+Chemical:PA450651,PA450651,norethindrone,Drug,C#C[C@]1(O)CC[C@H]2[C@@H]3CCC4=CC(=O)CC[C@@H]4[C@H]3CC[C@@]21C,ClinPGx,False,1,e608705bd5bb2de40230,1,train
+Chemical:PA450654,PA450654,norfloxacin,Drug,CCn1cc(C(=O)O)c(=O)c2cc(F)c(N3CCNCC3)cc21,ClinPGx,False,1,51a13d1b35ce84294faf,1,validation
+Chemical:PA450657,PA450657,nortriptyline,Drug,CNCCC=C1c2ccccc2CCc2ccccc21,ClinPGx,False,6,28d0bb34159ee69639e8,6,train
+Chemical:PA450684,PA450684,ofloxacin,Drug,CC1COc2c(N3CCN(C)CC3)c(F)cc3c(=O)c(C(=O)O)cn1c23,ClinPGx,False,1,5a58b7921bfacc7a3f58,1,train
+Chemical:PA450688,PA450688,olanzapine,Drug,Cc1cc2c(s1)=Nc1ccccc1NC=2N1CCN(C)CC1,ClinPGx,False,39,628aca4baa23a120032e,39,train
+Chemical:PA450704,PA450704,omeprazole,Drug,COc1ccc2nc(S(=O)Cc3ncc(C)c(OC)c3C)[nH]c2c1,ClinPGx,False,9,65355663774c57b84300,9,validation
+Chemical:PA450705,PA450705,ondansetron,Drug,Cc1nccn1CC1CCc2c(c3ccccc3n2C)C1=O,ClinPGx,False,4,f3edec8ec3dbf3daef11,4,train
+Chemical:PA450721,PA450721,oseltamivir,Drug,CCOC(=O)C1=C[C@@H](OC(CC)CC)[C@H](NC(C)=O)[C@@H](N)C1,ClinPGx,False,1,5af9dc43ce425eaa65f8,1,train
+Chemical:PA450731,PA450731,oxazepam,Drug,O=C1Nc2ccc(Cl)cc2C(c2ccccc2)=NC1O,ClinPGx,False,5,97038a3eaf6d504800e8,5,train
+Chemical:PA450732,PA450732,oxcarbazepine,Drug,NC(=O)N1c2ccccc2CC(=O)c2ccccc21,ClinPGx,False,10,0395cc5436faeb3886e9,10,train
+Chemical:PA450741,PA450741,oxycodone,Drug,COc1ccc2c3c1O[C@H]1C(=O)CC[C@@]4(O)[C@@H](C2)N(C)CC[C@]314,ClinPGx,False,10,0023f123cdbee99d948e,10,test
+Chemical:PA450761,PA450761,paclitaxel,Drug,CC(=O)O[C@H]1C(=O)[C@@]2(C)[C@H]([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2O,ClinPGx,False,27,6486c8a27d7abe1717f2,27,train
+Chemical:PA450767,PA450767,pamidronate,Drug,NCCC(O)(P(=O)(O)O)P(=O)(O)O,ClinPGx,False,1,31977c7e7a6b46b35451,1,train
+Chemical:PA450774,PA450774,pantoprazole,Drug,COc1ccnc(CS(=O)c2nc3ccc(OC(F)F)cc3[nH]2)c1OC,ClinPGx,False,4,fb043798daea32f04847,4,train
+Chemical:PA450801,PA450801,paroxetine,Drug,Fc1ccc([C@@H]2CCNC[C@H]2COc2ccc3c(c2)OCO3)cc1,ClinPGx,False,16,26215cc26786712880fc,16,train
+Chemical:PA450842,PA450842,penicillin g,Drug,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O,ClinPGx,False,1,8c07d95cef469f4fae55,1,train
+Chemical:PA450873,PA450873,pergolide,Drug,CCCN1C[C@H](CSC)C[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21,ClinPGx,False,1,42b1ddbc07b8a117feea,1,train
+Chemical:PA450877,PA450877,perindopril,Drug,CCC[C@H](N[C@@H](C)C(=O)N1[C@H](C(=O)O)C[C@@H]2CCCC[C@@H]21)C(=O)OCC,ClinPGx,False,4,bc0088af86523cd443f4,4,train
+Chemical:PA450882,PA450882,perphenazine,Drug,OCCN1CCN(CCCN2c3ccccc3Sc3ccc(Cl)cc32)CC1,ClinPGx,False,3,a4f9cc7ed28069de3598,3,train
+Chemical:PA450911,PA450911,phenobarbital,Drug,CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,ClinPGx,False,9,de727e85f2cc47557cc3,9,train
+Chemical:PA450921,PA450921,phenprocoumon,Drug,CCC(c1ccccc1)c1c(O)oc2ccccc2c1=O,ClinPGx,False,7,ae52b3849d9522661f34,7,train
+Chemical:PA450932,PA450932,phenylbutazone,Drug,CCCCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,ClinPGx,False,1,327a2e570542357dc676,1,train
+Chemical:PA450935,PA450935,phenylephrine,Drug,CNC[C@H](O)c1cccc(O)c1,ClinPGx,False,4,ff8d85aa3ed56c01673c,4,train
+Chemical:PA450947,PA450947,phenytoin,Drug,O=C1NC(=O)C(c2ccccc2)(c2ccccc2)N1,ClinPGx,False,12,67d8cc040782f31694ae,12,train
+Chemical:PA450962,PA450962,pilocarpine,Drug,CC[C@@H]1C(=O)OC[C@@H]1Cc1cncn1C,ClinPGx,False,1,fac5d8d1f5b75c454ef9,1,train
+Chemical:PA450965,PA450965,pimozide,Drug,O=c1[nH]c2ccccc2n1C1CCN(CCCC(c2ccc(F)cc2)c2ccc(F)cc2)CC1,ClinPGx,False,1,9f966e22485af24d6003,1,train
+Chemical:PA450966,PA450966,pindolol,Drug,CC(C)NCC(O)COc1cccc2[nH]ccc12,ClinPGx,False,5,3200e21c07d2e884bab5,5,train
+Chemical:PA450970,PA450970,pioglitazone,Drug,CCc1ccc(CCOc2ccc(CC3SC(=O)NC3=O)cc2)nc1,ClinPGx,False,6,f318ed80acac150d0939,6,validation
+Chemical:PA450985,PA450985,piroxicam,Drug,CN1/C(=C(/O)Nc2ccccn2)C(=O)c2ccccc2S1(=O)=O,ClinPGx,False,1,200bb1763a473a2e1e94,1,test
+Chemical:PA451089,PA451089,pravastatin,Drug,CC[C@H](C)C(=O)O[C@H]1C[C@H](O)C=C2C=C[C@H](C)[C@H](CC[C@@H](O)C[C@@H](O)CC(=O)O)[C@H]21,ClinPGx,False,26,16ceb582e94f86ea6455,26,train
+Chemical:PA451096,PA451096,prednisolone,Drug,C[C@]12C=CC(=O)C=C1CC[C@@H]1[C@@H]2[C@@H](O)C[C@@]2(C)[C@H]1CC[C@]2(O)C(=O)CO,ClinPGx,False,5,9b975e5e3d42a4c0979c,5,train
+Chemical:PA451100,PA451100,prednisone,Drug,C[C@]12C=CC(=O)C=C1CC[C@@H]1[C@@H]2C(=O)C[C@@]2(C)[C@H]1CC[C@]2(O)C(=O)CO,ClinPGx,False,13,b86d2f4a5f73999e7ccd,13,train
+Chemical:PA451101,PA451101,prilocaine,Drug,CCCNC(C)C(=O)Nc1ccccc1C,ClinPGx,False,1,423f55ce0383d3c8167d,1,train
+Chemical:PA451103,PA451103,primaquine,Drug,COc1cc(NC(C)CCCN)c2ncccc2c1,ClinPGx,False,6,942369baf9634a446af6,6,train
+Chemical:PA451107,PA451107,probucol,Drug,CC(C)(Sc1cc(C(C)(C)C)c(O)c(C(C)(C)C)c1)Sc1cc(C(C)(C)C)c(O)c(C(C)(C)C)c1,ClinPGx,False,1,a6b999baee99cdbfa6f8,1,train
+Chemical:PA451108,PA451108,procainamide,Drug,CCN(CC)CCNC(=O)c1ccc(N)cc1,ClinPGx,False,2,16fcd0a1e9ba9dc65b2a,2,train
+Chemical:PA451114,PA451114,prochlorperazine,Drug,CN1CCN(CCCN2c3ccccc3Sc3ccc(Cl)cc32)CC1,ClinPGx,False,2,7c228b3ecc3dd8c91b25,2,train
+Chemical:PA451123,PA451123,progesterone,Drug,CC(=O)[C@H]1CC[C@H]2[C@@H]3CCC4=CC(=O)CC[C@]4(C)[C@H]3CC[C@]12C,ClinPGx,False,3,16e624e04e781e7d382f,3,train
+Chemical:PA451124,PA451124,proguanil,Drug,CC(C)N=C(N)/N=C(\N)Nc1ccc(Cl)cc1,ClinPGx,False,3,bd031da5019fe5f7ce5f,3,train
+Chemical:PA451128,PA451128,promethazine,Drug,CC(CN1c2ccccc2Sc2ccccc21)N(C)C,ClinPGx,False,1,3c9fb5c79d0841be4c3b,1,train
+Chemical:PA451131,PA451131,propafenone,Drug,CCCNCC(O)COc1ccccc1C(=O)CCc1ccccc1,ClinPGx,False,4,8ff9f1568dd56e41a863,4,train
+Chemical:PA451141,PA451141,propofol,Drug,CC(C)c1cccc(C(C)C)c1O,ClinPGx,False,4,10bb24efdf4ce649d9a5,4,train
+Chemical:PA451142,PA451142,propoxyphene,Drug,CCC(=O)OC(Cc1ccccc1)(c1ccccc1)C(C)CN(C)C,ClinPGx,False,1,e46840a620d1274c1887,1,train
+Chemical:PA451145,PA451145,propranolol,Drug,CC(C)NCC(O)COc1cccc2ccccc12,ClinPGx,False,8,c83fe2575b52094e5aaa,8,test
+Chemical:PA451156,PA451156,propylthiouracil,Drug,CCCc1cc(=O)[nH]c(=S)[nH]1,ClinPGx,False,1,274711b114d6c63d34bd,1,train
+Chemical:PA451168,PA451168,protriptyline,Drug,CNCCCC1c2ccccc2C=Cc2ccccc21,ClinPGx,False,1,01affab0e63168cb71e4,1,train
+Chemical:PA451182,PA451182,pyrazinamide,Drug,NC(=O)c1cnccn1,ClinPGx,False,5,41bd4f603d4dd14908af,5,test
+Chemical:PA451193,PA451193,pyrimethamine,Drug,CCc1nc(N)nc(N)c1-c1ccc(Cl)cc1,ClinPGx,False,2,8d90ea19ad50e57bb3c5,2,validation
+Chemical:PA451201,PA451201,quetiapine,Drug,OCCOCCN1CCN(C2=Nc3ccccc3Sc3ccccc32)CC1,ClinPGx,False,14,eafc7465638d36d23da1,14,train
+Chemical:PA451205,PA451205,quinapril,Drug,CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1Cc2ccccc2C[C@H]1C(=O)O,ClinPGx,False,1,b631dfe3f61864b1782e,1,train
+Chemical:PA451209,PA451209,quinidine,Drug,C=C[C@H]1CN2CC[C@H]1C[C@@H]2[C@@H](O)c1ccnc2ccc(OC)cc12,ClinPGx,False,6,9479a13449a2f324d9c0,6,train
+Chemical:PA451213,PA451213,quinine,Drug,C=C[C@H]1CN2CCC1C[C@H]2[C@H](O)c1ccnc2ccc(OC)cc12,ClinPGx,False,4,0ae99364e1122f7a7d0a,4,train
+Chemical:PA451216,PA451216,rabeprazole,Drug,COCCCOc1ccnc(CS(=O)c2nc3ccccc3[nH]2)c1C,ClinPGx,False,1,1891669dbcc68d655978,1,train
+Chemical:PA451221,PA451221,raloxifene,Drug,O=C(c1ccc(OCCN2CCCCC2)cc1)c1c(-c2ccc(O)cc2)sc2cc(O)ccc12,ClinPGx,False,5,8a1561fbc50cfbcb3a3d,5,train
+Chemical:PA451224,PA451224,ranitidine,Drug,CN/C(=C\[N+](=O)[O-])NCCSCc1ccc(CN(C)C)o1,ClinPGx,False,2,c3d32abd9d9eef1d35dc,2,train
+Chemical:PA451232,PA451232,remifentanil,Drug,CCC(=O)N(c1ccccc1)C1(C(=O)OC)CCN(CCC(=O)OC)CC1,ClinPGx,False,5,6196267718804c2d4855,5,test
+Chemical:PA451234,PA451234,repaglinide,Drug,CCOc1cc(CC(=O)N[C@@H](CC(C)C)c2ccccc2N2CCCCC2)ccc1C(=O)O,ClinPGx,False,11,94c0eb1ab8231a68db79,11,train
+Chemical:PA451236,PA451236,reserpine,Drug,COC(=O)[C@H]1[C@H]2C[C@@H]3c4[nH]c5cc(OC)ccc5c4CCN3C[C@H]2C[C@@H](OC(=O)c2cc(OC)c(OC)c(OC)c2)[C@@H]1OC,ClinPGx,False,2,38a05c58c6e14772e051,2,train
+Chemical:PA451241,PA451241,ribavirin,Drug,NC(=O)c1ncn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)n1,ClinPGx,False,20,c6119165a4544d84ca90,20,test
+Chemical:PA451249,PA451249,rifabutin,Drug,CO[C@H]1/C=C/O[C@@]2(C)Oc3c(C)c(O)c4c(c3C2=O)C2=NC3(CCN(CC(C)C)CC3)NC2=C(NC(=O)/C(C)=C\C=C\[C@H](C)[C@H](O)[C@@H](C)[C@@H](O)[C@@H](C)[C@H](OC(C)=O)[C@@H]1C)C4=O,ClinPGx,False,1,da7f49c9c1374b99252c,1,train
+Chemical:PA451250,PA451250,rifampin,Drug,CO[C@H]1/C=C/O[C@@]2(C)Oc3c(C)c(O)c4c(c3C2=O)C(=O)/C(=C/NN2CCN(C)CC2)C(=C4O)NC(=O)/C(C)=C\C=C\[C@H](C)[C@H](O)[C@@H](C)[C@@H](O)[C@@H](C)[C@H](OC(C)=O)[C@@H]1C,ClinPGx,False,15,e40266063c8897a1c9b9,15,train
+Chemical:PA451255,PA451255,risedronate,Drug,O=P(O)(O)C(O)(Cc1cccnc1)P(=O)(O)O,ClinPGx,False,1,4e354a35ae33a7752ce4,1,test
+Chemical:PA451257,PA451257,risperidone,Drug,Cc1nc2n(c(=O)c1CCN1CCC(c3noc4cc(F)ccc34)CC1)CCCC2,ClinPGx,False,40,b6ff5dca7e25a91b840e,40,train
+Chemical:PA451258,PA451258,ritodrine,Drug,C[C@H](NCCc1ccc(O)cc1)[C@H](O)c1ccc(O)cc1,ClinPGx,False,2,371d16679a33543fab80,2,train
+Chemical:PA451260,PA451260,ritonavir,Drug,CC(C)c1nc(CN(C)C(=O)N[C@H](C(=O)N[C@@H](Cc2ccccc2)C[C@H](O)[C@H](Cc2ccccc2)NC(=O)OCc2cncs2)C(C)C)cs1,ClinPGx,False,11,d0d551daaf01c59411d8,11,validation
+Chemical:PA451262,PA451262,rivastigmine,Drug,CCN(C)C(=O)Oc1cccc([C@H](C)N(C)C)c1,ClinPGx,False,4,de084a80eace962af11f,4,train
+Chemical:PA451264,PA451264,rizatriptan,Drug,CN(C)CCc1c[nH]c2ccc(Cn3cncn3)cc12,ClinPGx,False,1,6f29a19c33efe45ec93e,1,train
+Chemical:PA451268,PA451268,rofecoxib,Drug,CS(=O)(=O)c1ccc(C2=C(c3ccccc3)C(=O)OC2)cc1,ClinPGx,False,1,d6d8ed63edfab07dd52b,1,train
+Chemical:PA451271,PA451271,ropivacaine,Drug,CCCN1CCCCC1C(=O)Nc1c(C)cccc1C,ClinPGx,False,3,e6eb1a3faede85c69f07,3,train
+Chemical:PA451283,PA451283,rosiglitazone,Drug,CN(CCOc1ccc(CC2SC(=O)NC2=O)cc1)c1ccccn1,ClinPGx,False,5,1b39b9d1f7c63592da8e,5,train
+Chemical:PA451300,PA451300,salmeterol,Drug,OCc1cc(C(O)CNCCCCCCOCCCCc2ccccc2)ccc1O,ClinPGx,False,2,1db244cf9fd893632a0e,2,train
+Chemical:PA451305,PA451305,saquinavir,Drug,CC(C)(C)NC(=O)[C@@H]1CC2CCCCC2CN1C[C@@H](O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(N)=O)NC(=O)c1ccc2ccccc2n1,ClinPGx,False,3,1884c5a83a0134e25f67,3,train
+Chemical:PA451316,PA451316,selegiline,Drug,C#CCN(C)[C@H](C)Cc1ccccc1,ClinPGx,False,3,8275f28eb513164a1e32,3,train
+Chemical:PA451333,PA451333,sertraline,Drug,CN[C@H]1CC[C@@H](c2ccc(Cl)c(Cl)c2)c2ccccc21,ClinPGx,False,8,f0ebe24c2820ebc4794b,8,validation
+Chemical:PA451341,PA451341,sevoflurane,Drug,FCOC(C(F)(F)F)C(F)(F)F,ClinPGx,False,14,d0d25081c935d84d6de3,14,train
+Chemical:PA451344,PA451344,sibutramine,Drug,CC(C)CC(N(C)C)C1(c2ccc(Cl)cc2)CCC1,ClinPGx,False,2,3a5dfbc3a4eab0e289e9,2,train
+Chemical:PA451346,PA451346,sildenafil,Drug,CCCc1nn(C)c2c(=O)nc(-c3cc(S(=O)(=O)N4CCN(C)CC4)ccc3OCC)[nH]c12,ClinPGx,False,6,f37f7aee9633b01a4cca,6,train
+Chemical:PA451363,PA451363,simvastatin,Drug,CCC(C)(C)C(=O)O[C@H]1C[C@@H](C)C=C2C=C[C@H](C)[C@H](CC[C@@H]3C[C@@H](O)CC(=O)O3)[C@H]21,ClinPGx,False,28,1ee12d0cfe40bf37b94d,28,train
+Chemical:PA451365,PA451365,sirolimus,Drug,CO[C@H]1C[C@@H]2CC[C@@H](C)[C@@](O)(O2)C(=O)C(=O)N2CCCC[C@H]2C(=O)O[C@H]([C@H](C)CC2CC[C@@H](O)[C@H](OC)C2)CC(=O)[C@H](C)/C=C(\C)[C@@H](O)[C@@H](OC)C(=O)[C@H](C)C[C@H](C)/C=C/C=C/C=C/1C,ClinPGx,False,6,300751897d7c46b6c95f,6,train
+Chemical:PA451457,PA451457,sotalol,Drug,CC(C)NCC(O)c1ccc(NS(C)(=O)=O)cc1,ClinPGx,False,6,1f5d30f36ada8d813251,6,train
+Chemical:PA451472,PA451472,sparfloxacin,Drug,C[C@@H]1CN(c2c(F)c(N)c3c(=O)c(C(=O)O)cn(C4CC4)c3c2F)C[C@H](C)N1,ClinPGx,False,1,98a5bfa4bdd1b6da3615,1,train
+Chemical:PA451483,PA451483,spironolactone,Drug,CC(=O)S[C@@H]1CC2=CC(=O)CC[C@]2(C)[C@H]2CC[C@@]3(C)[C@@H](CC[C@@]34CCC(=O)O4)[C@H]12,ClinPGx,False,7,46edc81280b6513eaf5e,7,train
+Chemical:PA451494,PA451494,stavudine,Drug,Cc1cn([C@H]2C=C[C@@H](CO)O2)c(=O)[nH]c1=O,ClinPGx,False,4,a17e3cf5eb15d75b5da6,4,test
+Chemical:PA451521,PA451521,succimer,Drug,O=C(O)C(S)C(S)C(=O)O,ClinPGx,False,1,447fdbc314fc08ffba7d,1,train
+Chemical:PA451522,PA451522,succinylcholine,Drug,C[N+](C)(C)CCOC(=O)CCC(=O)OCC[N+](C)(C)C,ClinPGx,False,3,168122ab36303795cd3b,3,validation
+Chemical:PA451527,PA451527,sufentanil,Drug,CCC(=O)N(c1ccccc1)C1(COC)CCN(CCc2cccs2)CC1,ClinPGx,False,5,59e9dc858ab1c96f03db,5,train
+Chemical:PA451536,PA451536,sulfacetamide,Drug,CC(=O)NS(=O)(=O)c1ccc(N)cc1,ClinPGx,False,1,ae0e5c360ace485a5fb4,1,train
+Chemical:PA451539,PA451539,sulfadiazine,Drug,Nc1ccc(S(=O)(=O)Nc2ncccn2)cc1,ClinPGx,False,2,c9161eebdaae1f7ed370,2,train
+Chemical:PA451540,PA451540,sulfadoxine,Drug,COc1ncnc(NS(=O)(=O)c2ccc(N)cc2)c1OC,ClinPGx,False,1,046ec19d6564df71ccee,1,train
+Chemical:PA451542,PA451542,sulfamethazine,Drug,Cc1cc(C)nc(NS(=O)(=O)c2ccc(N)cc2)n1,ClinPGx,False,3,b70a5f6fdf0c8d7144d0,3,train
+Chemical:PA451544,PA451544,sulfamethoxazole,Drug,Cc1cc(NS(=O)(=O)c2ccc(N)cc2)no1,ClinPGx,False,5,d22f483f6a37edb8ecc5,5,train
+Chemical:PA451545,PA451545,sulfanilamide,Drug,Nc1ccc(S(N)(=O)=O)cc1,ClinPGx,False,1,345bd3485155e7abc0fe,1,train
+Chemical:PA451547,PA451547,sulfasalazine,Drug,O=C(O)C1=C/C(=N\Nc2ccc(S(=O)(=O)Nc3ccccn3)cc2)C=CC1=O,ClinPGx,False,8,10503c436b355f1ce684,8,train
+Chemical:PA451550,PA451550,sulfinpyrazone,Drug,O=C1C(CCS(=O)c2ccccc2)C(=O)N(c2ccccc2)N1c1ccccc1,ClinPGx,False,3,d9312245c1ec139a9fcf,3,train
+Chemical:PA451565,PA451565,sulindac,Drug,CC1=C(CC(=O)O)c2cc(F)ccc2C1=Cc1ccc(S(C)=O)cc1,ClinPGx,False,1,a6e271b0879a6c4b2eb7,1,train
+Chemical:PA451566,PA451566,sumatriptan,Drug,CNS(=O)(=O)Cc1ccc2[nH]cc(CCN(C)C)c2c1,ClinPGx,False,8,0a703de4db0ddcc2d563,8,train
+Chemical:PA451578,PA451578,tacrolimus,Drug,C=CC[C@@H]1/C=C(\C)C[C@H](C)C[C@H](OC)[C@H]2O[C@@](O)(C(=O)C(=O)N3CCCC[C@H]3C(=O)O[C@H](/C(C)=C/[C@@H]3CC[C@@H](O)[C@H](OC)C3)[C@H](C)[C@@H](O)CC1=O)[C@H](C)C[C@@H]2OC,ClinPGx,False,23,488815f63f76e067ed05,23,train
+Chemical:PA451581,PA451581,tamoxifen,Drug,CC/C(=C(\c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1,ClinPGx,False,19,5acda16cb277c39c3042,19,train
+Chemical:PA451583,PA451583,tamsulosin,Drug,CCOc1ccccc1OCCN[C@H](C)Cc1ccc(OC)c(S(N)(=O)=O)c1,ClinPGx,False,2,f08f09c0758065ab7501,2,train
+Chemical:PA451605,PA451605,telmisartan,Drug,CCCc1nc2c(C)cc(-c3nc4ccccc4n3C)cc2n1Cc1ccc(-c2ccccc2C(=O)O)cc1,ClinPGx,False,4,1ce1fde53c7e01497317,4,train
+Chemical:PA451608,PA451608,temazepam,"Drug, Metabolite",CN1C(=O)C(O)N=C(c2ccccc2)c2cc(Cl)ccc21,ClinPGx,False,2,4a07b67874adbb7e2e1a,2,train
+Chemical:PA451609,PA451609,temozolomide,Drug,Cn1nnc2c(C(N)=O)ncn2c1=O,ClinPGx,False,3,c285d17579b0442af6f8,3,train
+Chemical:PA451611,PA451611,teniposide,Drug,COc1cc([C@@H]2c3cc4c(cc3[C@@H](O[C@@H]3O[C@@H]5COC(c6cccs6)O[C@H]5[C@H](O)[C@H]3O)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1O,ClinPGx,False,2,ed74f33f86528bec99fd,2,train
+Chemical:PA451612,PA451612,terazosin,Drug,COc1cc2nc(N3CCN(C(=O)C4CCCO4)CC3)nc(N)c2cc1OC,ClinPGx,False,1,c94a61695a214f1b4dbf,1,train
+Chemical:PA451614,PA451614,terbinafine,Drug,CN(C/C=C/C#CC(C)(C)C)Cc1cccc2ccccc12,ClinPGx,False,3,33b2ee7e1ab836c2beb3,3,train
+Chemical:PA451616,PA451616,terbutaline,Drug,CC(C)(C)NCC(O)c1cc(O)cc(O)c1,ClinPGx,False,1,7eb50ebfc79c74dbac41,1,train
+Chemical:PA451619,PA451619,terfenadine,Drug,CC(C)(C)c1ccc(C(O)CCCN2CCC(C(O)(c3ccccc3)c3ccccc3)CC2)cc1,ClinPGx,False,4,2e61b4ad86623e744971,4,train
+Chemical:PA451627,PA451627,testosterone,"Drug, Biological Intermediate",C[C@]12CC[C@H]3[C@@H](CCC4=CC(=O)CC[C@@]43C)[C@@H]1CC[C@@H]2O,ClinPGx,False,2,02f6f3bcbff50bf4dd1e,2,train
+Chemical:PA451640,PA451640,tetracycline,Drug,CN(C)[C@@H]1C(=O)C(C(N)=O)=C(O)[C@@]2(O)C(=O)C3=C(O)c4c(O)cccc4[C@@](C)(O)[C@H]3C[C@@H]12,ClinPGx,False,2,88eda65d99c91bfcee01,2,train
+Chemical:PA451644,PA451644,thalidomide,Drug,O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1,ClinPGx,False,16,076f990333cad32c4cfe,16,train
+Chemical:PA451647,PA451647,theophylline,"Drug, Metabolite",Cn1c(=O)c2[nH]cnc2n(C)c1=O,ClinPGx,False,2,664126eb77bbc0409542,2,train
+Chemical:PA451663,PA451663,thioguanine,Drug,Nc1nc(=S)c2[nH]cnc2[nH]1,ClinPGx,False,7,dac249e5e4e0324d60b7,7,train
+Chemical:PA451666,PA451666,thioridazine,Drug,CSc1ccc2c(c1)N(CCC1CCCCN1C)c1ccccc1S2,ClinPGx,False,3,50d2c89aa143ded1cd32,3,train
+Chemical:PA451668,PA451668,thiotepa,Drug,S=P(N1CC1)(N1CC1)N1CC1,SSI-DDI_DrugBank_derived,True,3,a6a3ca03ab1716566389,3,train
+Chemical:PA451686,PA451686,ticlopidine,Drug,Clc1ccccc1CN1CCc2sccc2C1,ClinPGx,False,7,b4deb2b1185ec63d3ffd,7,train
+Chemical:PA451688,PA451688,tiludronate,Drug,O=P(O)(O)C(Sc1ccc(Cl)cc1)P(=O)(O)O,ClinPGx,False,1,ca4a70fa3a62f868bb11,1,train
+Chemical:PA451690,PA451690,timolol,Drug,CC(C)(C)NC[C@H](O)COc1nsnc1N1CCOCC1,ClinPGx,False,2,d3ec69fc95ba3ab0de77,2,test
+Chemical:PA451698,PA451698,tirofiban,Drug,CCCCS(=O)(=O)N[C@@H](Cc1ccc(OCCCCC2CCNCC2)cc1)C(=O)O,ClinPGx,False,5,55256abf4531cdcc2574,5,train
+Chemical:PA451704,PA451704,tobramycin,Drug,NC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O[C@H]3O[C@H](CO)[C@@H](O)[C@H](N)[C@H]3O)[C@H](N)C[C@@H]2N)[C@H](N)C[C@@H]1O,ClinPGx,False,1,1360351b17dcb29e950c,1,train
+Chemical:PA451718,PA451718,tolbutamide,Drug,CCCCNC(=O)NS(=O)(=O)c1ccc(C)cc1,ClinPGx,False,2,356aff16676a881ca4c1,2,train
+Chemical:PA451728,PA451728,topiramate,Drug,CC1(C)O[C@@H]2[C@@H](CO[C@@]3(COS(N)(=O)=O)OC(C)(C)O[C@@H]23)O1,ClinPGx,False,7,6617af967cd68e3b53d4,7,train
+Chemical:PA451729,PA451729,topotecan,Drug,CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3c(CN(C)C)c(O)ccc3nc2-1,ClinPGx,False,3,148e13976089851bee40,3,train
+Chemical:PA451731,PA451731,toremifene,Drug,CN(C)CCOc1ccc(/C(=C(/CCCl)c2ccccc2)c2ccccc2)cc1,ClinPGx,False,4,ee0e3520c87c78a9fede,4,train
+Chemical:PA451733,PA451733,torasemide,Drug,Cc1cccc(Nc2ccncc2S(=O)(=O)NC(=O)NC(C)C)c1,ClinPGx,False,5,835eafa80da15b5719aa,5,train
+Chemical:PA451735,PA451735,tramadol,Drug,COc1cccc([C@@]2(O)CCCC[C@@H]2CN(C)C)c1,ClinPGx,False,10,686333ec5d9c1fa9a954,10,train
+Chemical:PA451737,PA451737,trandolapril,Drug,CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1[C@H](C(=O)O)C[C@H]2CCCC[C@@H]21,ClinPGx,False,2,0cc4853c9a484bee2c18,2,train
+Chemical:PA451746,PA451746,tretinoin,Drug,CC(C=CC1=C(C)CCCC1(C)C)=CC=CC(C)=CC(=O)O,ClinPGx,False,3,cd3d5f9a84ef65b88d8c,3,train
+Chemical:PA451749,PA451749,triamcinolone,Drug,C[C@]12C=CC(=O)C=C1CC[C@H]1[C@@H]3C[C@@H](O)[C@](O)(C(=O)CO)[C@@]3(C)C[C@H](O)[C@@]12F,ClinPGx,False,2,43dec6a3b53a0a938907,2,train
+Chemical:PA451752,PA451752,triamterene,Drug,Nc1nc(N)c2nc(-c3ccccc3)c(N)nc2n1,ClinPGx,False,3,4b2ffeaa43dc1d8eeea8,3,test
+Chemical:PA451753,PA451753,triazolam,Drug,Cc1nnc2n1-c1ccc(Cl)cc1C(c1ccccc1Cl)=NC2,ClinPGx,False,2,7afe6c5c0bc922d08f62,2,train
+Chemical:PA451771,PA451771,trifluoperazine,Drug,CN1CCN(CCCN2c3ccccc3Sc3ccc(C(F)(F)F)cc32)CC1,ClinPGx,False,1,a1e5d57146bbb6c4b805,1,test
+Chemical:PA451775,PA451775,trifluridine,Drug,O=c1[nH]c(=O)n([C@H]2C[C@H](O)[C@@H](CO)O2)cc1C(F)(F)F,ClinPGx,False,1,76a6532a54f8e949d328,1,test
+Chemical:PA451788,PA451788,trimethoprim,Drug,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,ClinPGx,False,1,a0fed1dee1cc886b4e27,1,train
+Chemical:PA451791,PA451791,trimipramine,Drug,CC(CN(C)C)CN1c2ccccc2CCc2ccccc21,ClinPGx,False,3,85d5644c9f839bf5d397,3,train
+Chemical:PA451799,PA451799,troglitazone,Drug,Cc1c(C)c2c(c(C)c1O)CCC(C)(COc1ccc(CC3SC(=O)NC3=O)cc1)O2,ClinPGx,False,3,50779bcee079d216430e,3,train
+Chemical:PA451835,PA451835,urofollitropin,Drug,CCC(C)C1NC(=O)C(Cc2ccc(O)cc2)NC(=O)C(N)CSSCC(C(=O)N2CCCC2C(=O)NC(CC(C)C)C(=O)NCC(N)=O)NC(=O)C(CC(N)=O)NC(=O)C(C(C)O)NC1=O,ClinPGx,False,1,45e9f57bbff9fcd563ae,1,train
+Chemical:PA451846,PA451846,valproic acid,Drug,CCCC(CCC)C(=O)O,ClinPGx,False,36,d104b6fa2b82b460575a,36,train
+Chemical:PA451848,PA451848,valsartan,Drug,CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)[C@H](C(=O)O)C(C)C,ClinPGx,False,1,280aca1eb98adf39e2e4,1,train
+Chemical:PA451850,PA451850,vancomycin,Drug,CN[C@H](CC(C)C)C(=O)N[C@H]1C(=O)N[C@@H](CC(N)=O)C(=O)N[C@H]2C(=O)N[C@H]3C(=O)N[C@H](C(=O)N[C@H](C(=O)O)c4cc(O)cc(O)c4-c4cc3ccc4O)[C@H](O)c3ccc(c(Cl)c3)Oc3cc2cc(c3O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O[C@H]2C[C@](C)(N)[C@H](O)[C@H](C)O2)Oc2ccc(cc2Cl)[C@H]1O,ClinPGx,False,1,cd55378f7a6940f65af3,1,train
+Chemical:PA451866,PA451866,venlafaxine,Drug,COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1,ClinPGx,False,10,735fefc9cee67392e2d2,10,train
+Chemical:PA451868,PA451868,verapamil,Drug,COc1ccc(CCN(C)CCCC(C#N)(c2ccc(OC)c(OC)c2)C(C)C)cc1OC,ClinPGx,False,9,dedac7de255bd7f24d3a,9,train
+Chemical:PA451877,PA451877,vinblastine,Drug,CC[C@]1(O)C[C@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1,ClinPGx,False,3,ff18b5e1906f085b093f,3,test
+Chemical:PA451879,PA451879,vincristine,Drug,CC[C@]1(O)C[C@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C=O)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@]43[C@@H]65)C2)C1,ClinPGx,False,24,60c08705f47545662d44,24,test
+Chemical:PA451881,PA451881,vinorelbine,Drug,CCC1=CC2CN(C1)Cc1c([nH]c3ccccc13)[C@@](C(=O)OC)(c1cc3c(cc1OC)N(C)[C@H]1[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]4(CC)C=CCN5CC[C@]31[C@@H]54)C2,ClinPGx,False,1,670d5a10c82bd3e06783,1,train
+Chemical:PA451884,PA451884,vitamin a,"Drug, Biological Intermediate",CC1=C(/C=C/C(C)=C/C=C/C(C)=C/CO)C(C)(C)CCC1,ClinPGx,False,1,00ffdeb4a5ae34db60a5,1,train
+Chemical:PA451898,PA451898,vitamin c,Drug,O=C1C(O)=C(O)O[C@@H]1[C@@H](O)CO,ClinPGx,False,2,7a8b9b9a7cb6d7d2de95,2,train
+Chemical:PA451900,PA451900,vitamin e,Drug,Cc1c(C)c2c(c(C)c1O)CC[C@@](C)(CCC[C@H](C)CCC[C@H](C)CCCC(C)C)O2,ClinPGx,False,2,7f704b7c45ecbf046243,2,test
+Chemical:PA451906,PA451906,warfarin,Drug,CC(=O)CC(c1ccccc1)c1c(O)oc2ccccc2c1=O,ClinPGx,False,28,310139a3bf064a40cb85,28,train
+Chemical:PA451946,PA451946,yohimbine,Drug,COC(=O)[C@@H]1[C@H]2C[C@H]3c4[nH]c5ccccc5c4CCN3C[C@@H]2CC[C@@H]1O,ClinPGx,False,4,3b89a2efdd7eaa82dc20,4,test
+Chemical:PA451949,PA451949,zafirlukast,Drug,COc1cc(C(=O)NS(=O)(=O)c2ccccc2C)ccc1Cc1cn(C)c2ccc(NC(=O)OC3CCCC3)cc12,ClinPGx,False,2,8c2555ede47f3b4e3ecf,2,train
+Chemical:PA451954,PA451954,zidovudine,Prodrug,Cc1cn([C@H]2C[C@H](N=[N+]=[N-])[C@@H](CO)O2)c(=O)[nH]c1=O,ClinPGx,False,22,3b61cb07a087c3366528,22,train
+Chemical:PA451955,PA451955,zileuton,Drug,CC(c1cc2ccccc2s1)N(O)C(N)=O,ClinPGx,False,2,67e2d5c25a63637ebe24,2,train
+Chemical:PA451974,PA451974,ziprasidone,Drug,O=C1Cc2cc(CCN3CCN(c4nsc5ccccc45)CC3)c(Cl)cc2N1,ClinPGx,False,2,5c29cdc659aeede5e084,2,train
+Chemical:PA451976,PA451976,zolpidem,Drug,Cc1ccc(-c2nc3ccc(C)cn3c2CC(=O)N(C)C)cc1,ClinPGx,False,2,5198b8add8d628d5f11a,2,train
+Chemical:PA451978,PA451978,zonisamide,Drug,NS(=O)(=O)Cc1noc2ccccc12,ClinPGx,False,3,4105b145dd5dfc3d1fbb,3,train
+Chemical:PA451991,PA451991,benzene,Drug,COc1ccc(S(=O)[O-])cc1,ClinPGx,False,1,53978b9801da2abc6089,1,train
+Chemical:PA451996,PA451996,azacitidine,Drug,Nc1ncn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c(=O)n1,ClinPGx,False,6,3d6e36b1fe7705fccc49,6,train
+Chemical:PA452609,PA452609,aflatoxin b1,Drug,COc1cc2c(c3oc(=O)c4c(c13)CCC4=O)[C@@H]1C=CO[C@@H]1O2,PubChem_provisional,True,1,b822c777370dd0734414,1,validation
+Chemical:PA452610,PA452610,sparteine,Drug,C1CCN2C[C@@H]3C[C@@H](CN4CCCC[C@@H]34)[C@H]2C1,PubChem_provisional,True,1,76b56e5265ed64b57612,1,train
+Chemical:PA452615,PA452615,moclobemide,Drug,O=C(NCCN1CCOCC1)c1ccc(Cl)cc1,ClinPGx,False,1,5eabb2a691c98c05c7f7,1,train
+Chemical:PA452619,PA452619,heroin,Drug,CC(=O)Oc1ccc2c3c1O[C@H]1[C@@H](OC(C)=O)C=C[C@H]4[C@@H](C2)N(C)CC[C@@]341,ClinPGx,False,16,3fd46bd1d5c0bbe2d4b1,16,train
+Chemical:PA452620,PA452620,tegafur,Prodrug,O=c1[nH]c(=O)n(C2CCCO2)cc1F,SSI-DDI_DrugBank_derived,True,3,f03154b3120bf450e09f,3,train
+Chemical:PA452632,PA452632,acenocoumarol,Drug,CC(=O)CC(c1ccc([N+](=O)[O-])cc1)c1c(O)oc2ccccc2c1=O,ClinPGx,False,6,e6b1bc8949dcf9100930,6,train
+Chemical:PA452640,PA452640,imidapril,Drug,CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1C(=O)N(C)C[C@H]1C(=O)O,PubChem_provisional,True,3,4a48812cb51d63c34866,3,train
+Chemical:PA7000,PA7000,sorafenib,Drug,CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1,ClinPGx,False,47,714d8abb0e50edc4e214,47,train

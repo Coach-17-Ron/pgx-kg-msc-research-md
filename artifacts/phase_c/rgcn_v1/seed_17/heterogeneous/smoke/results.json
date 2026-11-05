@@ -1,0 +1,38 @@
+{
+  "experiment": "rgcn_v1",
+  "seed": 17,
+  "condition": "heterogeneous",
+  "best_epoch": 1,
+  "best_validation_metrics": {
+    "MRR": 0.27774606100828664,
+    "Hits@1": 0.17894736842105263,
+    "Hits@5": 0.4105263157894737,
+    "Hits@10": 0.4631578947368421,
+    "Recall@10": 0.2813068656489709,
+    "evaluated_drugs": 95,
+    "total_drugs": 95,
+    "positive_pairs": 396
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.609769052692822,
+      "MRR": 0.27774606100828664,
+      "Hits@1": 0.17894736842105263,
+      "Hits@5": 0.4105263157894737,
+      "Hits@10": 0.4631578947368421,
+      "Recall@10": 0.2813068656489709,
+      "evaluated_drugs": 95,
+      "total_drugs": 95,
+      "positive_pairs": 396
+    }
+  ],
+  "test_labels_accessed": false,
+  "config": {
+    "seed": 17,
+    "condition": "heterogeneous",
+    "epochs": 1,
+    "negatives": 16,
+    "tag": "smoke"
+  }
+}

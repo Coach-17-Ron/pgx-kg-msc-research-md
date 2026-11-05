@@ -1,0 +1,15 @@
+{
+  "seed": 17,
+  "filter": "ClinPGx Disease-Gene associated-only",
+  "source_graph": "artifacts/phase_c/heterogeneous_view_v1/seed_17.pt",
+  "source_node_index": "artifacts/pyg/v5_conservative_seed17_v2/node_index.csv",
+  "source_evidence": "artifacts/split_graphs/v5_cold_drug_targetmasked_v1/seed_17/training_message_passing_edges.csv",
+  "original_directed_edges": 183758,
+  "filtered_directed_edges": 182640,
+  "removed_forward": 559,
+  "removed_reverse": 559,
+  "retained_forward": 3397,
+  "retained_reverse": 3397,
+  "other_relations_unchanged": true,
+  "test_supervision_accessed": false
+}

@@ -1,0 +1,2 @@
+Model,Comparison,Mean_Delta_MRR,SD_Delta_MRR,Seeds
+RGCN,Associated-only minus full,0.0029593766716178083,0.006884631570645039,5

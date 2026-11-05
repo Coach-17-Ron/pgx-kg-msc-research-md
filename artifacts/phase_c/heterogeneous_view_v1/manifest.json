@@ -1,0 +1,187 @@
+{
+  "version": "heterogeneous_view_v1",
+  "relation_vocabulary": [
+    [
+      "Chemical",
+      "ClinPGx_Chemical_to_Chemical",
+      "Chemical"
+    ],
+    [
+      "Chemical",
+      "SSI_DDI",
+      "Chemical"
+    ],
+    [
+      "Chemical",
+      "reverse_ClinPGx_Chemical_to_Chemical",
+      "Chemical"
+    ],
+    [
+      "Chemical",
+      "reverse_SSI_DDI",
+      "Chemical"
+    ],
+    [
+      "Disease",
+      "ClinPGx_Disease_to_Disease",
+      "Disease"
+    ],
+    [
+      "Disease",
+      "ClinPGx_Disease_to_Gene",
+      "Gene"
+    ],
+    [
+      "Disease",
+      "ClinPGx_Disease_to_Haplotype",
+      "Haplotype"
+    ],
+    [
+      "Disease",
+      "ClinPGx_Disease_to_Variant",
+      "Variant"
+    ],
+    [
+      "Disease",
+      "reverse_ClinPGx_Disease_to_Disease",
+      "Disease"
+    ],
+    [
+      "Gene",
+      "ClinPGx_Gene_to_Gene",
+      "Gene"
+    ],
+    [
+      "Gene",
+      "ClinPGx_Gene_to_Haplotype",
+      "Haplotype"
+    ],
+    [
+      "Gene",
+      "ClinPGx_Gene_to_Variant",
+      "Variant"
+    ],
+    [
+      "Gene",
+      "Reactome_membership",
+      "Pathway"
+    ],
+    [
+      "Gene",
+      "STRING_functional",
+      "Gene"
+    ],
+    [
+      "Gene",
+      "reverse_ClinPGx_Disease_to_Gene",
+      "Disease"
+    ],
+    [
+      "Gene",
+      "reverse_ClinPGx_Gene_to_Gene",
+      "Gene"
+    ],
+    [
+      "Gene",
+      "reverse_STRING_functional",
+      "Gene"
+    ],
+    [
+      "Haplotype",
+      "reverse_ClinPGx_Disease_to_Haplotype",
+      "Disease"
+    ],
+    [
+      "Haplotype",
+      "reverse_ClinPGx_Gene_to_Haplotype",
+      "Gene"
+    ],
+    [
+      "Pathway",
+      "reverse_Reactome_membership",
+      "Gene"
+    ],
+    [
+      "Variant",
+      "reverse_ClinPGx_Disease_to_Variant",
+      "Disease"
+    ],
+    [
+      "Variant",
+      "reverse_ClinPGx_Gene_to_Variant",
+      "Gene"
+    ]
+  ],
+  "ddi_mapping": {
+    "forward": [
+      "Chemical",
+      "SSI_DDI",
+      "Chemical"
+    ],
+    "reverse": [
+      "Chemical",
+      "reverse_SSI_DDI",
+      "Chemical"
+    ],
+    "preserve_edge_multiplicity": true
+  },
+  "seeds": [
+    {
+      "seed": 17,
+      "original_relations": 156,
+      "consolidated_relations": 22,
+      "original_directed_edges": 183758,
+      "consolidated_directed_edges": 183758,
+      "ddi_forward_edges": 23022,
+      "ddi_forward_unique_pairs": 22977,
+      "ddi_forward_duplicate_occurrences": 45,
+      "status": "PASS"
+    },
+    {
+      "seed": 29,
+      "original_relations": 158,
+      "consolidated_relations": 22,
+      "original_directed_edges": 181762,
+      "consolidated_directed_edges": 181762,
+      "ddi_forward_edges": 22026,
+      "ddi_forward_unique_pairs": 21961,
+      "ddi_forward_duplicate_occurrences": 65,
+      "status": "PASS"
+    },
+    {
+      "seed": 43,
+      "original_relations": 150,
+      "consolidated_relations": 22,
+      "original_directed_edges": 188462,
+      "consolidated_directed_edges": 188462,
+      "ddi_forward_edges": 25377,
+      "ddi_forward_unique_pairs": 25282,
+      "ddi_forward_duplicate_occurrences": 95,
+      "status": "PASS"
+    },
+    {
+      "seed": 71,
+      "original_relations": 154,
+      "consolidated_relations": 22,
+      "original_directed_edges": 184988,
+      "consolidated_directed_edges": 184988,
+      "ddi_forward_edges": 23630,
+      "ddi_forward_unique_pairs": 23500,
+      "ddi_forward_duplicate_occurrences": 130,
+      "status": "PASS"
+    },
+    {
+      "seed": 101,
+      "original_relations": 140,
+      "consolidated_relations": 22,
+      "original_directed_edges": 182942,
+      "consolidated_directed_edges": 182942,
+      "ddi_forward_edges": 22612,
+      "ddi_forward_unique_pairs": 22522,
+      "ddi_forward_duplicate_occurrences": 90,
+      "status": "PASS"
+    }
+  ],
+  "source_graphs_modified": false,
+  "test_labels_accessed": false
+}

@@ -1,0 +1,12 @@
+Type,drugs,positive_pairs,explicit_negative_pairs,drugs_with_smiles
+Drug,1088,4488,224,777
+Drug Class,103,598,21,0
+Prodrug,18,285,12,15
+Metabolite,62,94,22,39
+"Drug, Biological Intermediate",17,63,4,15
+"Drug, Metabolite",12,58,7,10
+Biological Intermediate,12,10,5,7
+"Metabolite, Biological Intermediate",9,9,0,7
+"Drug, Metabolite, Biological Intermediate",4,4,0,3
+Small Molecule,2,2,0,1
+"Drug, Ion",1,1,0,1

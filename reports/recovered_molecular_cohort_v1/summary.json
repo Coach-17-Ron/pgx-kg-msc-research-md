@@ -1,0 +1,17 @@
+{
+  "total_chemicals": 1341,
+  "original_valid_smiles": 880,
+  "current_valid_smiles": 1043,
+  "newly_recovered": 163,
+  "newly_recovered_with_positive_targets": 150,
+  "all_positive_label_drugs": 1265,
+  "valid_structure_positive_label_drugs": 975,
+  "primary_screening_candidates": 947,
+  "primary_candidate_positive_pairs": 4268,
+  "duplicate_structure_rows": 6,
+  "recovered_provenance_counts": {
+    "PubChem_provisional": 153,
+    "SSI-DDI_DrugBank_derived": 10
+  },
+  "note": "Screening only. Recovered structures remain provisional. No train/validation/test split has been created."
+}

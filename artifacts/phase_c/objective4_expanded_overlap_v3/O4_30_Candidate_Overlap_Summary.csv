@@ -1,0 +1,26 @@
+candidate_number,drug_name,gene_name,retrieved_publications,pmids_in_training_graph,pmids_on_gene_edges
+1,ketanserin,ATP binding cassette subfamily B member 1,4,0,0
+10,sunitinib,cytochrome P450 family 2 subfamily C member 9,2,0,0
+11,omeprazole,cytochrome P450 family 2 subfamily C member 9,61,1,1
+12,fentanyl,potassium voltage-gated channel subfamily H member 2,2,0,0
+13,fludarabine,thymidylate synthetase,1,0,0
+14,celiprolol,adrenoceptor beta 1,30,0,0
+15,ritonavir,solute carrier organic anion transporter family member 1B1,26,9,6
+16,nilotinib,epidermal growth factor receptor,32,0,0
+17,isoproterenol,G protein-coupled receptor kinase 4,3,0,0
+19,acetylcysteine,methylenetetrahydrofolate reductase,6,0,0
+2,nebivolol,ATP binding cassette subfamily B member 1,1,0,0
+20,tamoxifen,potassium voltage-gated channel subfamily H member 2,4,0,0
+21,nimesulide,glucose-6-phosphate dehydrogenase,1,0,0
+23,enalapril,angiotensin II receptor type 1,9,0,0
+25,clarithromycin,nuclear receptor subfamily 1 group I member 2,2,0,0
+26,mifepristone,cytochrome P450 family 3 subfamily A member 5,4,0,0
+28,fluoxetine,catechol-O-methyltransferase,13,2,1
+29,epinephrine,catechol-O-methyltransferase,59,0,0
+3,bepridil,cytochrome P450 family 3 subfamily A member 4,2,0,0
+4,enasidenib,cytochrome P450 family 3 subfamily A member 4,2,0,0
+5,tapentadol,cytochrome P450 family 2 subfamily D member 6,9,0,0
+6,calcein,solute carrier organic anion transporter family member 1B1,1,0,0
+7,droperidol,cytochrome P450 family 2 subfamily D member 6,1,0,0
+8,esmolol,adrenoceptor beta 2,4,0,0
+9,midazolam,cytochrome P450 family 2 subfamily C member 19,62,0,0

@@ -1,0 +1,12 @@
+type_pair,records
+Chemical | Variant,13540
+Chemical | Gene,13466
+Disease | Variant,8712
+Chemical | Haplotype,8230
+Disease | Gene,7912
+Disease | Haplotype,6178
+Gene | Gene,2552
+Gene | Variant,780
+Gene | Haplotype,290
+Chemical | Chemical,88
+Disease | Disease,22

@@ -1,0 +1,11 @@
+{
+  "graph_chemicals": 1341,
+  "drugs_with_any_target_labels": 1328,
+  "drugs_with_positive_targets": 1265,
+  "valid_smiles_with_positive_targets": 825,
+  "primary_screening_candidates": 797,
+  "primary_candidate_positive_pairs": 3980,
+  "duplicate_structure_candidate_rows": 6,
+  "multifragment_molecules": 31,
+  "note": "Exploratory eligibility audit only. No drug-disjoint splits created."
+}

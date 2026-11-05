@@ -1,0 +1,23 @@
+Source node type,Relation,Target node type,Inferred data source,Directed edges
+Chemical,ClinPGx_Chemical_to_Chemical,Chemical,ClinPGx,31
+Chemical,SSI_DDI,Chemical,SSI-DDI,23022
+Chemical,reverse_ClinPGx_Chemical_to_Chemical,Chemical,ClinPGx,31
+Chemical,reverse_SSI_DDI,Chemical,SSI-DDI,23022
+Disease,ClinPGx_Disease_to_Disease,Disease,ClinPGx,11
+Disease,ClinPGx_Disease_to_Gene,Gene,ClinPGx,3956
+Disease,ClinPGx_Disease_to_Haplotype,Haplotype,ClinPGx,3089
+Disease,ClinPGx_Disease_to_Variant,Variant,ClinPGx,4356
+Disease,reverse_ClinPGx_Disease_to_Disease,Disease,ClinPGx,11
+Gene,ClinPGx_Gene_to_Gene,Gene,ClinPGx,1276
+Gene,ClinPGx_Gene_to_Haplotype,Haplotype,ClinPGx,145
+Gene,ClinPGx_Gene_to_Variant,Variant,ClinPGx,390
+Gene,Reactome_membership,Pathway,Reactome,28733
+Gene,STRING_functional,Gene,STRING,26870
+Gene,reverse_ClinPGx_Disease_to_Gene,Disease,ClinPGx,3956
+Gene,reverse_ClinPGx_Gene_to_Gene,Gene,ClinPGx,1276
+Gene,reverse_STRING_functional,Gene,STRING,26870
+Haplotype,reverse_ClinPGx_Disease_to_Haplotype,Disease,ClinPGx,3089
+Haplotype,reverse_ClinPGx_Gene_to_Haplotype,Gene,ClinPGx,145
+Pathway,reverse_Reactome_membership,Gene,Reactome,28733
+Variant,reverse_ClinPGx_Disease_to_Variant,Disease,ClinPGx,4356
+Variant,reverse_ClinPGx_Gene_to_Variant,Gene,ClinPGx,390

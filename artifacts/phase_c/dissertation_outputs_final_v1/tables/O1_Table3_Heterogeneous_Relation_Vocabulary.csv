@@ -1,0 +1,23 @@
+Source node,Relation,Target node
+Chemical,ClinPGx_Chemical_to_Chemical,Chemical
+Chemical,SSI_DDI,Chemical
+Chemical,reverse_ClinPGx_Chemical_to_Chemical,Chemical
+Chemical,reverse_SSI_DDI,Chemical
+Disease,ClinPGx_Disease_to_Disease,Disease
+Disease,ClinPGx_Disease_to_Gene,Gene
+Disease,ClinPGx_Disease_to_Haplotype,Haplotype
+Disease,ClinPGx_Disease_to_Variant,Variant
+Disease,reverse_ClinPGx_Disease_to_Disease,Disease
+Gene,ClinPGx_Gene_to_Gene,Gene
+Gene,ClinPGx_Gene_to_Haplotype,Haplotype
+Gene,ClinPGx_Gene_to_Variant,Variant
+Gene,Reactome_membership,Pathway
+Gene,STRING_functional,Gene
+Gene,reverse_ClinPGx_Disease_to_Gene,Disease
+Gene,reverse_ClinPGx_Gene_to_Gene,Gene
+Gene,reverse_STRING_functional,Gene
+Haplotype,reverse_ClinPGx_Disease_to_Haplotype,Disease
+Haplotype,reverse_ClinPGx_Gene_to_Haplotype,Gene
+Pathway,reverse_Reactome_membership,Gene
+Variant,reverse_ClinPGx_Disease_to_Variant,Disease
+Variant,reverse_ClinPGx_Gene_to_Variant,Gene

@@ -1,0 +1,4 @@
+Case,Drug,Gene,Selected PMID,Incident ClinPGx edges,Edges containing PMID,PMID overlap detected,Independence conclusion
+ketanserin_ABCB1,Ketanserin,ABCB1,24084745,95,0,False,NO SELECTED-PMID OVERLAP DETECTED; INDEPENDENCE NOT PROVEN
+quinapril_ACE,Quinapril,ACE,15526248,40,0,False,NO SELECTED-PMID OVERLAP DETECTED; INDEPENDENCE NOT PROVEN
+iloperidone_EPM2A,Iloperidone,EPM2A,27092952,1,1,True,SELECTED PUBLICATION ALREADY IN GRAPH

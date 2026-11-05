@@ -1,0 +1,16 @@
+seed,split,drugs,structure_groups,positive_pairs,newly_recovered,median_positive_per_drug
+17,test,95,94,389,13,2.0
+17,train,757,755,3483,125,2.0
+17,validation,95,95,396,12,2.0
+29,test,94,94,510,12,2.0
+29,train,756,755,3336,122,2.0
+29,validation,97,95,422,16,2.0
+43,test,94,94,485,12,2.0
+43,train,757,755,3384,117,2.0
+43,validation,96,95,399,21,2.0
+71,test,94,94,389,21,2.0
+71,train,758,755,3524,120,2.0
+71,validation,95,95,355,9,2.0
+101,test,95,94,427,12,2.0
+101,train,757,755,3380,126,2.0
+101,validation,95,95,461,12,2.0

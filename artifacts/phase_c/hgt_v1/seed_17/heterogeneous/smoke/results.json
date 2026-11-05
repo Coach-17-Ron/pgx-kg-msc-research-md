@@ -1,0 +1,38 @@
+{
+  "experiment": "hgt_v1",
+  "seed": 17,
+  "condition": "heterogeneous",
+  "best_epoch": 1,
+  "best_validation_metrics": {
+    "MRR": 0.3012288862529973,
+    "Hits@1": 0.17894736842105263,
+    "Hits@5": 0.42105263157894735,
+    "Hits@10": 0.5263157894736842,
+    "Recall@10": 0.33383370041264776,
+    "evaluated_drugs": 95,
+    "total_drugs": 95,
+    "positive_pairs": 396
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.6290605962276459,
+      "MRR": 0.3012288862529973,
+      "Hits@1": 0.17894736842105263,
+      "Hits@5": 0.42105263157894735,
+      "Hits@10": 0.5263157894736842,
+      "Recall@10": 0.33383370041264776,
+      "evaluated_drugs": 95,
+      "total_drugs": 95,
+      "positive_pairs": 396
+    }
+  ],
+  "test_labels_accessed": false,
+  "config": {
+    "seed": 17,
+    "condition": "heterogeneous",
+    "epochs": 1,
+    "negatives": 16,
+    "tag": "smoke"
+  }
+}

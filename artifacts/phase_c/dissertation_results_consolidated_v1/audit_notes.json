@@ -1,0 +1,21 @@
+{
+  "Five seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "Primary evaluation": "Drug-disjoint",
+  "Single-seed analyses": [
+    "RGCN molecular reliance",
+    "Selected drug-gene case studies"
+  ],
+  "Cautions": [
+    "Five-seed standard deviations are not confidence intervals",
+    "Publication overlap is not independent validation",
+    "Post-training molecular perturbations are not causal explanations",
+    "Graph relation source attribution requires provenance verification"
+  ],
+  "Missing source files": []
+}

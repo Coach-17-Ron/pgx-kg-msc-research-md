@@ -1,0 +1,10 @@
+{
+  "analysis": "Objective 4 literature and graph provenance",
+  "selected_candidates": 30,
+  "publication_records": 130,
+  "distinct_pmids": 126,
+  "training_graph_scope": "Seed-specific retained ClinPGx training message-passing edges",
+  "publication_overlap_limitations": "A PMID match indicates publication reuse or overlap, not necessarily identical drug-gene evidence. A missing match does not prove independence from all underlying graph sources.",
+  "screening_limitations": "Keyword flags are not evidence grades. Manual review and targeted synonym searches remain.",
+  "shortlist_sha256": "455e35fa539f4d5c7d965ea5a83836bf3ccbe76617e9869c745fb8838b3919ac"
+}

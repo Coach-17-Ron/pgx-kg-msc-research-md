@@ -1,0 +1,9 @@
+{
+  "ssi_drugs": 1704,
+  "ssi_valid_smiles": 1704,
+  "clinpgx_graph_chemicals": 1341,
+  "clinpgx_valid_smiles": 880,
+  "exact_structure_match_rows": 568,
+  "candidate_one_to_one_drug_matches": 562,
+  "note": "Exact isomeric canonical SMILES candidates only. No drug identities have been confirmed or merged."
+}

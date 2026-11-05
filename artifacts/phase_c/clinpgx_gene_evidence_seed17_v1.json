@@ -1,0 +1,109 @@
+{
+  "audit": "clinpgx_gene_evidence_v1",
+  "seed": 17,
+  "scope": "Retained nonchemical ClinPGx edges only",
+  "test_supervision_accessed": false,
+  "pmid_parsing_note": "Matches 6-9 digit numeric tokens; not a complete validation of every source PMID format.",
+  "families": {
+    "Disease__Gene": {
+      "edges": 3956,
+      "missing_parseable_pmids": 85,
+      "distinct_parseable_pmids": 5680,
+      "association_states": {
+        "associated": 3397,
+        "ambiguous": 380,
+        "not associated": 179
+      },
+      "evidence_categories_top10": {
+        "ClinicalAnnotation": 2365,
+        "VariantAnnotation": 768,
+        "ClinicalAnnotation,VariantAnnotation": 389,
+        "MultilinkAnnotation": 273,
+        "Literature,MultilinkAnnotation": 64,
+        "ClinicalAnnotation,MultilinkAnnotation": 37,
+        "ClinicalAnnotation,MultilinkAnnotation,VariantAnnotation": 34,
+        "ClinicalAnnotation,Literature,MultilinkAnnotation": 11,
+        "MultilinkAnnotation,VariantAnnotation": 10,
+        "ClinicalAnnotation,Literature,MultilinkAnnotation,VariantAnnotation": 3
+      },
+      "source_ids_complete": true
+    },
+    "Gene__Gene": {
+      "edges": 1276,
+      "missing_parseable_pmids": 661,
+      "distinct_parseable_pmids": 21,
+      "association_states": {
+        "associated": 1276
+      },
+      "evidence_categories_top10": {
+        "Pathway": 1253,
+        "MultilinkAnnotation": 16,
+        "Literature,MultilinkAnnotation": 6,
+        "MultilinkAnnotation,Pathway": 1
+      },
+      "source_ids_complete": true
+    },
+    "Gene__Variant": {
+      "edges": 390,
+      "missing_parseable_pmids": 390,
+      "distinct_parseable_pmids": 0,
+      "association_states": {
+        "associated": 390
+      },
+      "evidence_categories_top10": {
+        "GuidelineAnnotation": 210,
+        "LabelAnnotation": 137,
+        "GuidelineAnnotation,LabelAnnotation": 43
+      },
+      "source_ids_complete": true
+    },
+    "Gene__Haplotype": {
+      "edges": 145,
+      "missing_parseable_pmids": 145,
+      "distinct_parseable_pmids": 0,
+      "association_states": {
+        "associated": 145
+      },
+      "evidence_categories_top10": {
+        "GuidelineAnnotation": 71,
+        "LabelAnnotation": 45,
+        "GuidelineAnnotation,LabelAnnotation": 29
+      },
+      "source_ids_complete": true
+    },
+    "Disease__Variant": {
+      "edges": 4356,
+      "missing_parseable_pmids": 17,
+      "distinct_parseable_pmids": 3607,
+      "association_states": {
+        "associated": 4179,
+        "not associated": 92,
+        "ambiguous": 85
+      },
+      "evidence_categories_top10": {
+        "ClinicalAnnotation": 3907,
+        "VariantAnnotation": 321,
+        "ClinicalAnnotation,VariantAnnotation": 111,
+        "MultilinkAnnotation": 16,
+        "ClinicalAnnotation,MultilinkAnnotation": 1
+      },
+      "source_ids_complete": true
+    },
+    "Disease__Haplotype": {
+      "edges": 3089,
+      "missing_parseable_pmids": 0,
+      "distinct_parseable_pmids": 2315,
+      "association_states": {
+        "associated": 1888,
+        "ambiguous": 706,
+        "not associated": 495
+      },
+      "evidence_categories_top10": {
+        "VariantAnnotation": 1830,
+        "ClinicalAnnotation,VariantAnnotation": 778,
+        "ClinicalAnnotation": 481
+      },
+      "source_ids_complete": true
+    }
+  }
+}
