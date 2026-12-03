@@ -1,0 +1,3 @@
+metric,cells,pooled_restart_sd
+best_MRR,60,0.01451615931235626
+final_MRR,60,0.025530805046425614

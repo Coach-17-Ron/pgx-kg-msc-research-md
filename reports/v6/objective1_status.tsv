@@ -1,0 +1,4 @@
+step	script	status	seconds
+01_entity_registry	scripts/harmonisation/build_entity_registry.py	ok	3
+02_drug_gene_labels	scripts/harmonisation/build_drug_gene_labels.py	ok	2
+03_gene_mapping	scripts/harmonisation/map_clinpgx_to_string.py	FAILED	0
