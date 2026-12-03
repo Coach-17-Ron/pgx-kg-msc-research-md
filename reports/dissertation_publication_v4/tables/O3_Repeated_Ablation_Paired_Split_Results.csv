@@ -1,0 +1,6 @@
+comparison,condition,mean_delta_MRR,split_SD,positive_splits,n_splits
+Full minus no_edges,no_edges,0.010661120245583489,0.01069705763115533,4,5
+Full minus without_ClinPGx,without_ClinPGx,0.006176951372409733,0.006123240024135758,4,5
+Full minus without_STRING,without_STRING,0.004758402729321087,0.006272627310399865,4,5
+Full minus without_Reactome,without_Reactome,0.004109061507174716,0.005696884930035314,5,5
+Full minus without_SSI_DDI,without_SSI_DDI,0.0008866624062188411,0.0011366215187109772,3,5
