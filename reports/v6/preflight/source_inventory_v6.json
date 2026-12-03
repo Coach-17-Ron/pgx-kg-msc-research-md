@@ -1,0 +1,233 @@
+{
+  "generated_utc": "2026-12-03T18:05:28+00:00",
+  "project_root": "/users/kmolepo/PGX_KG_V6",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": "2.8.0+cu126",
+      "torch_geometric": "2.7.0",
+      "rdkit": "2026.03.5",
+      "pandas": "3.0.5",
+      "numpy": "2.5.1",
+      "scipy": "1.18.1"
+    }
+  },
+  "sources": [
+    {
+      "source": "clinpgx_raw",
+      "path": "data/raw/clinpgx",
+      "required": true,
+      "purpose": "ClinPGx download: chemicals, genes, variants, relationships and phenotype annotations",
+      "present": true,
+      "files": [
+        {
+          "path": "data/raw/clinpgx/chemicals.tsv",
+          "bytes": 2754638,
+          "modified_utc": "2026-08-04T21:18:02+00:00",
+          "sha256": "dd8edf5f4414ca42e2bf561a031be73864f9b8b11ed806eee16e07d68ccc255a"
+        },
+        {
+          "path": "data/raw/clinpgx/genes.tsv",
+          "bytes": 11077034,
+          "modified_utc": "2026-08-04T21:18:02+00:00",
+          "sha256": "8427f07cacbac665598add5dbaa06d209bcdca9b16e5160492713dd09f464146"
+        },
+        {
+          "path": "data/raw/clinpgx/phenotypes.tsv",
+          "bytes": 853642,
+          "modified_utc": "2026-08-04T21:18:02+00:00",
+          "sha256": "df5d8a6e4d8f352aec543d1971fa920143a2dbb55abd58fbfb7bcfa00e24392d"
+        },
+        {
+          "path": "data/raw/clinpgx/relationships.tsv",
+          "bytes": 7812575,
+          "modified_utc": "2026-08-04T21:18:03+00:00",
+          "sha256": "45c5f6eb129e6ad8202e3b863c4c545ae88ff7bfe793c0f029a42270f50fb350"
+        },
+        {
+          "path": "data/raw/clinpgx/variants.tsv",
+          "bytes": 3360419,
+          "modified_utc": "2026-08-04T21:18:03+00:00",
+          "sha256": "2f88708c6f42b90e6b2fe93d3ac5139cc24f58ba999c607e393edc909c7add36"
+        }
+      ],
+      "total_bytes": 25858308,
+      "problems": []
+    },
+    {
+      "source": "string_raw",
+      "path": "data/raw/string",
+      "required": true,
+      "purpose": "STRING protein links and alias files",
+      "present": true,
+      "files": [
+        {
+          "path": "data/raw/string/9606.protein.aliases.v12.5.txt.gz",
+          "bytes": 19777800,
+          "modified_utc": "2023-05-31T12:49:08+00:00",
+          "sha256": "b65f730b993ed0c1bd72edf4565d3d425db42861101b29699704810e8f125680"
+        },
+        {
+          "path": "data/raw/string/9606.protein.info.v12.5.txt.gz",
+          "bytes": 1970090,
+          "modified_utc": "2023-05-31T11:47:48+00:00",
+          "sha256": "144de4b0d98c6a7dfde6ddc2591cf88657f27b989eadff4f501450c3ed1f0f1c"
+        },
+        {
+          "path": "data/raw/string/9606.protein.links.detailed.v12.5.txt.gz",
+          "bytes": 103004268,
+          "modified_utc": "2026-08-01T20:33:40+00:00",
+          "sha256": "2c447172e6440e77d019a19ebfc608b9fa9cac6501461b432868f0b0d359ba51"
+        }
+      ],
+      "total_bytes": 124752158,
+      "problems": []
+    },
+    {
+      "source": "reactome_raw",
+      "path": "data/raw/reactome",
+      "required": true,
+      "purpose": "Reactome gene-to-pathway mappings",
+      "present": true,
+      "files": [
+        {
+          "path": "data/raw/reactome/Ensembl2Reactome.txt",
+          "bytes": 191313718,
+          "modified_utc": "2026-10-18T04:24:14+00:00",
+          "sha256": "2244396a5aa7e7e16a217cc941cd8dbef68bb1539025eb205590502ac3589b33"
+        },
+        {
+          "path": "data/raw/reactome/ReactomePathways.txt",
+          "bytes": 1596703,
+          "modified_utc": "2026-10-18T04:47:37+00:00",
+          "sha256": "b8103a50d625ffb6acd18cddffcce0ceb0fdf36b19392d104c32bb1fcc7e2f9f"
+        },
+        {
+          "path": "data/raw/reactome/ReactomePathwaysRelation.txt",
+          "bytes": 635604,
+          "modified_utc": "2026-10-18T04:36:39+00:00",
+          "sha256": "aa3609ee852442899b400bf4817b36311d820883ecd75259ed77531d93d8f1dc"
+        },
+        {
+          "path": "data/raw/reactome/reactome_download_sha256.txt",
+          "bytes": 269,
+          "modified_utc": "2026-10-31T22:16:23+00:00",
+          "sha256": "03acf74b2131137ec0956843e9f2c11a8770748320cd3c7b4c38f11af1c95298"
+        }
+      ],
+      "total_bytes": 193546294,
+      "problems": []
+    },
+    {
+      "source": "ssi_ddi_raw",
+      "path": "data/raw/ssi_ddi/source/data",
+      "required": true,
+      "purpose": "SSI-DDI distribution, including drug_smiles.csv",
+      "present": true,
+      "files": [
+        {
+          "path": "data/raw/ssi_ddi/source/data/Interaction_information.csv",
+          "bytes": 7731,
+          "modified_utc": "2026-10-31T23:01:08+00:00",
+          "sha256": "b2257cc4a528a1d270ba7288067524ac37dc691ee7f5fb5b1a2f86558825d6d9"
+        },
+        {
+          "path": "data/raw/ssi_ddi/source/data/ddi_test.csv",
+          "bytes": 6210588,
+          "modified_utc": "2026-10-31T23:01:08+00:00",
+          "sha256": "469dbfc01030568c5dc13342a8409f71bf6c0462ed9fbab02ad3a94649c4b7b6"
+        },
+        {
+          "path": "data/raw/ssi_ddi/source/data/ddi_training.csv",
+          "bytes": 18731782,
+          "modified_utc": "2026-10-31T23:01:08+00:00",
+          "sha256": "3a6e18e280577d02f7019c17181714a073292850b2ad571ed04b09582b5be414"
+        },
+        {
+          "path": "data/raw/ssi_ddi/source/data/ddi_validation.csv",
+          "bytes": 6353194,
+          "modified_utc": "2026-10-31T23:01:08+00:00",
+          "sha256": "abe5dd9642b1ae1ff49130ef115540b12cfc77473c6df9206f83171bb96f8f49"
+        },
+        {
+          "path": "data/raw/ssi_ddi/source/data/ddis.csv",
+          "bytes": 29964565,
+          "modified_utc": "2026-10-31T23:01:08+00:00",
+          "sha256": "e177db20d13bbeb7c913a9bb400cc19ea238f9cd14a291254f4ad61d23d12ca1"
+        },
+        {
+          "path": "data/raw/ssi_ddi/source/data/drug_smiles.csv",
+          "bytes": 133777,
+          "modified_utc": "2026-10-31T23:01:08+00:00",
+          "sha256": "85e5e33ec5a49ceb1bf097ccb50129e4808fd9574dbd8626e70ea7e47d009fd3"
+        }
+      ],
+      "total_bytes": 61401637,
+      "problems": [],
+      "git_commits": {
+        "data/raw/ssi_ddi/source": "23e958f65f59f689edea8d68a38f944c6d18dc96"
+      }
+    },
+    {
+      "source": "clinpgx_processed",
+      "path": "data/processed/clinpgx_v1",
+      "required": false,
+      "purpose": "Harmonised ClinPGx labels from the v5 run; rebuilt by Objective 1, kept for comparison",
+      "present": false,
+      "files": [],
+      "total_bytes": 0,
+      "problems": []
+    },
+    {
+      "source": "gene_mapping",
+      "path": "data/processed/gene_mapping",
+      "required": false,
+      "purpose": "ClinPGx-to-STRING gene mapping from the v5 run",
+      "present": false,
+      "files": [],
+      "total_bytes": 0,
+      "problems": []
+    },
+    {
+      "source": "molecular_features",
+      "path": "data/processed/v5_molecular_features_v1",
+      "required": false,
+      "purpose": "Morgan fingerprints and descriptors from the v5 run",
+      "present": false,
+      "files": [],
+      "total_bytes": 0,
+      "problems": []
+    },
+    {
+      "source": "master_graph",
+      "path": "artifacts/graphs/clinpgx_string_reactome_ddi_v1",
+      "required": false,
+      "purpose": "Assembled v5 master graph; v6 rebuilds this",
+      "present": false,
+      "files": [],
+      "total_bytes": 0,
+      "problems": []
+    },
+    {
+      "source": "drug_disjoint_splits",
+      "path": "data/splits/v5_cold_drug_v1",
+      "required": false,
+      "purpose": "Five drug-disjoint splits. PRODUCED by step 17 of the rebuild, so absent in a fresh root",
+      "present": false,
+      "files": [],
+      "total_bytes": 0,
+      "problems": []
+    },
+    {
+      "source": "supervision_labels",
+      "path": "data/splits/v5_supervision_v1",
+      "required": false,
+      "purpose": "Per-seed labels. PRODUCED by step 18",
+      "present": false,
+      "files": [],
+      "total_bytes": 0,
+      "problems": []
+    }
+  ]
+}

@@ -99,17 +99,22 @@ SOURCES = [
     (
         "drug_disjoint_splits",
         "data/splits/v5_cold_drug_v1",
-        True,
-        "Five drug-disjoint splits; v6 keeps these as the "
-        "primary evaluation and adds scaffold-disjoint splits",
+        False,
+        "Five drug-disjoint splits. PRODUCED by step 17 of "
+        "the rebuild, so absent in a fresh root",
     ),
     (
         "supervision_labels",
         "data/splits/v5_supervision_v1",
-        True,
-        "Per-seed positive, negative and ambiguous labels",
+        False,
+        "Per-seed labels. PRODUCED by step 18",
     ),
 ]
+
+# Outputs of the rebuild rather than inputs to it.
+SPLIT_OUTPUTS = frozenset(
+    {"drug_disjoint_splits", "supervision_labels"}
+)
 
 PACKAGES = (
     "torch",
@@ -273,6 +278,15 @@ def main():
         "--out", default="reports/v6/preflight",
         help="Where to write the manifest.",
     )
+    parser.add_argument(
+        "--require-splits",
+        action="store_true",
+        help=(
+            "Treat the split and supervision "
+            "directories as required. Use when running "
+            "a downstream stage on its own."
+        ),
+    )
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
@@ -286,6 +300,8 @@ def main():
 
     records = []
     for name, relative, required, purpose in SOURCES:
+        if name in SPLIT_OUTPUTS and args.require_splits:
+            required = True
         record = inventory(
             name, relative, required, purpose, root
         )

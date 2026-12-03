@@ -1,0 +1,6 @@
+seed,condition,retained_edges,removed_edges,retained_chemical_chemical,retained_chemical_biology,held_out_drugs_with_any_edge,chemical_component_connected_to_biology
+17,connected,120154,2721,36431,14897,108,True
+29,connected,119808,3067,36431,14551,105,True
+43,connected,119751,3124,36431,14494,93,True
+71,connected,120482,2393,36431,15225,102,True
+101,connected,119911,2964,36431,14654,104,True
