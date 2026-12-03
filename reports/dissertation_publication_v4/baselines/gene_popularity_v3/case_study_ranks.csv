@@ -1,0 +1,4 @@
+case,gene_node,gene_symbol,popularity_rank,rank_min,rank_max,train_drugs,percentile,rank_1_in_all_splits
+ketanserin - ABCB1,Gene:PA267,ABCB1,1.0,1,1,139.4,0.0582,True
+quinapril - ACE,Gene:PA139,ACE,29.2,25,34,15.0,1.7006,False
+iloperidone - EPM2A,Gene:PA27832,EPM2A,135.8,109,164,5.0,7.9091,False

@@ -1,0 +1,16 @@
+case,gene_node,gene_symbol,seed,popularity_rank,train_drugs
+ketanserin - ABCB1,Gene:PA267,ABCB1,17,1,136
+quinapril - ACE,Gene:PA139,ACE,17,30,15
+iloperidone - EPM2A,Gene:PA27832,EPM2A,17,134,5
+ketanserin - ABCB1,Gene:PA267,ABCB1,29,1,140
+quinapril - ACE,Gene:PA139,ACE,29,28,16
+iloperidone - EPM2A,Gene:PA27832,EPM2A,29,164,4
+ketanserin - ABCB1,Gene:PA267,ABCB1,43,1,143
+quinapril - ACE,Gene:PA139,ACE,43,25,16
+iloperidone - EPM2A,Gene:PA27832,EPM2A,43,132,5
+ketanserin - ABCB1,Gene:PA267,ABCB1,71,1,139
+quinapril - ACE,Gene:PA139,ACE,71,34,14
+iloperidone - EPM2A,Gene:PA27832,EPM2A,71,140,5
+ketanserin - ABCB1,Gene:PA267,ABCB1,101,1,139
+quinapril - ACE,Gene:PA139,ACE,101,29,14
+iloperidone - EPM2A,Gene:PA27832,EPM2A,101,109,6
