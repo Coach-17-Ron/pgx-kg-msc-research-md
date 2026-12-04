@@ -1,0 +1,47 @@
+{
+  "summary": {
+    "drug_name": "tamoxifen",
+    "gene_symbol": "KCNH2",
+    "query": "(\"tamoxifen\"[Title/Abstract]) AND ((\"KCNH2\"[Title/Abstract] OR \"hERG\"[Title/Abstract] OR \"HERG\"[Title/Abstract] OR \"Kv11.1\"[Title/Abstract]) OR \"KCNH2\"[MeSH Terms])",
+    "total_matches": 4,
+    "retrieved": 4,
+    "coverage": 1.0,
+    "with_abstract": 4,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "26926294",
+      "title": "Drug-induced Inhibition and Trafficking Disruption of ion Channels: Pathogenesis of QT Abnormalities and Drug-induced Fatal Arrhythmias.",
+      "abstract": "Risk of severe and fatal ventricular arrhythmias, presenting as Torsade de Pointes (TdP), is increased in congenital and acquired forms of long QT syndromes (LQTS). Drug-induced inhibition of K+ currents, IKs, IKr, IK1, and/or Ito, delay repolarization, prolong QT, and increase the risk of TdP. Drug-induced interference with IKr is the most common cause of acquired LQTS/TdP. Multiple drugs bind to KNCH2-hERG-K+ channels affecting IKr, including antiarrythmics, antibiotics, antivirals, azole-antifungals, antimalarials, anticancer, antiemetics, prokinetics, antipsychotics, and antidepressants. Azithromycin has been recently added to this list. In addition to direct channel inhibition, some drugs interfere with the traffic of channels from the endoplasmic reticulum to the cell membrane, decreasing mature channel membrane density; e.g., pentamidine, geldalamicin, arsenic trioxide, digoxin, and probucol. Other drugs, such as ketoconazole, fluoxetine, norfluoxetine, citalopram, escitalopram, donepezil, tamoxifen, endoxifen, atazanavir, and roxitromycin, induce both direct channel inhibition and impaired channel trafficking. Although many drugs prolong the QT interval, TdP is a rare event. The following conditions increase the risk of drug-induced TdP: a) Disease states/electrolyte levels (heart failure, structural cardiac disease, bradycardia, hypokalemia); b) Pharmacogenomic variables (presence of congenital LQTS, subclinical ion-channel mutations, history of or having a relative with history of drug-induced long QT/TdP); c) Pharmacodynamic and kinetic factors (high doses, women, elderly, metabolism inhibitors, combining two or more QT prolonging drugs, drugs that prolong the QT and increase QT dispersion, and drugs with multiple actions on ion channels). Because most of these conditions are preventable, careful evaluation of risk factors and increased knowledge of drug use associated with repolarization abnormalities are strongly recommended.",
+      "journal": "Current cardiology reviews",
+      "year": "2016",
+      "mesh_terms": "Animals; Arrhythmias, Cardiac; Humans; Ion Channels; Long QT Syndrome; Protein Transport; Torsades de Pointes"
+    },
+    {
+      "PMID": "25680947",
+      "title": "Endoxifen, the active metabolite of tamoxifen, inhibits cloned hERG potassium channels.",
+      "abstract": "The effects of tamoxifen, and its active metabolite endoxifen (4-hydroxy-N-desmethyl-tamoxifen), on hERG currents stably expressed in HEK cells were investigated using the whole-cell patch-clamp technique and an immunoblot assay. Tamoxifen and endoxifen inhibited hERG tail currents at -50mV in a concentration-dependent manner with IC50 values of 1.2 and 1.6\u03bcM, respectively. The steady-state activation curve of the hERG currents was shifted to the hyperpolarizing direction in the presence of endoxifen. The voltage-dependent inhibition of hERG currents by endoxifen increased steeply in the voltage range of channel activation. The inhibition by endoxifen displayed a shallow voltage dependence (\u03b4=0.18) in the full activation voltage range. A fast application of endoxifen induced a reversible block of hERG tail currents during repolarization in a concentration-dependent manner, which suggested an interaction with the open state of the channel. Endoxifen also decreased the hERG current elicited by a 5s depolarizing pulse to +60mV to inactivate the hERG currents, suggesting an interaction with the activated (open and/or inactivated) states of the channels. Tamoxifen and endoxifen inhibited the hERG channel protein trafficking to the plasma membrane in a concentration-dependent manner with endoxifen being more potent than tamoxifen. These results indicated that tamoxifen and endoxifen inhibited the hERG current by direct channel blockage and by the disruption of channel trafficking to the plasma membrane in a concentration-dependent manner. A therapeutic concentration of endoxifen inhibited the hERG current by preferentially interacting with the activated (open and/or inactivated) states of the channel.Copyright \u00a9 2015 Elsevier B.V. All rights reserved.",
+      "journal": "European journal of pharmacology",
+      "year": "2015",
+      "mesh_terms": "Cloning, Molecular; Electrophysiological Phenomena; Ether-A-Go-Go Potassium Channels; HEK293 Cells; Humans; Potassium Channel Blockers; Tamoxifen"
+    },
+    {
+      "PMID": "15120636",
+      "title": "Potent inhibition of human cardiac potassium (HERG) channels by the anti-estrogen agent clomiphene-without QT interval prolongation.",
+      "abstract": "The acquired form of the long-QT syndrome (LQTS) is a major safety consideration for the development and subsequent use of both cardiac and non-cardiac drugs; it is usually associated with pharmacological inhibition of cardiac HERG-encoded potassium channels. Clomiphene is an anti-estrogen agent used extensively in the treatment of infertility and is not associated with a risk of QT interval prolongation, in contrast to a structurally related compound tamoxifen. We describe here a potent inhibitory effect (IC(50) = 0.18 microM) of clomiphene on HERG ionic current (I(HERG)) recorded from a mammalian cell line expressing HERG channels. Inhibition of I(HERG) by clomiphene showed voltage-dependence and developed quickly following membrane depolarisation, indicating contingency of block on HERG channel gating. At 100 nM, clomiphene and the related anti-estrogen tamoxifen produced similar levels of I(HERG) blockade (p > 0.05). Experiments on guinea-pig isolated perfused hearts revealed that, despite its inhibitory action on I(HERG), clomiphene produced no significant effect at 1 microM on uncorrected QT interval (p > 0.1) nor on rate-corrected QT interval (QT(c); p > 0.1 for QT(c) determined using Van de Water's formula). The disparity between clomiphene's potent I(HERG) inhibition and its lack of effect on the QT interval underscores the notion that I(HERG) pharmacology may best be used alongside other screening methods when investigating the QT-prolonging tendency and related cardiotoxicity of non-cardiac drugs.",
+      "journal": "Biochemical and biophysical research communications",
+      "year": "2004",
+      "mesh_terms": "Animals; Cell Line; Clomiphene; Dose-Response Relationship, Drug; Electrocardiography; Electrophysiology; Estrogen Antagonists; Guinea Pigs; Heart; Heart Rate; Humans; Long QT Syndrome; Male; Myocardium; Patch-Clamp Techniques; Potassium Channel Blockers; Potassium Channels; Tamoxifen"
+    },
+    {
+      "PMID": "12827215",
+      "title": "Inhibition of cloned HERG potassium channels by the antiestrogen tamoxifen.",
+      "abstract": "Tamoxifen is a nonsteroidal antiestrogen that is commonly used in the treatment of breast cancer. Although antiestrogenic drugs are generally believed not to cause acquired long QT syndrome (LQTS), concerns have been raised by recent reports of QT interval prolongation associated with tamoxifen treatment. Since blockade of human ether-a-go-go-related gene (HERG) potassium channels is critical in the development of acquired LQTS, we investigated the effects of tamoxifen on cloned HERG potassium channels to determine the electrophysiological basis for the arrhythmogenic potential of this drug. HERG channels were heterologously expressed in Xenopus laevis oocytes, and currents were measured using the two-microelectrode voltage clamp technique. Tamoxifen blocked HERG potassium channels with an IC(50) value of 45.3 microM. Inhibition required channel opening and unblocking occurred very slowly. Analysis of the voltage-dependence of block revealed loss of inhibition at positive membrane potentials, indicating that strong channel inactivation prevented block by tamoxifen. No marked changes in electrophysiological parameters such as voltage-dependence of activation or inactivation, or inactivation time constant could be observed, and block was not frequency-dependent. This study demonstrates that HERG potassium channels are blocked by the antiestrogenic drug tamoxifen. We conclude that HERG current inhibition might be an explanation for the QT interval prolongation associated with this drug.",
+      "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+      "year": "2003",
+      "mesh_terms": "Animals; Cation Transport Proteins; Cloning, Molecular; Estrogen Antagonists; Ether-A-Go-Go Potassium Channels; Oocytes; Patch-Clamp Techniques; Potassium Channel Blockers; Potassium Channels; Potassium Channels, Voltage-Gated; Tamoxifen; Time Factors; Xenopus laevis"
+    }
+  ]
+}

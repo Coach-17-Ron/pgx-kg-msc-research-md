@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "chlorothiazide",
+    "gene_symbol": "ADD1",
+    "query": "(\"chlorothiazide\"[Title/Abstract]) AND ((\"ADD1\"[Title/Abstract] OR \"alpha-adducin\"[Title/Abstract] OR \"adducin\"[Title/Abstract]) OR \"ADD1\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

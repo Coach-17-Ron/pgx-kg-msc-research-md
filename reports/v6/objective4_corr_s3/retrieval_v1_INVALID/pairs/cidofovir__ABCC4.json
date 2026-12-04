@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "drug_name": "cidofovir",
+    "gene_symbol": "ABCC4",
+    "query": "(\"cidofovir\"[Title/Abstract]) AND ((\"ABCC4\"[Title/Abstract]) OR \"ABCC4\"[MeSH Terms])",
+    "total_matches": 1,
+    "retrieved": 1,
+    "coverage": 1.0,
+    "with_abstract": 1,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "17110501",
+      "title": "Functional involvement of multidrug resistance-associated protein 4 (MRP4/ABCC4) in the renal elimination of the antiviral drugs adefovir and tenofovir.",
+      "abstract": "Acyclic nucleotide phosphonates (adefovir, cidofovir, and tenofovir) are eliminated predominantly into the urine, and renal failure is their dose-limiting toxicity, particularly for adefovir and cidofovir. In this study, we examined the involvement of multidrug resistance-associated protein (MRP)4 (ABCC4) in their luminal efflux in the kidney. ATP-dependent uptake of adefovir and tenofovir but not cidofovir was observed only in the membrane vesicles expressing MRP4. The ATP-dependent uptake of adefovir and tenofovir by MRP4 was not saturated at 1 mM. The ATP-dependent uptake of adefovir by membrane vesicles expressing MRP4 was osmotic-sensitive. No ATP-dependent uptake of either agent was observed in the membrane vesicles expressing human MRP2 or breast cancer resistance protein. These nucleotide analogs were given to mice by constant intravenous infusion, and the plasma, urine, and tissue concentrations were determined. The kidney accumulation of adefovir and tenofovir was significantly greater in Mrp4 knockout mice (130 versus 66 and 191 versus 87 pmol/g tissue, respectively); thus, the renal luminal efflux clearance was estimated to be 37 and 46%, respectively, of the control. There was no difference in the fraction of mono- and diphosphorylated forms of adefovir in the kidney between wild-type and Mrp4 knockout mice. In mice, cidofovir was also eliminated via the urine by tubular secretion as well as glomerular filtration. There was no change in the kinetic parameters of cidofovir in Mrp4 knockout mice. Our results suggest that MRP4 is involved in the luminal efflux of both adefovir and tenofovir, but it makes only a limited contribution to the urinary excretion of cidofovir.",
+      "journal": "Molecular pharmacology",
+      "year": "2007",
+      "mesh_terms": "Adenine; Adenosine Triphosphate; Animals; Antiviral Agents; Breast Neoplasms; Drug Resistance, Neoplasm; Female; Humans; Kidney; Mice; Mice, Knockout; Multidrug Resistance-Associated Protein 2; ATP-Binding Cassette, Sub-Family C Proteins; Organophosphonates; Osmosis; Renal Insufficiency; Tenofovir; Tissue Distribution"
+    }
+  ]
+}

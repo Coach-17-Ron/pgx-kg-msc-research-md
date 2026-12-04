@@ -1,0 +1,31 @@
+{
+  "summary": {
+    "drug_name": "trastuzumab deruxtecan",
+    "gene_symbol": "ABCG2",
+    "query": "(\"trastuzumab deruxtecan\"[Title/Abstract]) AND ((\"ABCG2\"[Title/Abstract] OR \"BCRP\"[Title/Abstract]) OR \"ABCG2\"[MeSH Terms])",
+    "total_matches": 2,
+    "retrieved": 2,
+    "coverage": 1.0,
+    "with_abstract": 2,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "41931218",
+      "title": "Sequential Use of Trastuzumab Deruxtecan and Sacituzumab Govitecan in Patients with Breast Cancer: A Pharmacological Approach to Support the Clinical Rationale.",
+      "abstract": "Antibody-drug conjugates (ADCs) represent a major advance in breast cancer therapy, with trastuzumab deruxtecan and sacituzumab govitecan emerging as leading agents targeting distinct tumor antigens and employing different linker-payload designs. Trastuzumab deruxtecan is a second-generation HER2-directed ADC composed of trastuzumab linked via a cleavable tetrapeptide linker to the camptothecin derivative exatecan, a highly potent topoisomerase I inhibitor. Its high drug-to-antibody ratio (DAR 8:1), membrane-permeable payload, and efficient lysosomal release confer strong antitumor activity, including a robust bystander effect in HER2-low tumors. By contrast, sacituzumab govitecan is a TROP-2-targeted ADC conjugated through a hydrolysable CL2A linker to SN-38, the active metabolite of irinotecan. Sacituzumab govitecan features a high DAR (7.6:1) and allows extracellular as well as intracellular release of SN-38, enhancing bystander killing in tumors with heterogeneous TROP-2 expression, while maintaining a favorable toxicity profile due to the lower intrinsic potency of SN-38 relative to exatecan. Since both these ADCs are conjugated to topoisomerase I inhibitors, concerns about potential cross-resistance regarding their sequencing in clinical practice are being raised, and currently there is a lack of predictive biomarkers providing a rational basis for their sequential administration. Resistance mechanisms exhibit significant heterogeneity: resistance to trastuzumab deruxtecan has been associated with mutations in TOPO I and SLX4, impaired lysosomal function, and efflux via ABC transporters. In contrast, resistance to sacituzumab govitecan is linked to overexpression of multidrug resistance proteins, particularly BCRP-mediated efflux. Clinically, trastuzumab deruxtecan has shown substantial efficacy in both HER2-positive and HER2-low breast cancer, whereas sacituzumab govitecan has demonstrated efficacy across triple-negative and hormone receptor-positive/HER2-negative breast cancers. Collectively, these agents highlight how variations in target antigen, linker chemistry, and payload potency impact ADC activity, therapeutic index, and potential strategies for sequential treatment in advanced breast cancer.\u00a9 2026. The Author(s).",
+      "journal": "Drugs",
+      "year": "2026",
+      "mesh_terms": "Humans; Camptothecin; Immunoconjugates; Antibodies, Monoclonal, Humanized; Breast Neoplasms; Trastuzumab; Female; Antigens, Neoplasm; Erb-b2 Receptor Tyrosine Kinases; Antineoplastic Combined Chemotherapy Protocols; Topoisomerase I Inhibitors"
+    },
+    {
+      "PMID": "41548044",
+      "title": "Therapeutic Strategies to Overcome Payload Resistance of Trastuzumab Deruxtecan in HER2-Positive Cancers.",
+      "abstract": "Antibody-drug conjugates (ADCs) are emerging as a promising class of targeted cancer therapy. Trastuzumab deruxtecan (T-DXd), a human epidermal growth factor receptor 2 (HER2)-directed ADC, has demonstrated clinical efficacy in HER2-positive gastric and breast cancers, as well as in HER2-mutant non-small cell lung cancer. However, the development of acquired resistance limits their long-term efficacy. To elucidate the resistance mechanism, we established T-DXd-resistant cell lines derived from HER2-amplified gastric xenografts (N87 acquired resistance [AR]) and leptomeningeal carcinomatosis (Calu-3 AR) lung cancer cells. N87 AR cells exhibited cross-resistance to T-DXd, payload DXd, and topoisomerase I inhibitor SN-38 despite preserved HER2 expression and intact drug internalization. As payload resistance-related molecules, ATP-binding cassette (ABC) transporter ABCG2 and ABCB1 were markedly upregulated in N87 AR and Calu-3 cells, respectively. Inhibition of ABCG2 and ABCB1 in N87 AR and Calu-3 cells, respectively, through siRNA-mediated knockdown restored T-DXd sensitivity in both models. As a strategy to overcome resistance, pharmacological inhibitors of ABCG2 and ABCB1 restored the T-DXd sensitivity of N87 AR and Calu-3 cells, respectively. Moreover, BB-1701, a novel HER2-ADC containing eribulin as a payload, to which N87 AR cells are sensitive, exhibited antitumor effects in N87 AR cells in vitro and in vivo. These findings indicate that ABC transporter-mediated drug efflux is an important mechanism underlying T-DXd resistance in HER2-positive gastric and lung cancer models. Furthermore, our study suggests that both targeting drug efflux pathways and utilizing alternative payloads may be effective strategies for overcoming T-DXd resistance in HER2-positive gastric and lung cancers.\u00a9 2026 The Author(s). Cancer Science published by John Wiley & Sons Australia, Ltd on behalf of Japanese Cancer Association.",
+      "journal": "Cancer science",
+      "year": "2026",
+      "mesh_terms": "Humans; Drug Resistance, Neoplasm; Immunoconjugates; Erb-b2 Receptor Tyrosine Kinases; Animals; Trastuzumab; Cell Line, Tumor; Female; Camptothecin; Stomach Neoplasms; Mice; Xenograft Model Antitumor Assays; ATP Binding Cassette Transporter, Subfamily G, Member 2; Polyether Polyketides; ATP Binding Cassette Transporter, Subfamily B; Neoplasm Proteins; Irinotecan; Lung Neoplasms"
+    }
+  ]
+}

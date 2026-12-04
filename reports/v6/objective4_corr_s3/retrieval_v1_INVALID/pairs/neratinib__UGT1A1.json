@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "neratinib",
+    "gene_symbol": "UGT1A1",
+    "query": "(\"neratinib\"[Title/Abstract]) AND ((\"UGT1A1\"[Title/Abstract]) OR \"UGT1A1\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

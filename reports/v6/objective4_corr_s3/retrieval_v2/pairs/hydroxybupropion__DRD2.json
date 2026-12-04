@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "hydroxybupropion",
+    "gene_symbol": "DRD2",
+    "query_specific": "(\"hydroxybupropion\"[Title/Abstract]) AND (\"DRD2\"[Title/Abstract] OR \"D2DR\"[Title/Abstract])",
+    "query_union": "(\"hydroxybupropion\"[Title/Abstract]) AND (\"DRD2\"[Title/Abstract] OR \"D2DR\"[Title/Abstract] OR \"dopamine receptor D2\"[Title/Abstract] OR \"d(2) dopamine receptor\"[Title/Abstract] OR \"dopamine D2 receptor\"[Title/Abstract] OR \"seven transmembrane helix receptor\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

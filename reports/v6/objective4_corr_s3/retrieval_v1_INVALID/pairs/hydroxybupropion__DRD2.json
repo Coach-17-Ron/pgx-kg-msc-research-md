@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "hydroxybupropion",
+    "gene_symbol": "DRD2",
+    "query": "(\"hydroxybupropion\"[Title/Abstract]) AND ((\"DRD2\"[Title/Abstract]) OR \"DRD2\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

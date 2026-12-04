@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "2-oxo-clopidogrel",
+    "gene_symbol": "PEAR1",
+    "query_specific": "(\"2-oxo-clopidogrel\"[Title/Abstract]) AND (\"PEAR1\"[Title/Abstract] OR \"JEDI\"[Title/Abstract] OR \"MEGF12\"[Title/Abstract])",
+    "query_union": "(\"2-oxo-clopidogrel\"[Title/Abstract]) AND (\"PEAR1\"[Title/Abstract] OR \"JEDI\"[Title/Abstract] OR \"MEGF12\"[Title/Abstract] OR \"platelet endothelial aggregation receptor 1\"[Title/Abstract] OR \"multiple EGF-like domains protein 12\"[Title/Abstract] OR \"multiple EGF-like-domains 12\"[Title/Abstract] OR \"multiple epidermal growth factor-like domains protein 12\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"multiple EGF-like domains protein 12\"[Title/Abstract]; QuotedPhraseNotFound: \"multiple EGF-like-domains 12\"[Title/Abstract]; QuotedPhraseNotFound: \"multiple epidermal growth factor-like domains protein 12\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

@@ -1,0 +1,39 @@
+{
+  "summary": {
+    "drug_name": "isoproterenol",
+    "gene_symbol": "GRK4",
+    "query": "(\"isoproterenol\"[Title/Abstract] OR \"isoprenaline\"[Title/Abstract]) AND ((\"GRK4\"[Title/Abstract] OR \"G protein-coupled receptor kinase 4\"[Title/Abstract]) OR \"GRK4\"[MeSH Terms])",
+    "total_matches": 3,
+    "retrieved": 3,
+    "coverage": 1.0,
+    "with_abstract": 3,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "18190783",
+      "title": "G protein-coupled receptor kinase 4gamma interacts with inactive Galpha(s) and Galpha13.",
+      "abstract": "G protein-coupled receptors (GPCRs) are regulated by multiple families of kinases including GPCR kinases (GRKs). GRK4 is constitutively active towards GPCRs, and polymorphisms of GRK4gamma are linked to hypertension. We examined, through co-immunoprecipitation, the interactions between GRK4gamma and the Galpha and Gbeta subunits of heterotrimeric G proteins. Because GRK4 has been shown to inhibit Galpha(s)-coupled GPCR signaling and lacks a PH domain, we hypothesized that GRK4gamma would interact with active Galpha(s), but not Gbeta. Surprisingly, GRK4gamma preferentially interacts with inactive Galpha(s) and Gbeta to a greater extent than active Galpha(s). GRK4gamma also interacts with inactive Galpha(13) and Gbeta. Functional studies demonstrate that wild-type GRK4gamma, but not kinase-dead GRK4gamma, ablates isoproterenol-mediated cAMP production indicating that the kinase domain is responsible for GPCR regulation. This evidence suggests that binding to inactive Galpha(s) and Gbeta may explain the constitutive activity of GRK4gamma towards Galpha(s)-coupled receptors.",
+      "journal": "Biochemical and biophysical research communications",
+      "year": "2008",
+      "mesh_terms": "Adrenergic beta-Agonists; Animals; Cells, Cultured; G-Protein-Coupled Receptor Kinase 4; GTP-Binding Protein alpha Subunits, G12-G13; GTP-Binding Protein alpha Subunits, Gs; Gene Transfer Techniques; Humans; Immunoprecipitation; Isoproterenol; Protein Binding; Protein Isoforms; Rats; Rats, Inbred WKY; Signal Transduction"
+    },
+    {
+      "PMID": "12810562",
+      "title": "Endogenous G protein-coupled receptor kinase 6 triggers homologous beta-adrenergic receptor desensitization in primary uterine smooth muscle cells.",
+      "abstract": "We previously reported that G protein-coupled receptor kinase (GRK) may contribute to beta-adrenergic receptor (beta-AR) uncoupling occurring just before parturition in rat uterine muscle (myometrium). To identify the GRK involved, we set up in this study a primary cell culture retaining the morphological and functional characteristics of myometrial tissue as well as the in vivo pattern of GRK expression (GRK2, GRK5, and GRK6). In this model, homologous beta-AR desensitization was assessed by an approximately 60% decrease in cAMP production to a subsequent challenge with the beta-agonist, isoproterenol. Desensitization was reduced by 36% with a GRK inhibitor, heparin, and by 31% with a protein kinase A in-hibitor, H89. Using antibodies known to specifically inhibit either GRK2/3 or GRK4-6 families, we demonstrated that only the GRK4-6 family mediated beta-AR desensitization. To discriminate between endogenous GRK5 and GRK6, we attempted to inhibit their action by introducing, into myometrial cells, kinase-dead dominant-negative mutants ((K215R)GRK5 and (K215R)GRK6). Expression of (K215R)GRK6 increased by approximately 70% the cAMP response to isoproterenol without effect on forskolin stimulation. Conversely, expression of (K215R)GRK5 or (K220R)GRK2 had no effect on beta-adrenergic signaling. These results strongly suggest that endogenous GRK6 mediate homologous beta-AR desensitization in myometrial cells.",
+      "journal": "Endocrinology",
+      "year": "2003",
+      "mesh_terms": "Animals; Cells, Cultured; Cyclic AMP-Dependent Protein Kinases; Female; G-Protein-Coupled Receptor Kinase 5; G-Protein-Coupled Receptor Kinases; Gene Expression Regulation, Enzymologic; Muscle, Smooth; Mutagenesis; Myometrium; Phenotype; Pregnancy; Protein Serine-Threonine Kinases; Rats; Rats, Sprague-Dawley; Receptors, Adrenergic, beta; Signal Transduction; beta-Adrenergic Receptor Kinases"
+    },
+    {
+      "PMID": "8755530",
+      "title": "Monoclonal antibodies reveal receptor specificity among G-protein-coupled receptor kinases.",
+      "abstract": "Guanine nucleotide-binding regulatory protein (G protein)-coupled receptor kinases (GRKs) constitute a family of serine/threonine kinases that play a major role in the agonist-induced phosphorylation and desensitization of G-protein-coupled receptors. Herein we describe the generation of monoclonal antibodies (mAbs) that specifically react with GRK2 and GRK3 or with GRK4, GRK5, and GRK6. They are used in several different receptor systems to identify the kinases that are responsible for receptor phosphorylation and desensitization. The ability of these reagents to inhibit GRK- mediated receptor phosphorylation is demonstrated in permeabilized 293 cells that overexpress individual GRKs and the type 1A angiotensin II receptor. We also use this approach to identify the endogenous GRKs that are responsible for the agonist-induced phosphorylation of epitope-tagged beta2- adrenergic receptors (beta2ARs) overexpressed in rabbit ventricular myocytes that are infected with a recombinant adenovirus. In these myocytes, anti-GRK2/3 mAbs inhibit isoproterenol-induced receptor phosphorylation by 77%, while GRK4-6-specific mAbs have no effect. Consistent with the operation of a betaAR kinase-mediated mechanism, GRK2 is identified by immunoblot analysis as well as in a functional assay as the predominant GRK expressed in these cells. Microinjection of GRK2/3-specific mAbs into chicken sensory neurons, which have been shown to express a GRK3-like protein, abolishes desensitization of the alpha2AR-mediated calcium current inhibition. The intracellular inhibition of endogenous GRKs by mAbs represents a novel approach to the study of receptor specificities among GRKs that should be widely applicable to many G-protein-coupled receptors.",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": "1996",
+      "mesh_terms": "Angiotensin II; Animals; Antibodies, Monoclonal; Antibody Specificity; Cell Line; Cells, Cultured; Chickens; Cyclic AMP-Dependent Protein Kinases; G-Protein-Coupled Receptor Kinase 3; G-Protein-Coupled Receptor Kinases; GTP-Binding Proteins; Heart; Heart Ventricles; Humans; Immunoblotting; Isoproterenol; Kinetics; Membrane Proteins; Myocardium; Neurons, Afferent; Phosphorylation; Protein Serine-Threonine Kinases; Rabbits; Receptor Protein-Tyrosine Kinases; Receptors, Cell Surface; Receptors, G-Protein-Coupled; Transfection; beta-Adrenergic Receptor Kinases"
+    }
+  ]
+}

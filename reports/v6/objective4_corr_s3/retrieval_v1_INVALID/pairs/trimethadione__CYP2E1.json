@@ -1,0 +1,71 @@
+{
+  "summary": {
+    "drug_name": "trimethadione",
+    "gene_symbol": "CYP2E1",
+    "query": "(\"trimethadione\"[Title/Abstract]) AND ((\"CYP2E1\"[Title/Abstract]) OR \"CYP2E1\"[MeSH Terms])",
+    "total_matches": 7,
+    "retrieved": 7,
+    "coverage": 1.0,
+    "with_abstract": 7,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "14651673",
+      "title": "Involvement of cytochrome P450 2C9, 2E1 and 3A4 in trimethadione N-demethylation in human microsomes.",
+      "abstract": "Trimethadione (TMO), an antiepileptic drug, may be used as a candidate for estimating hepatic drug-oxidizing activity. While TMO metabolism is mainly catalysed by CYP2C9, CYP2E1 and CYP3A4 the contribution of the different isoforms is unclear. In this study, we determined the percentage contribution of the three CYPs (CYP2C9, CYP2E1 and CYP3A4) to TMO N-demethylation.We used human liver microsomes and human recombinant CYPs expressed in human B-lymphoblast cells and baculovirus-infected insect cells.The mean Km, Vmax and Vmax/Km values of TMO N-demethylation in human microsomes were 3.66 (mm), 503 (pmol/min/mg) and 2.61 (mL/h/mg), respectively. In the microsomes from human B-lymphoblast cells or baculovirus-infected insect cells, CYP 2C9, CYP 2E1 and CYP3A4 exhibited similar Km and higher Vmax in baculovirus-infected insect cells than B-lymphoblast cells. In baculovirus-infected insect cells, CYP2C9, CYP2E1 and CYP3A4 exhibited activities of 32, 286 and 77 pmol/min/pmol CYP, respectively. No CYP activity catalysed by CYP1A2 and 2D6 were detected in the two human cDNA expressed CYP isoforms.TMO is metabolized not only by CYP2E1 but also CYP3A4 and CYP2C9. The order of this metabolism is as follows: CYP2E1 >> CYP3A4 > CYP2C9.",
+      "journal": "Journal of clinical pharmacy and therapeutics",
+      "year": "2003",
+      "mesh_terms": "Anticonvulsants; Aryl Hydrocarbon Hydroxylases; Baculoviridae; Cytochrome P-450 CYP2C9; Cytochrome P-450 CYP2E1; Cytochrome P-450 CYP3A; Cytochrome P-450 Enzyme System; Humans; Microsomes, Liver; Trimethadione"
+    },
+    {
+      "PMID": "10886461",
+      "title": "Cytochrome P450 2E1: its clinical and toxicological role.",
+      "abstract": "Cytochrome (CYP) P450 2E1 is clinically and toxicologically important and it is constitutively expressed in the liver and many other tissues. In contrast to many other CYP isoenzymes, indisputable evidence for a functionally important polymorphism of CYP2E1 in the human population is lacking. CYP2E1 metabolizes a wide variety of chemicals with different structures, in particular small and hydrophobic compounds, including potential cytotoxic and carcinogenic agents. In addition, chlorzoxazone and trimethadione metabolism are good CYP2E1 probes for liver disease in vivo and in vitro. In the future, methods for fully analysing the function of CYP2E1 using knockout mice will be established. This article reviews recent advances in our understanding of the role of human CYP2E1 in drug metabolism.",
+      "journal": "Journal of clinical pharmacy and therapeutics",
+      "year": "2000",
+      "mesh_terms": "Anesthetics; Animals; Chlorzoxazone; Cytochrome P-450 CYP2E1; Ethanol; Humans; Isoenzymes; Noxae; Substrate Specificity; Trimethadione"
+    },
+    {
+      "PMID": "10634315",
+      "title": "The effects of organic solvents on trimethadione n-demethylation in rats.",
+      "abstract": "Many organic solvents are frequently used as support solvents to dissolve chemicals in the study concerning drug metabolism mediated by cytochrome P450. However, some organic solvents used as the support solvents affect the chemical's metabolism. It has been reported that some organic solvents are metabolized by CYP2E1 or inhibit its enzymatic reaction. In this study we investigated the effects of organic solvents, such as acetonitrile (AN), dimethylsulfoxide (DMSO), ethanol (EtOH), methanol (MeOH), polyethylene glycol (PEG) and propylene glycol (PG) on TMO (trimethadione) metabolism, which is mainly mediated by CYP2E1 in the rat. In the in vivo study, male SD rats were pretreated with an organic solvent intraperitoneally at a dosage of 0.5, 1 or 2 mmol/kg 1 hour before TMO administration orally at the dose of 4 mg/kg. After 2 hours, serum concentrations of TMO and DMO were determined by gas chromatography/flame detection (CG/FTD) and the serum DMO/TMO ratio was employed for assessment of the metabolic capacity of TMO. In the in vitro study, hepatic microsomal fraction was used as an enzyme source of TMO N-demethylase and enzyme activities were determined by the production of DMO. Pretreatment with DMSO and PG decreased the DMO/TMO ratio in a dose-related manner in vivo study. Furthermore, in vitro study TMO N-demethylase activity was inhibited by DMSO, EtOH and PG with different potency in a concentration related manner. However, no remarkable effects were observed by AN or PEG both in vivo and in vitro study. These results indicated that there are variations in the inhibitory effects of these organic solvents on CYP2E1-mediated metabolism and AN and PEG will be useful solvents to dissolve chemicals in the metabolic study mainly mediated by CYP2E1.",
+      "journal": "Research communications in molecular pathology and pharmacology",
+      "year": "1999",
+      "mesh_terms": "Animals; Anticonvulsants; Cytochrome P-450 CYP2E1; Dimethadione; Injections, Intraperitoneal; Male; Microsomes, Liver; Oxidoreductases, N-Demethylating; Rats; Rats, Sprague-Dawley; Solvents; Trimethadione"
+    },
+    {
+      "PMID": "9879636",
+      "title": "Trimethadione metabolism by human liver cytochrome P450: evidence for the involvement of CYP2E1.",
+      "abstract": "1. Caucasian liver samples were used in this study. N-demethylation of trimethadione (TMO) to dimethadione (DMO) was monitored in the presence of chemical inhibitors of CYPs, such as fluconazole, quinidine, dimethyl-nitrosamine, acetaminophen, phenacetin, chlorzoxazone and mephenytoin. Trimethadione N-demethylation was selectively inhibited by dimethylnitrosamine and chlorzoxazone (> 50%) and weakly inhibited by tolbutamide (12%) and fluconazole (22%), whereas other inhibitors showed no effect. This result suggested that TMO metabolism to DMO is mainly mediated by CYP2E1 and marginally by CYP2C and CYP3A4. 2. Fifteen human livers were screened and interindividual variability of TMO N-demethylation activity was 3-fold. Chlorzoxazone 6-hydroxylation activity was also measured and both activities were significantly correlated (r=0.735, p < 0.01). 3. DMO production by human cDNA expressed CYP enzymes was observed mainly for CYP2E1 (10.8 nmol/tube), marginally for CYP2C8 (0.22 nmol/tube) and not detectable for other CYP enzymes. 4. These results indicate that TMO metabolism is primarily catalysed by CYP2E1 and that trimethadione would be a suitable selective probe drug for the estimation of human CYP2E1 activity in vivo.",
+      "journal": "Xenobiotica; the fate of foreign compounds in biological systems",
+      "year": "1998",
+      "mesh_terms": "Anticonvulsants; Chlorzoxazone; Cytochrome P-450 CYP2E1; Cytochrome P-450 CYP2E1 Inhibitors; Cytochrome P-450 Enzyme Inhibitors; Cytochrome P-450 Enzyme System; Enzyme Inhibitors; Humans; In Vitro Techniques; Inactivation, Metabolic; Isoenzymes; Liver; Methylation; Microsomes, Liver; Trimethadione"
+    },
+    {
+      "PMID": "9548204",
+      "title": "In vivo function tests of hepatic drug-oxidizing capacity in patients with liver disease.",
+      "abstract": "Aminopyrine, antipyrine and trimethadione have been widely used for some time as probe drugs to assess non-selective P450 liver function. They have proved useful in evaluating pre- and post-operative liver function when performing surgery, transplantations, etc., in addition to a general evaluation of liver function and drug interactions. Progress has recently been made both in these non-selective P450 function tests and in the analysis of drug-metabolizing enzymes at a molecular level, which has resulted in more selective P450 function tests. The caffeine (CYP1 A2), chlorzoxazone (CYP2E1), lidocaine (CYP3 A) and midazolam (CYP3 A) function tests and the erythromycin breath test (CYP3 A) are currently being used as specific probes. The future use of these tests needs to be discussed in terms of potential clinical implications.",
+      "journal": "Journal of clinical pharmacy and therapeutics",
+      "year": "1997",
+      "mesh_terms": "Aminopyrine; Antipyrine; Breath Tests; Caffeine; Chlorzoxazone; Cytochrome P-450 CYP1A2; Cytochrome P-450 CYP2E1; Cytochrome P-450 Enzyme System; Erythromycin; Humans; Liver Diseases; Liver Function Tests; Trimethadione"
+    },
+    {
+      "PMID": "8865369",
+      "title": "Trimethadione N-demethylation by rat liver CYP2E1 in vitro.",
+      "abstract": "Trimethadione (TMO) is a model drug utilized for estimation of hepatic metabolism in clinical studies, and it was reported that TMO N-demethylase activity was inhibited by CYP2E1 inhibitors and substrates in rat in vivo. This study was performed to investigate the involvement of the CYP2E1 subfamily on TMO N-demethylation in vitro and to clarify these inhibitory mechanisms. The effects of acetone (AC), imidazole (IM) and N-nitrosodimethylamine (NDA) on TMO N-demethylation were studied in vitro. Rat hepatic microsomal fractions were employed as the enzyme source of TMO N-demethylase and the activity was determined by the production of dimethadione (DMO). DMO was analyzed by a GC/FTD equipped with a narrow-bore capillary column. TMO N-demethylation was biphasic by the graphic analysis of Eadie-Hofstee plots; this suggests the involvement of at least two enzymes in TMO metabolism in the rat. The kinetic parameters for the formation of DMO were analyzed graphically using double-reciprocal plots. The apparent K(m1), K(m2) and Vmax1, Vmax2 values for DMO formation were 4, 20 mM and 182, 595 pmol/mg protein/min, respectively. AC and IM inhibited TMO N-demethylase activity competetively. However, mixed inhibition kinetics was observed by NDA. Furthermore, TMO N-demethylase activity was inhibited by antiserum to CYP2E1 by 62% and CYP3A2 by 46%. These results indicate that the CYP2E1 subfamily is the major enzyme involved in TMO N-demethylation in rat in vitro although the CYP3A2 is also involved in this transformation.",
+      "journal": "Research communications in molecular pathology and pharmacology",
+      "year": "1996",
+      "mesh_terms": "Animals; Chromatography, Gas; Cytochrome P-450 CYP2E1; Liver; Male; Methylation; Rats; Rats, Sprague-Dawley; Substrate Specificity; Trimethadione"
+    },
+    {
+      "PMID": "7749652",
+      "title": "The effects of inhibitors and substrates of different types of cytochrome P450 isozymes on serum dimethadione/trimethadione ratio in rats in vivo.",
+      "abstract": "Trimethadione(TMO) is regarded as a model drug for estimating the hepatic drug oxidative capacity in vivo. However, the P450 isozymes that are responsible for TMO N-demethylation have not been identified clearly yet. This study was designed to determine these P450 isozymes that participate in the TMO N-demethylation in vivo by employing several typical P450 inhibitors and substrates. Male Sprague-Dawley(SD) rats were pretreated with P450 inhibitors or substrates before TMO(100mg/kg, p.o.) treatment. Serum dimethadione(DMO)/TMO ratios were employed for the assessment of metabolic capacity toward TMO. Pretreatment with imidazole and acetone significantly decreased the DMO/TMO ratios in a dose related manner. Weaker inhibitory effects were observed with SKF525A. However, pretreatment with alpha-naphthoflavone, quinine, debrisoquine, triacetyloleandomycin and lauric acid did not affect the ratios. These results suggest that various forms of P450 are involved in TMO metabolism to some extent and that CYP2E1 is attributed to major P450 isozyme for TMO N-demethylation in vivo.",
+      "journal": "Research communications in molecular pathology and pharmacology",
+      "year": "1995",
+      "mesh_terms": "Animals; Cytochrome P-450 Enzyme Inhibitors; Dimethadione; Enzyme Inhibitors; Isoenzymes; Male; Rats; Rats, Sprague-Dawley; Substrate Specificity; Trimethadione"
+    }
+  ]
+}

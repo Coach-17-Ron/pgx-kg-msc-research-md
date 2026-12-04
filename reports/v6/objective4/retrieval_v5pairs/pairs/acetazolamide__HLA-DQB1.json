@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "acetazolamide",
+    "gene_symbol": "HLA-DQB1",
+    "query": "(\"acetazolamide\"[Title/Abstract]) AND ((\"HLA-DQB1\"[Title/Abstract] OR \"HLA DQB1\"[Title/Abstract] OR \"HLA-DQ\"[Title/Abstract]) OR \"HLA-DQB1\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

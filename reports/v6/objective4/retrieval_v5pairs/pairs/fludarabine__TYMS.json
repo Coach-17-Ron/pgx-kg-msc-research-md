@@ -1,0 +1,31 @@
+{
+  "summary": {
+    "drug_name": "fludarabine",
+    "gene_symbol": "TYMS",
+    "query": "(\"fludarabine\"[Title/Abstract]) AND ((\"TYMS\"[Title/Abstract] OR \"thymidylate synthase\"[Title/Abstract] OR \"thymidylate synthetase\"[Title/Abstract]) OR \"TYMS\"[MeSH Terms])",
+    "total_matches": 2,
+    "retrieved": 2,
+    "coverage": 1.0,
+    "with_abstract": 2,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "18945750",
+      "title": "Identification of TIGAR in the equilibrative nucleoside transporter 2-mediated response to fludarabine in chronic lymphocytic leukemia cells.",
+      "abstract": "The nucleoside analogue fludarabine is used in the treatment of chronic lymphocytic leukemia. It triggers p53-mediated apoptosis, although the mutational status of p53 does not fully account for heterogeneity in responsiveness to treatment. The aim of this study was to identify new genes implicated in fludarabine action as well as to determine the role of equilibrative nucleoside transporters (ENT) in the transcriptomic response triggered by this drug in chronic lymphocytic leukemia cells bearing wild type p53.We performed gene expression profiling in cells from two fludarabine-sensitive and two fludarabine-resistant cases of chronic lymphocytic leukemia treated with fludarabine either in the presence or the absence of nitrobenzylthioinosine, a hENT1-specific blocker. Twenty selected fludarabine-inducible genes were validated using Taqman low-density arrays in cells from 20 chronic lymphocytic leukemia patients with the same experimental design.Sixteen of the twenty genes (DDB2, GADD45A, TYMS, BAX, TIGAR, FAS, TNFSF7, TNFSF9, CCNG1, CDKN1A, MDM2, SESN1, MAP4K4, PPM1D, OSBPL3 and WIG1) correlated with the ex vivo sensitivity of chronic lymphocytic leukemia cells to fludarabine, TIGAR (TP53-induced glycolysis and apoptosis regulator) being the gene that showed the strongest correlation (p<0.0001; r2= 0.6022).We observed that the transcriptomic response was weakly sensitive to the hENT1 blocker nitrobenzylthioinosine. Interestingly, we also found a correlation between hENT2 expression and induction of TIGAR after fludarabine treatment.We demonstrate a correlation between the recently described p53-inducible apoptosis gene TIGAR and both sensitivity to fludarabine and hENT2 expression in chronic lymphocytic leukemia cells. These results, as well as the variability in fludarabine response among chronic lymphocytic leukemia patients with wild type p53, support the major role of hENT2 in the uptake of fludarabine into chronic lymphocytic leukemia cells.",
+      "journal": "Haematologica",
+      "year": "2008",
+      "mesh_terms": "Adult; Aged; Aged, 80 and over; Apoptosis Regulatory Proteins; Equilibrative-Nucleoside Transporter 2; Female; Gene Expression Profiling; Humans; Intracellular Signaling Peptides and Proteins; Leukemia, Lymphocytic, Chronic, B-Cell; Male; Middle Aged; Phosphoric Monoester Hydrolases; Tumor Cells, Cultured; Vidarabine"
+    },
+    {
+      "PMID": "10496350",
+      "title": "Involvement of bcl-2 and p21waf1 proteins in response of human breast cancer cell clones to Tomudex.",
+      "abstract": "Mechanisms of resistance to Tomudex include increased thymidylate synthase activity, as well as reduced intracellular drug uptake and polyglutamation. However, little is known about other mechanisms of resistance, such as a possible protection against Tomudex-induced apoptosis mediated by bcl-2. We transfected the MDA-MB-435 human breast cancer cell line, which is characterized by a mutated p53 gene, with cDNA of the bcl-2 gene and generated two clones (MDA-bcl4 and MDA-bcl7) characterized by bcl-2 expression twofold and fourfold that observed in the control cell clone (MDAneo). A concomitant overexpression of p21wafl was also detected in the MDA-bcl7 clone. The MDA-bcl4 clone was three times more resistant to a 24-h Tomudex exposure than the MDAneo clone, whereas the MDA-bcl7 clone was as sensitive to Tomudex as the control cell clone. A lower sensitivity of the MDA-bcl4 clone than MDAneo and MDA-bcl7 clones to 5-fluorouracil and gemcitabine was also observed. No significant difference was noted in the susceptibility of clones to fludarabine and methothrexate. Basal levels of thymidylate synthase activity were superimposable in the three clones. Tomudex induced a marked accumulation of cells in the S phase in all the clones. However, an apoptotic hypodiploid DNA peak and the characteristic nuclear morphology of apoptosis were observed only in the MDA-bcl7 clone after exposure to Tomudex. No difference in the treatment-induced modulation of proteins involved in cell cycle progression (cyclin A, cdk2, pRB, E2F-1) and apoptosis (bcl-2, bax) was observed in the three clones. The only exception was that the expression of p21wafl in the MDA-bcl4 clone was inducible at a Tomudex concentration much higher than that required to induce the protein in the other clones. Overall, the results indicate that bcl-2 and p21wafl proteins concur in determining the cellular profile of sensitivity/resistance to Tomudex.",
+      "journal": "British journal of cancer",
+      "year": "1999",
+      "mesh_terms": "Antimetabolites, Antineoplastic; Antineoplastic Agents; Apoptosis; Breast Neoplasms; Cell Cycle; Cell Division; Clone Cells; Cyclin-Dependent Kinase Inhibitor p21; Cyclins; Drug Resistance, Neoplasm; Flow Cytometry; Fluorescent Antibody Technique; Genes, p53; Humans; Proto-Oncogene Proteins c-bcl-2; Quinazolines; Thiophenes; Thymidylate Synthase; Transfection; Tumor Cells, Cultured"
+    }
+  ]
+}

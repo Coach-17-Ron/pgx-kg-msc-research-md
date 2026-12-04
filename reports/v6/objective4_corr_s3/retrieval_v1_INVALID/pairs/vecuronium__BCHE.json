@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "vecuronium",
+    "gene_symbol": "BCHE",
+    "query": "(\"vecuronium\"[Title/Abstract]) AND ((\"BCHE\"[Title/Abstract]) OR \"BCHE\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

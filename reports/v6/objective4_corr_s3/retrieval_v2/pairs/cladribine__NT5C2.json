@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "drug_name": "cladribine",
+    "gene_symbol": "NT5C2",
+    "query_specific": "(\"cladribine\"[Title/Abstract]) AND (\"NT5C2\"[Title/Abstract] OR \"NT5B\"[Title/Abstract] OR \"PNT5\"[Title/Abstract] OR \"SPG45\"[Title/Abstract] OR \"SPG65\"[Title/Abstract] OR \"cN-II\"[Title/Abstract])",
+    "query_union": "(\"cladribine\"[Title/Abstract]) AND (\"NT5C2\"[Title/Abstract] OR \"NT5B\"[Title/Abstract] OR \"PNT5\"[Title/Abstract] OR \"SPG45\"[Title/Abstract] OR \"SPG65\"[Title/Abstract] OR \"cN-II\"[Title/Abstract] OR \"cytosolic purine 5'-nucleotidase\"[Title/Abstract] OR \"5'-nucleotidase (purine), cytosolic type B\"[Title/Abstract] OR \"IMP-specific 5'-NT\"[Title/Abstract] OR \"cytosolic IMP/GMP-specific 5'-nucleotidase\"[Title/Abstract] OR \"cytosolic nucleoside phosphotransferase 5'N\"[Title/Abstract] OR \"epididymis secretory sperm binding protein\"[Title/Abstract] OR \"high Km 5'-nucleotidase\"[Title/Abstract] OR \"spastic paraplegia 45 (autosomal recessive)\"[Title/Abstract] OR \"5'-nucleotidase, cytosolic II\"[Title/Abstract])",
+    "warnings": "QuotedPhraseNotFound: \"5'-nucleotidase (purine), cytosolic type B\"[Title/Abstract]; QuotedPhraseNotFound: \"IMP-specific 5'-NT\"[Title/Abstract]; QuotedPhraseNotFound: \"PNT5\"[Title/Abstract]; QuotedPhraseNotFound: \"cytosolic IMP/GMP-specific 5'-nucleotidase\"[Title/Abstract]; QuotedPhraseNotFound: \"cytosolic nucleoside phosphotransferase 5'N\"[Title/Abstract]; QuotedPhraseNotFound: \"spastic paraplegia 45 (autosomal recessive)\"[Title/Abstract]",
+    "total_matches": 5,
+    "total_specific": 5,
+    "broad_only_matches": 0,
+    "retrieved": 5,
+    "coverage": 1.0,
+    "with_abstract": 5,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "33851318",
+      "title": "Different Susceptibility of T and B Cells to Cladribine Depends On Their Levels of Deoxycytidine Kinase Activity Linked to Activation Status.",
+      "abstract": "Deoxycytidine kinase (dCK) and 5' deoxynucleotidase (NT5C2) are involved in metabolism of cladribine (2CdA), the immunomodulatory drug for multiple sclerosis; by mediating phosphorylation (activation) or phosphorolysis (deactivation) of 2CdA, respectively, these enzymes promote or prevent its accumulation in the cell, which leads to cell death. In particular, lymphocytes which present with a high intracellular dCK/NT5C2 ratio are more sensitive to 2CdA than other immune cells. We aim at determining if the expression of these enzymes and/or their activity differ in specific progenitor and mature immune cells and are influenced by cellular activation and/or exposure to 2CdA. Flow cytometry analysis showed no difference in dCK/NT5C2 ratio in progenitor and mature immune cells. 2CdA induced apoptosis in stimulated T and B cells and unstimulated B cells. dCK expression was enhanced by 2CdA at mRNA and protein levels in activated T cells and mRNA level in activated B cells. dCK activity, measured through an in-house luminescence release enzyme assay was higher in activated T and B cells, and such an increase was abrogated in activated B cells, but not T cells, upon exposure to 2CdA. These results reveal an important relationship between dCK activity and the effect of 2CdA on B and T cells, according to their activation status. Further study is warranted to evaluate whether dCK activity could, in the future, be a suitable predictive biomarker of lymphocyte response to 2CdA.\u00a9 2021. The Author(s).",
+      "journal": "Journal of neuroimmune pharmacology : the official journal of the Society on NeuroImmune Pharmacology",
+      "year": "2022",
+      "mesh_terms": "Cladribine; Deoxycytidine Kinase",
+      "matched_tier": "specific"
+    },
+    {
+      "PMID": "25656700",
+      "title": "The purine analog fludarabine acts as a cytosolic 5'-nucleotidase II inhibitor.",
+      "abstract": "For several years the IMP/GMP-preferring cytosolic 5'-nucleotidase II (cN-II) has been considered as a therapeutic target in oncology. Indeed, various reports have indicated associations between cN-II expression level and resistance to anticancer agents in several cancer cell lines and in patients affected with neoplasia, mainly by hematologic malignancies. In this paper we present evidence showing that, among the commonly used cytotoxic nucleoside analogs, fludarabine can act as a cN-II inhibitor. In vitro studies using the wild type recombinant cN-II demonstrated that fludarabine inhibited enzymatic activity in a mixed manner (Ki 0.5 mM and Ki' 9 mM), whereas no inhibition was observed with clofarabine and cladribine. Additional experiments with mutant recombinant proteins and an in silico molecular docking indicated that this inhibition is due to an interaction with a regulatory site of cN-II known to interact with adenylic compounds. Moreover, synergy experiments between fludarabine and 6-mercaptopurine in human follicular lymphoma (RL) and human acute promyelocytic leukemia (HL-60) cells transfected with control or cN-II-targeting shRNA-encoding plasmids, showed synergy in control cells and antagonism in cells with decreased cN-II expression. This is in line with the hypothesis that fludarabine acts as a cN-II inhibitor and supports the idea of using cN-II inhibitors in association with other drugs to increase their therapeutic effect and decrease their resistance.Copyright \u00a9 2015 Elsevier Inc. All rights reserved.",
+      "journal": "Biochemical pharmacology",
+      "year": "2015",
+      "mesh_terms": "5'-Nucleotidase; Cytosol; Electrophoresis, Capillary; Enzyme Inhibitors; HL-60 Cells; Humans; Molecular Docking Simulation; Mutagenesis, Site-Directed; Vidarabine",
+      "matched_tier": "specific"
+    },
+    {
+      "PMID": "23220537",
+      "title": "Identification and characterization of inhibitors of cytoplasmic 5'-nucleotidase cN-II issued from virtual screening.",
+      "abstract": "Clinical and preclinical observations have lead to the hypothesis that 5'-nucleotidase cN-II could constitute a therapeutic target in oncology, either per se or to increase the activity of cytotoxic nucleoside analogs. To identify potential cN-II inhibitors, we performed in silico screening of freely available chemical databases, in vitro enzymatic assays with recombinant cN-II, soaking experiments with crystals of truncated cN-II as well as biological evaluation of selected compounds, alone or in combination with cytotoxic nucleoside analogs, on cancer cells. The top ranked compounds from virtual screening included an anthraquinone derivative (AdiS) that were shown to block the enzyme activity with a K(i) of 2.0mM. Soaking experiments performed with crystals of truncated cN-II allowed to obtain crystallographic data at a resolution of 2.9 \u00c5 and indicating interaction between AdiS and F354/I152 situated in the effector site 1 of cN-II. In addition, this compound exhibited different levels of cytotoxicity in vitro on several cancer cell lines and increased the induction of apoptosis in RL cells incubated with 0.5 or 1.5 \u03bcM cladribine, 0.05 \u03bcM clofarabine or 30 \u03bcM fludarabine. Finally, AdiS showed synergy with cladribine and additivity with clofarabine. This study showed that virtual screening is a useful tool for the identification of potent cN-II inhibitors, and our biological results indicated interesting activity for one lead compound that can be further developed as therapeutics.Copyright \u00a9 2012 Elsevier Inc. All rights reserved.",
+      "journal": "Biochemical pharmacology",
+      "year": "2013",
+      "mesh_terms": "5'-Nucleotidase; Antineoplastic Agents; Catalytic Domain; Cell Line, Tumor; Computer Simulation; Dose-Response Relationship, Drug; Enzyme Inhibitors; Escherichia coli; Gene Expression Regulation, Enzymologic; High-Throughput Screening Assays; Humans; Molecular Structure; Plasmids; Protein Conformation; Small Molecule Libraries",
+      "matched_tier": "specific"
+    },
+    {
+      "PMID": "12916861",
+      "title": "Role of IMP-selective 5'-nucleotidase (cN-II) in hematological malignancies.",
+      "abstract": "Cytotoxic nucleoside analogs (NA) are important in the treatment of hematologic malignancies. The NA in routine clinical use include the pyrimidine analog cytosine arabinoside (ara-c), which is extensively used in the treatment of acute leukemias, and the purine analogs, cladribine and fludarabine. These drugs have mostly been used in the treatment of low grade hematological malignancies. NA become therapeutically effective only after phosporylation to the triphosphate level. The 5'-nucleotidases (5'-NTs) dephosphorylate the monophosphate form of NA and, therefore, may affect the pharmacological activity of these antimetabolites in the clinic. Several 5'-NTs attached to membranes or present in the cytosol or in mitochondria are present in mammalian cells. cN-II, an IMP-selective 5'-NT, participates in the regulation of purine deoxyribonucleotide metabolism. cN-II opposes the action of the salvage enzymes by dephosphorylating purine nucleoside mononphosphates to purine nucleosides. Due to its phosphotransferase activity, cN-II can also phosphorylate inosine and 2',3'-dideoxyribonucleosides utilizing IMP as a phosphate donor. The observation that cytosolic cN-II is able to phosphorylate purine nucleosides has initiated studies on its potential participation in the metabolism of anticancer agents and in the development of cN-II inhibitory substances. In this review, we highlight the current knowledge concerning cN-II activity and regulation of intracellular deoxyribonucleotide pools and it role in hematological malignancies.",
+      "journal": "Leukemia & lymphoma",
+      "year": "2003",
+      "mesh_terms": "5'-Nucleotidase; Animals; Cytosol; Humans; Inosine Monophosphate; Leukemia; Phosphotransferases",
+      "matched_tier": "specific"
+    },
+    {
+      "PMID": "12504799",
+      "title": "Down-regulation of deoxycytidine kinase in human leukemic cell lines resistant to cladribine and clofarabine and increased ribonucleotide reductase activity contributes to fludarabine resistance.",
+      "abstract": "Mechanisms of acquired resistance to three purine analogues, 2-chloro-2'-deoxyadenosine (cladribine, CdA), 9-beta-D-arabinofuranosyl-2-fluoroadenine (fludarabine, Fara-A), and 2-chloro-2'-arabino-fluoro-2'-deoxyadenosine (clofarabine, CAFdA) were investigated in a human T-lymphoblastic leukemia cell line (CCRF-CEM). These analogues are pro-drugs and must be activated by deoxycytidine kinase (dCK). The CdA and CAFdA resistant cell lines exhibited increased resistance to the other nucleoside analogues activated by dCK. This was also the case for the Fara-A resistant cells, except that they were sensitive to CAFdA and guanosine analogues. The CdA and CAFdA resistant cells displayed a deficiency in dCK activity (to <5%) while the Fara-A resistant cells showed only a minor reduction of dCK activity (20% reduction). The activity of high K(m) 5'-nucleotidase (5'-NT) (cN-II) using IMP as substrate, was 2-fold elevated in the resistant cell lines. The amount of the small subunit R2 of ribonucleotide reductase (RR) was higher in the Fara-A resistant cells, which translated into a higher RR activity, while CdA and CAFdA cells had decreased activity compared to the parental cells. Expression of the recently identified RR subunit, p53R2 full-size protein, in CAFdA cells was low compared to parental cells, but a protein of lower molecular weight was detected in CdA and CAFdA cells. Co-incubation of Fara-A with the RR inhibitor 3,4-dihydroxybenzohydroxamic acid (didox) enhanced cytotoxicity in the Fara-A resistant cells by a factors of 20. Exposure of the cells to the nucleoside analogues studied here also caused structural and numerical instability of the chromosomes; the most profound changes were recorded for CAFdA cells, as demonstrated by SKY and CGH analysis. We conclude that down-regulation of dCK in cells resistant to CdA and CAFdA and increased activity of RR in cells resistant to Fara-A contribute to resistance.",
+      "journal": "Biochemical pharmacology",
+      "year": "2003",
+      "mesh_terms": "Adenine Nucleotides; Antineoplastic Agents; Arabinonucleosides; Cell Line; Cladribine; Clofarabine; Cytogenetics; Deoxycytidine Kinase; Down-Regulation; Drug Resistance, Neoplasm; Enzyme Activation; Humans; Leukemia; Phenotype; Phosphorylation; Ribonucleotide Reductases; Vidarabine",
+      "matched_tier": "specific"
+    }
+  ]
+}

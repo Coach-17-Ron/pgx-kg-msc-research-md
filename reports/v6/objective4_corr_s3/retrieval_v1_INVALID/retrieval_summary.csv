@@ -1,0 +1,31 @@
+drug_name,gene_symbol,query,total_matches,retrieved,coverage,with_abstract,without_abstract,published_after_snapshot
+cladribine,NT5C2,"(""cladribine""[Title/Abstract]) AND ((""NT5C2""[Title/Abstract]) OR ""NT5C2""[MeSH Terms])",1,1,1.0,1,0,0
+cidofovir,CYP2E1,"(""cidofovir""[Title/Abstract]) AND ((""CYP2E1""[Title/Abstract]) OR ""CYP2E1""[MeSH Terms])",0,0,,0,0,0
+nilotinib,KIT,"(""nilotinib""[Title/Abstract]) AND ((""KIT""[Title/Abstract]) OR ""KIT""[MeSH Terms])",126,126,1.0,126,0,0
+enasidenib,IDH1,"(""enasidenib""[Title/Abstract]) AND ((""IDH1""[Title/Abstract]) OR ""IDH1""[MeSH Terms])",87,87,1.0,85,2,0
+aceclofenac,PTGS2,"(""aceclofenac""[Title/Abstract]) AND ((""PTGS2""[Title/Abstract]) OR ""PTGS2""[MeSH Terms])",0,0,,0,0,0
+nitroglycerin,CACNA1C,"(""nitroglycerin""[Title/Abstract]) AND ((""CACNA1C""[Title/Abstract]) OR ""CACNA1C""[MeSH Terms])",0,0,,0,0,0
+vandetanib,ERBB2,"(""vandetanib""[Title/Abstract]) AND ((""ERBB2""[Title/Abstract]) OR ""ERBB2""[MeSH Terms])",4,4,1.0,4,0,0
+nilotinib,EGFR,"(""nilotinib""[Title/Abstract]) AND ((""EGFR""[Title/Abstract] OR ""HER1""[Title/Abstract] OR ""ErbB1""[Title/Abstract] OR ""epidermal growth factor receptor""[Title/Abstract]) OR ""EGFR""[MeSH Terms])",33,32,0.9697,32,0,0
+neratinib,UGT1A1,"(""neratinib""[Title/Abstract]) AND ((""UGT1A1""[Title/Abstract]) OR ""UGT1A1""[MeSH Terms])",0,0,,0,0,0
+succimer,MTHFR,"(""succimer""[Title/Abstract]) AND ((""MTHFR""[Title/Abstract] OR ""methylenetetrahydrofolate reductase""[Title/Abstract]) OR ""MTHFR""[MeSH Terms])",0,0,,0,0,0
+2-oxo-clopidogrel,PEAR1,"(""2-oxo-clopidogrel""[Title/Abstract]) AND ((""PEAR1""[Title/Abstract]) OR ""PEAR1""[MeSH Terms])",0,0,,0,0,0
+mianserin,SLC6A4,"(""mianserin""[Title/Abstract]) AND ((""SLC6A4""[Title/Abstract]) OR ""SLC6A4""[MeSH Terms])",0,0,,0,0,0
+aceclofenac,LTA,"(""aceclofenac""[Title/Abstract]) AND ((""LTA""[Title/Abstract]) OR ""LTA""[MeSH Terms])",0,0,,0,0,0
+hydroxybupropion,ADRA2A,"(""hydroxybupropion""[Title/Abstract]) AND ((""ADRA2A""[Title/Abstract]) OR ""ADRA2A""[MeSH Terms])",0,0,,0,0,0
+hydroxybupropion,DRD2,"(""hydroxybupropion""[Title/Abstract]) AND ((""DRD2""[Title/Abstract]) OR ""DRD2""[MeSH Terms])",0,0,,0,0,0
+enasidenib,EGFR,"(""enasidenib""[Title/Abstract]) AND ((""EGFR""[Title/Abstract] OR ""HER1""[Title/Abstract] OR ""ErbB1""[Title/Abstract] OR ""epidermal growth factor receptor""[Title/Abstract]) OR ""EGFR""[MeSH Terms])",0,0,,0,0,0
+vecuronium,BCHE,"(""vecuronium""[Title/Abstract]) AND ((""BCHE""[Title/Abstract]) OR ""BCHE""[MeSH Terms])",0,0,,0,0,0
+labetalol,ACE,"(""labetalol""[Title/Abstract]) AND ((""ACE""[Title/Abstract]) OR ""ACE""[MeSH Terms])",35,35,1.0,33,2,0
+cidofovir,ABCC4,"(""cidofovir""[Title/Abstract]) AND ((""ABCC4""[Title/Abstract]) OR ""ABCC4""[MeSH Terms])",1,1,1.0,1,0,0
+trastuzumab deruxtecan,ABCG2,"(""trastuzumab deruxtecan""[Title/Abstract]) AND ((""ABCG2""[Title/Abstract] OR ""BCRP""[Title/Abstract]) OR ""ABCG2""[MeSH Terms])",2,2,1.0,2,0,0
+trimethadione,CYP2E1,"(""trimethadione""[Title/Abstract]) AND ((""CYP2E1""[Title/Abstract]) OR ""CYP2E1""[MeSH Terms])",7,7,1.0,7,0,0
+isoproterenol,CACNA1C,"(""isoproterenol""[Title/Abstract] OR ""isoprenaline""[Title/Abstract]) AND ((""CACNA1C""[Title/Abstract]) OR ""CACNA1C""[MeSH Terms])",11,10,0.9091,10,0,0
+mesalazine,HLA-DQB1,"(""mesalazine""[Title/Abstract]) AND ((""HLA-DQB1""[Title/Abstract] OR ""HLA DQB1""[Title/Abstract] OR ""HLA-DQ""[Title/Abstract]) OR ""HLA-DQB1""[MeSH Terms])",0,0,,0,0,0
+mianserin,DRD2,"(""mianserin""[Title/Abstract]) AND ((""DRD2""[Title/Abstract]) OR ""DRD2""[MeSH Terms])",0,0,,0,0,0
+calcein,SLCO1B1,"(""calcein""[Title/Abstract]) AND ((""SLCO1B1""[Title/Abstract] OR ""OATP1B1""[Title/Abstract] OR ""OATP-C""[Title/Abstract]) OR ""SLCO1B1""[MeSH Terms])",4,4,1.0,4,0,0
+ticagrelor,ESR2,"(""ticagrelor""[Title/Abstract]) AND ((""ESR2""[Title/Abstract]) OR ""ESR2""[MeSH Terms])",0,0,,0,0,0
+ABT-751,UGT1A1,"(""ABT-751""[Title/Abstract]) AND ((""UGT1A1""[Title/Abstract]) OR ""UGT1A1""[MeSH Terms])",2,2,1.0,2,0,0
+valdecoxib,CYP2C9,"(""valdecoxib""[Title/Abstract]) AND ((""CYP2C9""[Title/Abstract] OR ""cytochrome P450 2C9""[Title/Abstract]) OR ""CYP2C9""[MeSH Terms])",3,3,1.0,3,0,0
+nalidixic acid,CYP2C9,"(""nalidixic acid""[Title/Abstract]) AND ((""CYP2C9""[Title/Abstract] OR ""cytochrome P450 2C9""[Title/Abstract]) OR ""CYP2C9""[MeSH Terms])",0,0,,0,0,0
+isoproterenol,GRK5,"(""isoproterenol""[Title/Abstract] OR ""isoprenaline""[Title/Abstract]) AND ((""GRK5""[Title/Abstract]) OR ""GRK5""[MeSH Terms])",26,26,1.0,26,0,0

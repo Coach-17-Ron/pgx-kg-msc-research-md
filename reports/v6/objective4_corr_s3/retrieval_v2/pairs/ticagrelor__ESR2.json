@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "ticagrelor",
+    "gene_symbol": "ESR2",
+    "query_specific": "(\"ticagrelor\"[Title/Abstract]) AND (\"ESR2\"[Title/Abstract] OR \"ER-BETA\"[Title/Abstract] OR \"ESR-BETA\"[Title/Abstract] OR \"ESRB\"[Title/Abstract] OR \"ESTRB\"[Title/Abstract] OR \"NR3A2\"[Title/Abstract] OR \"ODG8\"[Title/Abstract])",
+    "query_union": "(\"ticagrelor\"[Title/Abstract]) AND (\"ESR2\"[Title/Abstract] OR \"ER-BETA\"[Title/Abstract] OR \"ESR-BETA\"[Title/Abstract] OR \"ESRB\"[Title/Abstract] OR \"ESTRB\"[Title/Abstract] OR \"NR3A2\"[Title/Abstract] OR \"ODG8\"[Title/Abstract] OR \"estrogen receptor beta\"[Title/Abstract] OR \"estrogen receptor beta 2\"[Title/Abstract] OR \"estrogen receptor beta 4\"[Title/Abstract] OR \"nuclear receptor subfamily 3 group A member 2\"[Title/Abstract] OR \"oestrogen receptor beta\"[Title/Abstract] OR \"estrogen receptor 2\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"ODG8\"[Title/Abstract]; QuotedPhraseNotFound: \"estrogen receptor beta 4\"[Title/Abstract]; QuotedPhraseNotFound: \"nuclear receptor subfamily 3 group A member 2\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

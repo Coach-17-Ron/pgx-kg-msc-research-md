@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "escitalopram",
+    "gene_symbol": "SRP19",
+    "query": "(\"escitalopram\"[Title/Abstract]) AND ((\"SRP19\"[Title/Abstract] OR \"signal recognition particle 19\"[Title/Abstract]) OR \"SRP19\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

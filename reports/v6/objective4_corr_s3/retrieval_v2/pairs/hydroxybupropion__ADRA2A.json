@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "hydroxybupropion",
+    "gene_symbol": "ADRA2A",
+    "query_specific": "(\"hydroxybupropion\"[Title/Abstract]) AND (\"ADRA2A\"[Title/Abstract] OR \"ADRA2\"[Title/Abstract] OR \"ADRA2R\"[Title/Abstract] OR \"ADRAR\"[Title/Abstract] OR \"ALPHA2AAR\"[Title/Abstract] OR \"FPLD8\"[Title/Abstract])",
+    "query_union": "(\"hydroxybupropion\"[Title/Abstract]) AND (\"ADRA2A\"[Title/Abstract] OR \"ADRA2\"[Title/Abstract] OR \"ADRA2R\"[Title/Abstract] OR \"ADRAR\"[Title/Abstract] OR \"ALPHA2AAR\"[Title/Abstract] OR \"FPLD8\"[Title/Abstract] OR \"alpha-2A adrenergic receptor\"[Title/Abstract] OR \"adrenergic, alpha-2A-, receptor\"[Title/Abstract] OR \"alpha-2 adrenergic receptor subtype C10\"[Title/Abstract] OR \"alpha-2-adrenergic receptor, platelet type\"[Title/Abstract] OR \"alpha-2A adrenoceptor\"[Title/Abstract] OR \"alpha-2A adrenoreceptor\"[Title/Abstract] OR \"alpha-2AAR subtype C10\"[Title/Abstract] OR \"adrenoceptor alpha 2A\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"FPLD8\"[Title/Abstract]; QuotedPhraseNotFound: \"alpha-2 adrenergic receptor subtype C10\"[Title/Abstract]; QuotedPhraseNotFound: \"alpha-2-adrenergic receptor, platelet type\"[Title/Abstract]; QuotedPhraseNotFound: \"alpha-2AAR subtype C10\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

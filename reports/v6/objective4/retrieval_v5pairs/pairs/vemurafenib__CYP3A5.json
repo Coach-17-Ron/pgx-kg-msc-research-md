@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "vemurafenib",
+    "gene_symbol": "CYP3A5",
+    "query": "(\"vemurafenib\"[Title/Abstract]) AND ((\"CYP3A5\"[Title/Abstract] OR \"cytochrome P450 3A5\"[Title/Abstract]) OR \"CYP3A5\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "enasidenib",
+    "gene_symbol": "EGFR",
+    "query_specific": "(\"enasidenib\"[Title/Abstract]) AND (\"EGFR\"[Title/Abstract] OR \"HER1\"[Title/Abstract] OR \"ErbB1\"[Title/Abstract] OR \"epidermal growth factor receptor\"[Title/Abstract] OR \"ERBB\"[Title/Abstract] OR \"ERBB1\"[Title/Abstract] OR \"ERRP\"[Title/Abstract] OR \"NISBD2\"[Title/Abstract] OR \"NNCIS\"[Title/Abstract] OR \"PIG61\"[Title/Abstract] OR \"mENA\"[Title/Abstract])",
+    "query_union": "(\"enasidenib\"[Title/Abstract]) AND (\"EGFR\"[Title/Abstract] OR \"HER1\"[Title/Abstract] OR \"ErbB1\"[Title/Abstract] OR \"epidermal growth factor receptor\"[Title/Abstract] OR \"ERBB\"[Title/Abstract] OR \"ERBB1\"[Title/Abstract] OR \"ERRP\"[Title/Abstract] OR \"NISBD2\"[Title/Abstract] OR \"NNCIS\"[Title/Abstract] OR \"PIG61\"[Title/Abstract] OR \"mENA\"[Title/Abstract] OR \"avian erythroblastic leukemia viral (v-erb-b) oncogene homolog\"[Title/Abstract] OR \"cell growth inhibiting protein 40\"[Title/Abstract] OR \"cell proliferation-inducing protein 61\"[Title/Abstract] OR \"epidermal growth factor receptor tyrosine kinase domain\"[Title/Abstract] OR \"erb-b2 receptor tyrosine kinase 1\"[Title/Abstract] OR \"proto-oncogene c-ErbB-1\"[Title/Abstract] OR \"receptor tyrosine-protein kinase erbB-1\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"PIG61\"[Title/Abstract]; QuotedPhraseNotFound: \"avian erythroblastic leukemia viral (v-erb-b) oncogene homolog\"[Title/Abstract]; QuotedPhraseNotFound: \"cell growth inhibiting protein 40\"[Title/Abstract]; QuotedPhraseNotFound: \"cell proliferation-inducing protein 61\"[Title/Abstract]; QuotedPhraseNotFound: \"erb-b2 receptor tyrosine kinase 1\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

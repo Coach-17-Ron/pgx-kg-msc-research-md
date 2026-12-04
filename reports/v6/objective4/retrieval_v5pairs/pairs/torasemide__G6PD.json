@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "torasemide",
+    "gene_symbol": "G6PD",
+    "query": "(\"torasemide\"[Title/Abstract] OR \"torsemide\"[Title/Abstract]) AND ((\"G6PD\"[Title/Abstract] OR \"glucose-6-phosphate dehydrogenase\"[Title/Abstract]) OR \"G6PD\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

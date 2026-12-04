@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "nitroglycerin",
+    "gene_symbol": "CACNA1C",
+    "query_specific": "(\"nitroglycerin\"[Title/Abstract]) AND (\"CACNA1C\"[Title/Abstract] OR \"CACH2\"[Title/Abstract] OR \"CACN2\"[Title/Abstract] OR \"CACNA1C-IT2\"[Title/Abstract] OR \"CACNL1A1\"[Title/Abstract] OR \"CCHL1A1\"[Title/Abstract] OR \"Ca(V)1.2\"[Title/Abstract] OR \"CaV1.2\"[Title/Abstract] OR \"LQT8\"[Title/Abstract] OR \"NEDHLSS\"[Title/Abstract] OR \"TS. LQT8\"[Title/Abstract])",
+    "query_union": "(\"nitroglycerin\"[Title/Abstract]) AND (\"CACNA1C\"[Title/Abstract] OR \"CACH2\"[Title/Abstract] OR \"CACN2\"[Title/Abstract] OR \"CACNA1C-IT2\"[Title/Abstract] OR \"CACNL1A1\"[Title/Abstract] OR \"CCHL1A1\"[Title/Abstract] OR \"Ca(V)1.2\"[Title/Abstract] OR \"CaV1.2\"[Title/Abstract] OR \"LQT8\"[Title/Abstract] OR \"NEDHLSS\"[Title/Abstract] OR \"TS. LQT8\"[Title/Abstract] OR \"voltage-dependent L-type calcium channel subunit alpha-1C\"[Title/Abstract] OR \"CACNA1C intronic transcript 2\"[Title/Abstract] OR \"CACNA1C intronic transcript 2 (non-protein coding)\"[Title/Abstract] OR \"DHPR, alpha-1 subunit\"[Title/Abstract] OR \"calcium channel, cardic dihydropyridine-sensitive, alpha-1 subunit\"[Title/Abstract] OR \"calcium channel, voltage-dependent, L type, alpha 1C subunit\"[Title/Abstract] OR \"voltage-dependent L-type Ca2+ channel alpha 1 subunit\"[Title/Abstract] OR \"calcium voltage-gated channel subunit alpha1 C\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"CACNA1C intronic transcript 2 (non-protein coding)\"[Title/Abstract]; QuotedPhraseNotFound: \"CACNA1C intronic transcript 2\"[Title/Abstract]; QuotedPhraseNotFound: \"CACNA1C-IT2\"[Title/Abstract]; QuotedPhraseNotFound: \"NEDHLSS\"[Title/Abstract]; QuotedPhraseNotFound: \"TS. LQT8\"[Title/Abstract]; QuotedPhraseNotFound: \"calcium channel, cardic dihydropyridine-sensitive, alpha-1 subunit\"[Title/Abstract]; QuotedPhraseNotFound: \"voltage-dependent L-type Ca2+ channel alpha 1 subunit\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "ticagrelor",
+    "gene_symbol": "ESR2",
+    "query": "(\"ticagrelor\"[Title/Abstract]) AND ((\"ESR2\"[Title/Abstract]) OR \"ESR2\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

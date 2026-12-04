@@ -1,0 +1,31 @@
+{
+  "summary": {
+    "drug_name": "sunitinib",
+    "gene_symbol": "CYP2C9",
+    "query": "(\"sunitinib\"[Title/Abstract]) AND ((\"CYP2C9\"[Title/Abstract] OR \"cytochrome P450 2C9\"[Title/Abstract]) OR \"CYP2C9\"[MeSH Terms])",
+    "total_matches": 2,
+    "retrieved": 2,
+    "coverage": 1.0,
+    "with_abstract": 2,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "28118673",
+      "title": "An Appraisal of Drug-Drug Interactions with Green Tea (Camellia sinensis).",
+      "abstract": "This review summarizes published in vitro, animal, and clinical studies investigating the effects of green tea (Camellia sinensis) extract and associated catechins on drug-metabolizing enzymes and drug transporters. In vitro studies suggest that green tea extract and its main catechin, (-)-epigallocatechin-3-gallate, to varying degrees, inhibit the activity of CYP1A1, CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2D6, and CYP3A4. UGT1A1 and UGT1A4 isoforms were also inhibited by (-)-epigallocatechin-3-gallate. Animal studies suggest green tea extract and/or (-)-epigallocatechin-3-gallate significantly increase the bioavailability of diltazem, verapamil, tamoxifen simvastatin, 5-fluorouracil, and nicardipine. Conversely, green tea extract and/or (-)-epigallocatechin-3-gallate reduce the bioavailability of quetiapine, sunitinib, clozapine, and nadolol. Of the few clinical studies available for review, it appears neither green tea extract nor (-)-epigallocatechin-3-gallate inhibit any major cytochrome P450 enzyme. Regarding drug transporters, in vitro studies indicate P-glycoprotein, organic anion transporting polypeptide 1A1, organic anion transporting polypeptide 1B1, organic anion transporting polypeptide 1B3, organic anion transporting polypeptide 2B1, organic cation transporter 1, organic cation transporter 2, multidrug and toxin extrusion 1, and multidrug and toxin extrusion 2-K are potentially inhibited by green tea extract. A clinical study indicates the organic anion transporting polypeptide 1A1 transporter is inhibited by (-)-epigallocatechin-3-gallate while P-glycoprotein is unaffected. In conclusion, the ingestion of green tea extract or its associated catechins is not expected to result in clinically significant influences on major cytochrome P450 or uridine 5'-diphospho-glucuronosyltransferase enzyme substrates or drugs serving as substrates of P-glycoprotein. However, some caution is advised in the consumption of significant amounts of green tea beverages or green tea extract in patients prescribed known substrates of organic anion transporting polypeptide, particularly those with a narrow therapeutic index.Georg Thieme Verlag KG Stuttgart \u00b7 New York.",
+      "journal": "Planta medica",
+      "year": "2017",
+      "mesh_terms": "ATP Binding Cassette Transporter, Subfamily B, Member 1; Animals; Biological Availability; Biological Transport; Camellia sinensis; Catechin; Cytochrome P-450 Enzyme System; Drug Interactions; Humans; Organic Anion Transporters; Tea"
+    },
+    {
+      "PMID": "24612223",
+      "title": "Prediction of the likelihood of drug interactions with kinase inhibitors based on in vitro and computational studies.",
+      "abstract": "Kinase inhibitors (KIs) represent an important group of anticancer drugs, and many of them are substrates and inhibitors of human cytochrome P450s (CYPs), raising the potential of harmful drug interactions. This study investigated the effect of a library of KIs (n = 91) including 11 FDA-approved KIs on human CYP1A2, 2D6, 2C9, and 3A4 using high-throughput screening kits and the binding modes with CYPs using the Discovery Studio program 3.1. The KIs exhibited differential inhibitory effect on CYP1A2, 2D6, 2C9, and 3A4, while some of them showed activating effect on CYP2C9 and 3A4. For example, SP 600125 was a potent inhibitor for CYP1A2, but enhanced the activity of CYP2C9 fourfolds. Among the 80 KIs that are not used clinically, about 13% showed significant inhibition to CYPs. Nilotinib, sunitinib, and imatinib were found to be potent CYP1A2 inhibitor. Our docking studies have demonstrated the importance of multiple amino acid residues in the active sites of CYP1A2, 2C9, 2D6, and 3A4 in binding with various KIs. Finally, the in vitro data were used to predict potential KI-drug interactions. These findings indicate that many KIs can serve as CYP inhibitors, and further studies are needed to examine the clinical impact.\u00a9 2014 Soci\u00e9t\u00e9 Fran\u00e7aise de Pharmacologie et de Th\u00e9rapeutique.",
+      "journal": "Fundamental & clinical pharmacology",
+      "year": "2014",
+      "mesh_terms": "Cytochrome P-450 CYP1A2 Inhibitors; Drug Interactions; Humans; In Vitro Techniques; Likelihood Functions; Protein Kinase Inhibitors"
+    }
+  ]
+}

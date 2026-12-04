@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "drug_name": "nimesulide",
+    "gene_symbol": "G6PD",
+    "query": "(\"nimesulide\"[Title/Abstract]) AND ((\"G6PD\"[Title/Abstract] OR \"glucose-6-phosphate dehydrogenase\"[Title/Abstract]) OR \"G6PD\"[MeSH Terms])",
+    "total_matches": 1,
+    "retrieved": 1,
+    "coverage": 1.0,
+    "with_abstract": 0,
+    "without_abstract": 1,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "12839301",
+      "title": "Does nimesulide induce haemolysis in glucose-6-phosphate dehydrogenase deficiency?",
+      "abstract": "",
+      "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+      "year": "2003",
+      "mesh_terms": "Anemia, Hemolytic; Anti-Inflammatory Agents, Non-Steroidal; Child, Preschool; Contraindications; Female; Glucosephosphate Dehydrogenase Deficiency; Hemolysis; Humans; Infant; Male; Sulfonamides"
+    }
+  ]
+}

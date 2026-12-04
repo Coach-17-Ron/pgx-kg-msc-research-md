@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "nalidixic acid",
+    "gene_symbol": "CYP2C9",
+    "query": "(\"nalidixic acid\"[Title/Abstract]) AND ((\"CYP2C9\"[Title/Abstract] OR \"cytochrome P450 2C9\"[Title/Abstract]) OR \"CYP2C9\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

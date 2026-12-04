@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "cidofovir",
+    "gene_symbol": "CYP2E1",
+    "query": "(\"cidofovir\"[Title/Abstract]) AND ((\"CYP2E1\"[Title/Abstract]) OR \"CYP2E1\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

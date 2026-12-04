@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "succimer",
+    "gene_symbol": "MTHFR",
+    "query_specific": "(\"succimer\"[Title/Abstract]) AND (\"MTHFR\"[Title/Abstract] OR \"methylenetetrahydrofolate reductase\"[Title/Abstract])",
+    "query_union": "(\"succimer\"[Title/Abstract]) AND (\"MTHFR\"[Title/Abstract] OR \"methylenetetrahydrofolate reductase\"[Title/Abstract] OR \"methylenetetrahydrofolate reductase (NADPH)\"[Title/Abstract] OR \"5,10-methylenetetrahydrofolate reductase (NADPH)\"[Title/Abstract] OR \"methylenetetrahydrofolate reductase (NAD(P)H)\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

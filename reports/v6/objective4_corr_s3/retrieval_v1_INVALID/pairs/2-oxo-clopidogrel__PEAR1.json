@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "2-oxo-clopidogrel",
+    "gene_symbol": "PEAR1",
+    "query": "(\"2-oxo-clopidogrel\"[Title/Abstract]) AND ((\"PEAR1\"[Title/Abstract]) OR \"PEAR1\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

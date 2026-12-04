@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "aceclofenac",
+    "gene_symbol": "PTGS2",
+    "query": "(\"aceclofenac\"[Title/Abstract]) AND ((\"PTGS2\"[Title/Abstract]) OR \"PTGS2\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

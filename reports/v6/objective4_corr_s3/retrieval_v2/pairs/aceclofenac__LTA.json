@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "aceclofenac",
+    "gene_symbol": "LTA",
+    "query_specific": "(\"aceclofenac\"[Title/Abstract]) AND (\"LTA\"[Title/Abstract] OR \"TNFB\"[Title/Abstract] OR \"TNFSF1\"[Title/Abstract] OR \"TNLG1E\"[Title/Abstract])",
+    "query_union": "(\"aceclofenac\"[Title/Abstract]) AND (\"LTA\"[Title/Abstract] OR \"TNFB\"[Title/Abstract] OR \"TNFSF1\"[Title/Abstract] OR \"TNLG1E\"[Title/Abstract] OR \"lymphotoxin-alpha\"[Title/Abstract] OR \"LT-alpha\"[Title/Abstract] OR \"TNF superfamily, member 1\"[Title/Abstract] OR \"TNF-beta\"[Title/Abstract] OR \"tumor necrosis factor beta\"[Title/Abstract] OR \"tumor necrosis factor ligand 1E\"[Title/Abstract] OR \"tumor necrosis factor ligand superfamily member 1\"[Title/Abstract] OR \"lymphotoxin alpha\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"TNLG1E\"[Title/Abstract]; QuotedPhraseNotFound: \"tumor necrosis factor ligand 1E\"[Title/Abstract]; QuotedPhraseNotFound: \"tumor necrosis factor ligand superfamily member 1\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "cidofovir",
+    "gene_symbol": "CYP2E1",
+    "query_specific": "(\"cidofovir\"[Title/Abstract]) AND (\"CYP2E1\"[Title/Abstract] OR \"CPE1\"[Title/Abstract] OR \"CYP2E\"[Title/Abstract] OR \"P450-J\"[Title/Abstract] OR \"P450C2E\"[Title/Abstract])",
+    "query_union": "(\"cidofovir\"[Title/Abstract]) AND (\"CYP2E1\"[Title/Abstract] OR \"CPE1\"[Title/Abstract] OR \"CYP2E\"[Title/Abstract] OR \"P450-J\"[Title/Abstract] OR \"P450C2E\"[Title/Abstract] OR \"cytochrome P450 2E1\"[Title/Abstract] OR \"4-nitrophenol 2-hydroxylase\"[Title/Abstract] OR \"CYPIIE1\"[Title/Abstract] OR \"cytochrome P450, family 2, subfamily E, polypeptide 1\"[Title/Abstract] OR \"cytochrome P450, subfamily IIE (ethanol-inducible), polypeptide 1\"[Title/Abstract] OR \"cytochrome P450-J\"[Title/Abstract] OR \"flavoprotein-linked monooxygenase\"[Title/Abstract] OR \"microsomal monooxygenase\"[Title/Abstract] OR \"xenobiotic monooxygenase\"[Title/Abstract] OR \"cytochrome P450 family 2 subfamily E member 1\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"P450C2E\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P450, subfamily IIE (ethanol-inducible), polypeptide 1\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P450-J\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

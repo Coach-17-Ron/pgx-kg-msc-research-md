@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "enasidenib",
+    "gene_symbol": "EGFR",
+    "query": "(\"enasidenib\"[Title/Abstract]) AND ((\"EGFR\"[Title/Abstract] OR \"HER1\"[Title/Abstract] OR \"ErbB1\"[Title/Abstract] OR \"epidermal growth factor receptor\"[Title/Abstract]) OR \"EGFR\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

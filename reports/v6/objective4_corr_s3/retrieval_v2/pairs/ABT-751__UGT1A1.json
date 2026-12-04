@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "drug_name": "ABT-751",
+    "gene_symbol": "UGT1A1",
+    "query_specific": "(\"ABT-751\"[Title/Abstract]) AND (\"UGT1A1\"[Title/Abstract] OR \"BILIQTL1\"[Title/Abstract] OR \"GNT1\"[Title/Abstract] OR \"HUG-BR1\"[Title/Abstract] OR \"UDPGT\"[Title/Abstract] OR \"UDPGT 1-1\"[Title/Abstract] OR \"UGT1\"[Title/Abstract])",
+    "query_union": "(\"ABT-751\"[Title/Abstract]) AND (\"UGT1A1\"[Title/Abstract] OR \"BILIQTL1\"[Title/Abstract] OR \"GNT1\"[Title/Abstract] OR \"HUG-BR1\"[Title/Abstract] OR \"UDPGT\"[Title/Abstract] OR \"UDPGT 1-1\"[Title/Abstract] OR \"UGT1\"[Title/Abstract] OR \"UDP-glucuronosyltransferase 1A1\"[Title/Abstract] OR \"UDP glucuronosyltransferase 1 family, polypeptide A1\"[Title/Abstract] OR \"UDP glycosyltransferase 1 family, polypeptide A1\"[Title/Abstract] OR \"UDP-glucuronosyltransferase 1-A\"[Title/Abstract] OR \"UDP-glucuronosyltransferase 1A\"[Title/Abstract] OR \"UGT-1A\"[Title/Abstract] OR \"UGT1*1\"[Title/Abstract] OR \"UGT1-01\"[Title/Abstract] OR \"UGT1.1\"[Title/Abstract] OR \"bilirubin UDP-glucuronosyltranserase\"[Title/Abstract] OR \"bilirubin UDP-glucuronosyltransferase 1-1\"[Title/Abstract] OR \"bilirubin UDP-glucuronosyltransferase isozyme 1\"[Title/Abstract] OR \"bilirubin-specific UDPGT isozyme 1\"[Title/Abstract] OR \"UDP glucuronosyltransferase family 1 member A1\"[Title/Abstract])",
+    "warnings": "QuotedPhraseNotFound: \"BILIQTL1\"[Title/Abstract]; QuotedPhraseNotFound: \"UDP glycosyltransferase 1 family, polypeptide A1\"[Title/Abstract]; QuotedPhraseNotFound: \"UDP-glucuronosyltransferase 1-A\"[Title/Abstract]; QuotedPhraseNotFound: \"UGT1-01\"[Title/Abstract]; QuotedPhraseNotFound: \"bilirubin UDP-glucuronosyltranserase\"[Title/Abstract]; QuotedPhraseNotFound: \"bilirubin UDP-glucuronosyltransferase 1-1\"[Title/Abstract]; QuotedPhraseNotFound: \"bilirubin UDP-glucuronosyltransferase isozyme 1\"[Title/Abstract]; QuotedPhraseNotFound: \"bilirubin-specific UDPGT isozyme 1\"[Title/Abstract]",
+    "total_matches": 2,
+    "total_specific": 2,
+    "broad_only_matches": 0,
+    "retrieved": 2,
+    "coverage": 1.0,
+    "with_abstract": 2,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "26632033",
+      "title": "Phase 1 Study of ABT-751 in Combination With CAPIRI (Capecitabine and Irinotecan) and Bevacizumab in Patients With Advanced Colorectal Cancer.",
+      "abstract": "ABT-751 is an orally bioavailable sulfonamide with antimitotic properties. A nonrandomized phase 1 dose-escalation study of ABT-751 in combination with CAPIRI (capecitabine and irinotecan) and bevacizumab was conducted to define the maximum tolerated dose, dose-limiting toxicity (DLT), and pharmacokinetics in patients with advanced colorectal cancer. Patients were treated with ABT-751 daily for 7 days (alone) and then began 21-day cycles of treatment with ABT-751 daily and capecitabine twice daily for 14 days plus irinotecan on day 1 intravenously. Bevacizumab was added as standard of care at 7.5 mg/kg on day 1 after the first 2 dose levels. Because of intolerance to the regimen, a reduced dose of ABT-751 was also explored with reduced-dose and full-dose CAPIRI with bevacizumab. ABT-751 and irinotecan pharmacokinetics, ABT-751 glucuronidation, and protein binding were explored. Twenty-four patients were treated over 5 dose levels. The maximum tolerated dose was ABT-751 125 mg combined with full-dose CAPIRI and bevacizumab 7.5 mg/kg on day 1. DLTs were hypokalemia, elevated liver tests, and febrile neutropenia. ABT-751 is metabolized by UGT1A8 and to a lesser extent UGT1A4 and UGT1A1. Irinotecan and APC exposure were increased, SN-38 exposure was similar, and SN-38 glucuronide exposure was decreased. Clinically relevant alterations in ABT-751 and irinotecan pharmacokinetics were not observed. Despite modest efficacy, the combination of ABT-751, CAPIRI, and bevacizumab will not be studied further in colorectal cancer.\u00a9 2016, The Authors. The Journal of Clinical Pharmacology Published by Wiley Periodicals, Inc. on behalf of American College of Clinical Pharmacology.",
+      "journal": "Journal of clinical pharmacology",
+      "year": "2016",
+      "mesh_terms": "Adult; Aged; Aged, 80 and over; Antineoplastic Combined Chemotherapy Protocols; Bevacizumab; Camptothecin; Colorectal Neoplasms; Deoxycytidine; Drug Therapy, Combination; Female; Fluorouracil; Follow-Up Studies; Humans; Male; Middle Aged; Sulfonamides",
+      "matched_tier": "specific"
+    },
+    {
+      "PMID": "23670235",
+      "title": "Preclinical discovery of candidate genes to guide pharmacogenetics during phase I development: the example of the novel anticancer agent ABT-751.",
+      "abstract": "ABT-751, a novel orally available antitubulin agent, is mainly eliminated as inactive glucuronide (ABT-751G) and sulfate (ABT-751S) conjugates. We performed a pharmacogenetic investigation of ABT-751 pharmacokinetics using in-vitro data to guide the selection of genes for genotyping in a phase I trial of ABT-751.UDP-glucuronosyltransferase (UGT) and sulfotransferase (SULT) enzymes were screened for ABT-751 metabolite formation in vitro. Forty-seven cancer patients treated with ABT-751 were genotyped for 21 variants in these genes.UGT1A1, UGT1A4, UGT1A8, UGT2B7, and SULT1A1 were found to be involved in the formation of inactive ABT-751 glucuronide (ABT-751G) and sulfate (ABT-751S). SULT1A1 copy number (>2) was associated with an average 34% increase in ABT-751 clearance (P=0.044), an 18% reduction in ABT-751 AUC (P=0.045), and a 50% increase in sulfation metabolic ratios (P=0.025). UGT1A8 rs6431558 was associated with a 28% increase in glucuronidation metabolic ratios (P=0.022), and UGT1A4*2 was associated with a 65% decrease in ABT-751 C trough (P=0.009).These results might represent the first example of a clinical pharmacokinetic effect of the SULT1A1 copy number variant on the clearance of a SULT1A1 substrate. A-priori selection of candidate genes guided by in-vitro metabolic screening enhanced our ability to identify genetic determinants of interpatient pharmacokinetic variability.",
+      "journal": "Pharmacogenetics and genomics",
+      "year": "2013",
+      "mesh_terms": "Adult; Aged; Antineoplastic Agents; Arylsulfotransferase; Female; Gene Dosage; Genetic Variation; Glucuronosyltransferase; Humans; Male; Middle Aged; Sulfonamides; Sulfotransferases; Tubulin Modulators",
+      "matched_tier": "specific"
+    }
+  ]
+}

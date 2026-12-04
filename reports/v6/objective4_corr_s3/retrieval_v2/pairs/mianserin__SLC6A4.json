@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "drug_name": "mianserin",
+    "gene_symbol": "SLC6A4",
+    "query_specific": "(\"mianserin\"[Title/Abstract]) AND (\"SLC6A4\"[Title/Abstract] OR \"5-HTT\"[Title/Abstract] OR \"5-HTTLPR\"[Title/Abstract] OR \"5HTT\"[Title/Abstract] OR \"OCD1\"[Title/Abstract] OR \"SERT\"[Title/Abstract] OR \"SERT1\"[Title/Abstract] OR \"hSERT\"[Title/Abstract])",
+    "query_union": "(\"mianserin\"[Title/Abstract]) AND (\"SLC6A4\"[Title/Abstract] OR \"5-HTT\"[Title/Abstract] OR \"5-HTTLPR\"[Title/Abstract] OR \"5HTT\"[Title/Abstract] OR \"OCD1\"[Title/Abstract] OR \"SERT\"[Title/Abstract] OR \"SERT1\"[Title/Abstract] OR \"hSERT\"[Title/Abstract] OR \"sodium-dependent serotonin transporter\"[Title/Abstract] OR \"5-hydroxytryptamine (serotonin) transporter\"[Title/Abstract] OR \"5HT transporter\"[Title/Abstract] OR \"Na+/Cl- dependent serotonin transporter\"[Title/Abstract] OR \"serotonin transporter 1\"[Title/Abstract] OR \"solute carrier family 6 (neurotransmitter transporter), member 4\"[Title/Abstract] OR \"solute carrier family 6 (neurotransmitter transporter, serotonin), member 4\"[Title/Abstract] OR \"solute carrier family 6 member 4\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"5-hydroxytryptamine (serotonin) transporter\"[Title/Abstract]; QuotedPhraseNotFound: \"Na+/Cl- dependent serotonin transporter\"[Title/Abstract]; QuotedPhraseNotFound: \"serotonin transporter 1\"[Title/Abstract]; QuotedPhraseNotFound: \"solute carrier family 6 (neurotransmitter transporter), member 4\"[Title/Abstract]",
+    "total_matches": 1,
+    "total_specific": 0,
+    "broad_only_matches": 1,
+    "retrieved": 1,
+    "coverage": 1.0,
+    "with_abstract": 1,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "7984281",
+      "title": "Lack of effect of antidepressant drugs on the levels of mRNAs encoding serotonergic receptors, synthetic enzymes and 5HT transporter.",
+      "abstract": "Serotonergic transmission is thought to be central to the aetiology of depression and the therapeutic actions of antidepressant drugs, and the latters' delayed effect has given rise to the hypothesis that an adaptive change may be involved, possibly at the level of gene expression. We have examined this hypothesis by treating rats over a time course of up to 32 days with either imipramine, mianserin, fluvoxamine, citalopram, amoxapine or saline and measuring the levels of mRNAs encoding the 5HT1A, 5HT1B, 5HT1C and 5HT2 receptors, the enzymes tryptophan hydroxylase and aromatic amino acid decarboxylase, and the 5HT transporter. None of the treatments gave rise to significant changes in any of the mRNA levels at any time point. These results suggest that the reported changes in 5HT receptor numbers do not occur as a result of changes in the abundance of their encoding mRNAs, and that changes to the latter is not central to the therapeutic effects of antidepressant drugs.",
+      "journal": "Neuropharmacology",
+      "year": "1994",
+      "mesh_terms": "Animals; Antidepressive Agents; Autoradiography; Base Sequence; Brain Chemistry; Carrier Proteins; In Situ Hybridization; Isomerism; Male; Membrane Glycoproteins; Membrane Transport Proteins; Molecular Sequence Data; Nerve Tissue Proteins; Oligonucleotide Probes; RNA, Messenger; Rats; Rats, Wistar; Receptors, Serotonin; Serotonin; Serotonin Plasma Membrane Transport Proteins; Tryptophan Hydroxylase",
+      "matched_tier": "broad"
+    }
+  ]
+}

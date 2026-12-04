@@ -1,0 +1,31 @@
+{
+  "summary": {
+    "drug_name": "enasidenib",
+    "gene_symbol": "CYP3A4",
+    "query": "(\"enasidenib\"[Title/Abstract]) AND ((\"CYP3A4\"[Title/Abstract] OR \"cytochrome P450 3A4\"[Title/Abstract]) OR \"CYP3A4\"[MeSH Terms])",
+    "total_matches": 2,
+    "retrieved": 2,
+    "coverage": 1.0,
+    "with_abstract": 2,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "38563070",
+      "title": "Assessment of CYP-Mediated Drug Interactions for Enasidenib Based on a Cocktail Study in Patients with Relapse or Refractory Acute Myeloid Leukemia or Myelodysplastic Syndrome.",
+      "abstract": "As a selective and potent inhibitor targeting the isocitrate dehydrogenase-2 (IDH2) mutant protein, enasidenib obtained approval from the US Food and Drug Administration (FDA) in 2017 for adult patients with acute myeloid leukemia (AML) with an IDH2 mutation. In vitro investigations demonstrated that enasidenib affects various drug metabolic enzymes and transporters. This current investigation aimed to assess enasidenib on the pharmacokinetics (PKs) of CYP substrates, including dextromethorphan (CYP2D6 probe drug), flurbiprofen (CYP2C9 probe drug), midazolam (CYP3A4 probe drug), omeprazole (CYP2C19 probe drug), and pioglitazone (CYP2C8 probe drug), in patients with AML or myelodysplastic syndrome. Results showed that following the co-administration of enasidenib (100 mg, once daily) for 28 days, the PK parameters AUC(0-\u221e) and Cmax of dextromethorphan increased by 1.37 (90% confidence interval (CI): 0.96, 1.96) and 1.24 (90% CI: 0.94, 1.65)-fold, respectively, compared to dextromethorphan alone. For flurbiprofen, these parameters increased by 1.14 (90%CI: 1.01, 1.29) and 0.97 (90% CI 0.86, 1.08)-fold, respectively, when compared to flurbiprofen alone. Conversely, midazolam exhibited decreases to 0.57 (90% CI 0.34, 0.97) and 0.77 (90% CI 0.39, 1.53)-fold, respectively, in comparison to midazolam alone. The parameters for omeprazole increased by 1.86 (90% CI: 1.33, 2.60) and 1.47 (0.93, 2.31)-fold, respectively, compared to omeprazole alone, while those for pioglitazone decreased to 0.80 (90% CI: 0.62, 1.03) and 0.87 (90% CI: 0.65, 1.16)-fold, respectively, in comparison to pioglitazone alone. These findings provide valuable insights into dose recommendations concerning drugs acting as substrates of CYP2D6, CYP2C9, CYP3A4, CYP2C19, and CYP2C8 when administered concurrently with enasidenib.\u00a9 2024, The American College of Clinical Pharmacology.",
+      "journal": "Journal of clinical pharmacology",
+      "year": "2024",
+      "mesh_terms": "Humans; Male; Drug Interactions; Middle Aged; Leukemia, Myeloid, Acute; Female; Aged; Myelodysplastic Syndromes; Midazolam; Pioglitazone; Dextromethorphan; Pyridines; Flurbiprofen; Triazines; Adult; Omeprazole; Cytochrome P-450 Enzyme System; Antineoplastic Agents; Recurrence; Aged, 80 and over; Aminopyridines"
+    },
+    {
+      "PMID": "32683457",
+      "title": "Drug-drug interactions of newly approved small molecule inhibitors for acute myeloid leukemia.",
+      "abstract": "Several small molecule inhibitors (SMIs) have been recently approved for AML patients. These targeted therapies could be more tolerable than classical antineoplastics, but potential drug-drug interactions (DDI) are relatively frequent. Underestimation or lack of appropriate awareness and management of DDIs with SMIs can jeopardize therapeutic success in AML patients, which often require multiple concomitant medications in the context of prior comorbidities or for the prevention and treatment of infectious and other complications. In this systematic review, we analyze DDIs of glasdegib, venetoclax, midostaurin, quizartinib, gilteritinib, enasidenib, and ivosidenib. CYP3A4 is the main enzyme responsible for SMIs metabolism, and strong CYP3A4 inhibitors, such azoles, could increase drug exposure and toxicity; therefore dose adjustments (venetoclax, quizartinib, and ivosidenib) or alternative therapies or close monitoring (glasdegib, midostaurin, and gilteritinib) are recommended. Besides, coadministration of strong CYP3A4 inducers with SMIs should be avoided due to potential decrease of efficacy. Regarding tolerability, QTc prolongation is frequently observed for most of approved SMIs, and drugs with a potential to prolong the QTc interval and CYP3A4 inhibitors should be avoided and replaced by alternative treatments. In this study, we critically assess the DDIs of SMIs, and we summarize best management options for these new drugs and concomitant medications.",
+      "journal": "Annals of hematology",
+      "year": "2020",
+      "mesh_terms": "Antineoplastic Agents; Benzimidazoles; Bridged Bicyclo Compounds, Heterocyclic; Cytochrome P-450 CYP3A Inhibitors; Drug Approval; Drug Interactions; Drugs, Investigational; Humans; Leukemia, Myeloid, Acute; Long QT Syndrome; Phenylurea Compounds; Protein Kinase Inhibitors; Staurosporine; Sulfonamides"
+    }
+  ]
+}

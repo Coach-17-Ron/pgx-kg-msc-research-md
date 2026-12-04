@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "drug_name": "nitroglycerin",
+    "gene_symbol": "CACNA1C",
+    "query": "(\"nitroglycerin\"[Title/Abstract]) AND ((\"CACNA1C\"[Title/Abstract]) OR \"CACNA1C\"[MeSH Terms])",
+    "total_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

@@ -1,0 +1,39 @@
+{
+  "summary": {
+    "drug_name": "valdecoxib",
+    "gene_symbol": "CYP2C9",
+    "query": "(\"valdecoxib\"[Title/Abstract]) AND ((\"CYP2C9\"[Title/Abstract] OR \"cytochrome P450 2C9\"[Title/Abstract]) OR \"CYP2C9\"[MeSH Terms])",
+    "total_matches": 3,
+    "retrieved": 3,
+    "coverage": 1.0,
+    "with_abstract": 3,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "19422321",
+      "title": "Genetically based impairment in CYP2C8- and CYP2C9-dependent NSAID metabolism as a risk factor for gastrointestinal bleeding: is a combination of pharmacogenomics and metabolomics required to improve personalized medicine?",
+      "abstract": "Polymorphisms in CYP2C8 and CYP2C9 are common in all the human populations and many CYP2C8 and CYP2C9 gene variations cause decreased enzyme activity towards the NSAIDs aceclofenac, celecoxib, diclofenac, ibuprofen, indomethazine, lornoxicam, meloxicam, naproxen, piroxicam, tenoxicam and valdecoxib. This impairment in drug biodisposition alters drug pharmacokinetics, with carriers of detrimental mutations displaying increased values of AUC and decreased drug clearance. Individuals carrying the gene variants CYP2C8*3 (rs11572080; rs10509681), CYP2C9*2 (rs1799853) or CYP2C9*3 (rs1057910) show increased risk of developing acute gastrointestinal bleeding during the use of NSAID that are CYP2C8 or CYP2C9 substrates. However, it is not known whether parent drugs or products of alternative metabolic pathways are responsible for bleeding. We present an overview of the current knowledge of relevant polymorphisms of CYP2C8 and CYP2C9 genes, their association with NSAID metabolism and pharmacokinetics and a meta-analysis that confirms the clinical significance of these gene variations with regard to gastrointestinal bleeding.",
+      "journal": "Expert opinion on drug metabolism & toxicology",
+      "year": "2009",
+      "mesh_terms": "Anti-Inflammatory Agents, Non-Steroidal; Aryl Hydrocarbon Hydroxylases; Cytochrome P-450 CYP2C8; Cytochrome P-450 CYP2C9; Economics, Pharmaceutical; Gastrointestinal Hemorrhage; Genetic Predisposition to Disease; Humans; Metabolomics; Polymorphism, Genetic; Risk Assessment"
+    },
+    {
+      "PMID": "16118328",
+      "title": "Impact of CYP2C9 genotype on pharmacokinetics: are all cyclooxygenase inhibitors the same?",
+      "abstract": "The market withdrawals of rofecoxib (Vioxx) and valdecoxib (Bextra) have focused considerable attention on the side effect profiles of cyclooxygenase (COX) inhibitors. As a result, attempts will be made to identify risk factors in the hope that physicians might be able to ensure patient safety. At first glance, CYP2C9 genotype might be considered a risk factor because many COX inhibitors are CYP2C9 substrates in vitro. This observation has led some to hypothesize that a reduction in clearance, in subjects expressing variant forms of the enzyme (e.g., CYP2C9*1/*3 or CYP2C9*3/*3 genotype), will lead to increased exposure and a greater risk of cardiovascular or gastrointestinal side effects. For any drug, however, one has to consider all clearance pathways. Therefore, a number of COX inhibitors were surveyed and it was determined that CYP2C9 plays a relatively minor role in the overall clearance (<or=20% of the dose) of sulindac, naproxen, ketoprofen, diclofenac, rofecoxib, and etoricoxib. CYP2C9 genotype would have no clinically meaningful impact on the pharmacokinetics of these drugs. In contrast, CYP2C9 genotype is expected to impact the clearance of ibuprofen, indomethacin, flurbiprofen, celecoxib, valdecoxib, lornoxicam, tenoxicam, meloxicam, and piroxicam. However, even when CYP2C9 is a major determinant of clearance, it is necessary to consider CYP2C8 genotype (e.g., ibuprofen) and, possibly, CYP3A4 activity (e.g., celecoxib, valdecoxib, and meloxicam) also.",
+      "journal": "Drug metabolism and disposition: the biological fate of chemicals",
+      "year": "2005",
+      "mesh_terms": "Animals; Aryl Hydrocarbon Hydroxylases; Cardiovascular System; Cyclooxygenase 2 Inhibitors; Cyclooxygenase Inhibitors; Cytochrome P-450 CYP2C8; Cytochrome P-450 CYP2C9; Cytochrome P-450 CYP3A; Cytochrome P-450 Enzyme System; Gastrointestinal Tract; Genotype; Humans; Polymorphism, Genetic; Risk Factors; Substrate Specificity"
+    },
+    {
+      "PMID": "11753007",
+      "title": "Effects of parecoxib, a parenteral COX-2-specific inhibitor, on the pharmacokinetics and pharmacodynamics of propofol.",
+      "abstract": "Parecoxib, a cyclooxygenase-2-specific inhibitor with intended perioperative analgesic and antiinflammatory use, is a parenterally administered inactive prodrug undergoing rapid hydrolysis in vivo to the active cyclooxygenase-2 inhibitor valdecoxib. Both parecoxib and valdecoxib inhibit human cytochrome P450 2C9 (CYP2C9) activity in vitro. Thus, a potential exists for in vivo interactions with other CYP2C9 substrates, including propofol. This investigation determined the influence of parecoxib on the pharmacokinetics and pharmacodynamics of bolus dose propofol in human volunteers.This was a randomized, balanced crossover, placebo-controlled, double-blind, clinical investigation. Twelve healthy 21- to 37-yr-old subjects were studied after providing institutional review board-approved written informed consent. Each subject received a 2-mg/kg intravenous propofol bolus 1 h after placebo (control) or 40 mg intravenous parecoxib on two occasions. Venous concentrations of propofol, parecoxib, and parecoxib metabolites were determined by mass spectrometry. Pharmacokinetic parameters were determined by noncompartmental analysis. Pharmacodynamic measurements included clinical endpoints, cognitive function (memory, Digit-Symbol Substitution Tests), subjective self-assessment of recovery (Visual Analog Scale) performed at baseline, 15, 30, 60 min after propofol, and sedation depth measured by Bispectral Index.Propofol plasma concentrations were similar between placebo- and parecoxib-treated subjects. No significant differences were found in pharmacokinetic parameters (Cmax, clearance, elimination half-life, volume of distribution) or pharmacodynamic parameters (clinical endpoints [times to: loss of consciousness, apnea, return of response to voice], Bispectral Index scores, Digit-Symbol Substitution Test scores, memory, Visual Analog Scale scores, propofol EC(50)).Single-bolus parecoxib, in doses to be used perioperatively, does not alter the disposition or the magnitude or time course of clinical effects of bolus propofol. Effects on a propofol infusion were not evaluated.",
+      "journal": "Anesthesiology",
+      "year": "2002",
+      "mesh_terms": "Adult; Anesthetics, Intravenous; Aryl Hydrocarbon Hydroxylases; Cross-Over Studies; Cyclooxygenase Inhibitors; Cytochrome P-450 CYP2C9; Cytochrome P-450 Enzyme System; Double-Blind Method; Drug Interactions; Electroencephalography; Female; Humans; Isoxazoles; Male; Propofol; Steroid 16-alpha-Hydroxylase; Steroid Hydroxylases"
+    }
+  ]
+}

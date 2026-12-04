@@ -1,0 +1,31 @@
+drug_name,gene_symbol,query,total_matches,retrieved,coverage,with_abstract,without_abstract,published_after_snapshot
+ketanserin,ABCB1,"(""ketanserin""[Title/Abstract]) AND ((""ABCB1""[Title/Abstract] OR ""MDR1""[Title/Abstract] OR ""P-glycoprotein""[Title/Abstract] OR ""P-gp""[Title/Abstract]) OR ""ABCB1""[MeSH Terms])",4,4,1.0,4,0,0
+nebivolol,ABCB1,"(""nebivolol""[Title/Abstract]) AND ((""ABCB1""[Title/Abstract] OR ""MDR1""[Title/Abstract] OR ""P-glycoprotein""[Title/Abstract] OR ""P-gp""[Title/Abstract]) OR ""ABCB1""[MeSH Terms])",1,1,1.0,1,0,0
+bepridil,CYP3A4,"(""bepridil""[Title/Abstract]) AND ((""CYP3A4""[Title/Abstract] OR ""cytochrome P450 3A4""[Title/Abstract]) OR ""CYP3A4""[MeSH Terms])",2,2,1.0,2,0,0
+enasidenib,CYP3A4,"(""enasidenib""[Title/Abstract]) AND ((""CYP3A4""[Title/Abstract] OR ""cytochrome P450 3A4""[Title/Abstract]) OR ""CYP3A4""[MeSH Terms])",2,2,1.0,2,0,0
+tapentadol,CYP2D6,"(""tapentadol""[Title/Abstract]) AND ((""CYP2D6""[Title/Abstract] OR ""cytochrome P450 2D6""[Title/Abstract] OR ""debrisoquine hydroxylase""[Title/Abstract]) OR ""CYP2D6""[MeSH Terms])",10,10,1.0,10,0,0
+calcein,SLCO1B1,"(""calcein""[Title/Abstract]) AND ((""SLCO1B1""[Title/Abstract] OR ""OATP1B1""[Title/Abstract] OR ""OATP-C""[Title/Abstract]) OR ""SLCO1B1""[MeSH Terms])",4,4,1.0,4,0,0
+droperidol,CYP2D6,"(""droperidol""[Title/Abstract]) AND ((""CYP2D6""[Title/Abstract] OR ""cytochrome P450 2D6""[Title/Abstract] OR ""debrisoquine hydroxylase""[Title/Abstract]) OR ""CYP2D6""[MeSH Terms])",1,1,1.0,1,0,0
+esmolol,ADRB2,"(""esmolol""[Title/Abstract]) AND ((""ADRB2""[Title/Abstract] OR ""beta2 adrenergic receptor""[Title/Abstract] OR ""beta-2 adrenoceptor""[Title/Abstract]) OR ""ADRB2""[MeSH Terms])",4,4,1.0,4,0,0
+midazolam,CYP2C19,"(""midazolam""[Title/Abstract]) AND ((""CYP2C19""[Title/Abstract] OR ""cytochrome P450 2C19""[Title/Abstract] OR ""S-mephenytoin hydroxylase""[Title/Abstract]) OR ""CYP2C19""[MeSH Terms])",375,375,1.0,375,0,0
+sunitinib,CYP2C9,"(""sunitinib""[Title/Abstract]) AND ((""CYP2C9""[Title/Abstract] OR ""cytochrome P450 2C9""[Title/Abstract]) OR ""CYP2C9""[MeSH Terms])",2,2,1.0,2,0,0
+omeprazole,CYP2C9,"(""omeprazole""[Title/Abstract]) AND ((""CYP2C9""[Title/Abstract] OR ""cytochrome P450 2C9""[Title/Abstract]) OR ""CYP2C9""[MeSH Terms])",292,292,1.0,292,0,0
+fentanyl,KCNH2,"(""fentanyl""[Title/Abstract]) AND ((""KCNH2""[Title/Abstract] OR ""hERG""[Title/Abstract] OR ""HERG""[Title/Abstract] OR ""Kv11.1""[Title/Abstract]) OR ""KCNH2""[MeSH Terms])",12,12,1.0,11,1,0
+fludarabine,TYMS,"(""fludarabine""[Title/Abstract]) AND ((""TYMS""[Title/Abstract] OR ""thymidylate synthase""[Title/Abstract] OR ""thymidylate synthetase""[Title/Abstract]) OR ""TYMS""[MeSH Terms])",2,2,1.0,2,0,0
+celiprolol,ADRB1,"(""celiprolol""[Title/Abstract]) AND ((""ADRB1""[Title/Abstract] OR ""beta1 adrenergic receptor""[Title/Abstract] OR ""beta-1 adrenoceptor""[Title/Abstract]) OR ""ADRB1""[MeSH Terms])",30,30,1.0,30,0,0
+ritonavir,SLCO1B1,"(""ritonavir""[Title/Abstract]) AND ((""SLCO1B1""[Title/Abstract] OR ""OATP1B1""[Title/Abstract] OR ""OATP-C""[Title/Abstract]) OR ""SLCO1B1""[MeSH Terms])",57,57,1.0,57,0,0
+nilotinib,EGFR,"(""nilotinib""[Title/Abstract]) AND ((""EGFR""[Title/Abstract] OR ""HER1""[Title/Abstract] OR ""ErbB1""[Title/Abstract] OR ""epidermal growth factor receptor""[Title/Abstract]) OR ""EGFR""[MeSH Terms])",33,32,0.9697,32,0,0
+isoproterenol,GRK4,"(""isoproterenol""[Title/Abstract] OR ""isoprenaline""[Title/Abstract]) AND ((""GRK4""[Title/Abstract] OR ""G protein-coupled receptor kinase 4""[Title/Abstract]) OR ""GRK4""[MeSH Terms])",3,3,1.0,3,0,0
+vemurafenib,CYP3A5,"(""vemurafenib""[Title/Abstract]) AND ((""CYP3A5""[Title/Abstract] OR ""cytochrome P450 3A5""[Title/Abstract]) OR ""CYP3A5""[MeSH Terms])",0,0,,0,0,0
+acetylcysteine,MTHFR,"(""acetylcysteine""[Title/Abstract] OR ""N-acetylcysteine""[Title/Abstract] OR ""NAC""[Title/Abstract]) AND ((""MTHFR""[Title/Abstract] OR ""methylenetetrahydrofolate reductase""[Title/Abstract]) OR ""MTHFR""[MeSH Terms])",11,11,1.0,11,0,0
+tamoxifen,KCNH2,"(""tamoxifen""[Title/Abstract]) AND ((""KCNH2""[Title/Abstract] OR ""hERG""[Title/Abstract] OR ""HERG""[Title/Abstract] OR ""Kv11.1""[Title/Abstract]) OR ""KCNH2""[MeSH Terms])",4,4,1.0,4,0,0
+nimesulide,G6PD,"(""nimesulide""[Title/Abstract]) AND ((""G6PD""[Title/Abstract] OR ""glucose-6-phosphate dehydrogenase""[Title/Abstract]) OR ""G6PD""[MeSH Terms])",1,1,1.0,0,1,0
+acetazolamide,HLA-DQB1,"(""acetazolamide""[Title/Abstract]) AND ((""HLA-DQB1""[Title/Abstract] OR ""HLA DQB1""[Title/Abstract] OR ""HLA-DQ""[Title/Abstract]) OR ""HLA-DQB1""[MeSH Terms])",0,0,,0,0,0
+enalapril,AGTR1,"(""enalapril""[Title/Abstract]) AND ((""AGTR1""[Title/Abstract] OR ""angiotensin II type 1 receptor""[Title/Abstract] OR ""AT1 receptor""[Title/Abstract]) OR ""AGTR1""[MeSH Terms])",231,231,1.0,231,0,0
+escitalopram,SRP19,"(""escitalopram""[Title/Abstract]) AND ((""SRP19""[Title/Abstract] OR ""signal recognition particle 19""[Title/Abstract]) OR ""SRP19""[MeSH Terms])",0,0,,0,0,0
+clarithromycin,NR1I2,"(""clarithromycin""[Title/Abstract]) AND ((""NR1I2""[Title/Abstract] OR ""PXR""[Title/Abstract] OR ""pregnane X receptor""[Title/Abstract]) OR ""NR1I2""[MeSH Terms])",2,2,1.0,2,0,0
+mifepristone,CYP3A5,"(""mifepristone""[Title/Abstract] OR ""RU-486""[Title/Abstract] OR ""RU486""[Title/Abstract]) AND ((""CYP3A5""[Title/Abstract] OR ""cytochrome P450 3A5""[Title/Abstract]) OR ""CYP3A5""[MeSH Terms])",7,7,1.0,7,0,0
+chlorothiazide,ADD1,"(""chlorothiazide""[Title/Abstract]) AND ((""ADD1""[Title/Abstract] OR ""alpha-adducin""[Title/Abstract] OR ""adducin""[Title/Abstract]) OR ""ADD1""[MeSH Terms])",0,0,,0,0,0
+fluoxetine,COMT,"(""fluoxetine""[Title/Abstract]) AND ((""COMT""[Title/Abstract] OR ""catechol-O-methyltransferase""[Title/Abstract]) OR ""COMT""[MeSH Terms])",13,13,1.0,13,0,0
+epinephrine,COMT,"(""epinephrine""[Title/Abstract] OR ""adrenaline""[Title/Abstract]) AND ((""COMT""[Title/Abstract] OR ""catechol-O-methyltransferase""[Title/Abstract]) OR ""COMT""[MeSH Terms])",233,232,0.9957,227,5,0
+torasemide,G6PD,"(""torasemide""[Title/Abstract] OR ""torsemide""[Title/Abstract]) AND ((""G6PD""[Title/Abstract] OR ""glucose-6-phosphate dehydrogenase""[Title/Abstract]) OR ""G6PD""[MeSH Terms])",0,0,,0,0,0

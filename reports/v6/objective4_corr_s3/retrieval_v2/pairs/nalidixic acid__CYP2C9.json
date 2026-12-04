@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "nalidixic acid",
+    "gene_symbol": "CYP2C9",
+    "query_specific": "(\"nalidixic acid\"[Title/Abstract]) AND (\"CYP2C9\"[Title/Abstract] OR \"cytochrome P450 2C9\"[Title/Abstract] OR \"CPC9\"[Title/Abstract] OR \"CYP2C\"[Title/Abstract] OR \"CYP2C10\"[Title/Abstract] OR \"CYPIIC9\"[Title/Abstract] OR \"P450-2C9\"[Title/Abstract] OR \"P450IIC9\"[Title/Abstract])",
+    "query_union": "(\"nalidixic acid\"[Title/Abstract]) AND (\"CYP2C9\"[Title/Abstract] OR \"cytochrome P450 2C9\"[Title/Abstract] OR \"CPC9\"[Title/Abstract] OR \"CYP2C\"[Title/Abstract] OR \"CYP2C10\"[Title/Abstract] OR \"CYPIIC9\"[Title/Abstract] OR \"P450-2C9\"[Title/Abstract] OR \"P450IIC9\"[Title/Abstract] OR \"cytochrome P-450 S-mephenytoin 4-hydroxylase\"[Title/Abstract] OR \"cytochrome P-450MP\"[Title/Abstract] OR \"cytochrome P450 PB-1\"[Title/Abstract] OR \"cytochrome P450, family 2, subfamily C, polypeptide 9\"[Title/Abstract] OR \"flavoprotein-linked monooxygenase\"[Title/Abstract] OR \"microsomal monooxygenase\"[Title/Abstract] OR \"xenobiotic monooxygenase\"[Title/Abstract] OR \"cytochrome P450 family 2 subfamily C member 9\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"CYPIIC9\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P-450 S-mephenytoin 4-hydroxylase\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P450 PB-1\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P450 family 2 subfamily C member 9\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}
