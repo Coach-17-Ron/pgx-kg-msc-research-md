@@ -1,0 +1,15 @@
+relation_family,source_database,edges
+Chemical__Chemical,SSI-DDI,36387
+Gene__Pathway,Reactome,28733
+Gene__Gene,STRING,26870
+Chemical__Variant,ClinPGx,6770
+Chemical__Gene,ClinPGx,6733
+Disease__Variant,ClinPGx,4356
+Chemical__Haplotype,ClinPGx,4115
+Disease__Gene,ClinPGx,3956
+Disease__Haplotype,ClinPGx,3089
+Gene__Gene,ClinPGx,1276
+Gene__Variant,ClinPGx,390
+Gene__Haplotype,ClinPGx,145
+Chemical__Chemical,ClinPGx,44
+Disease__Disease,ClinPGx,11

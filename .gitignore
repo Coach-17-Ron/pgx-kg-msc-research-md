@@ -31,3 +31,4 @@ github_export_*.err
 
 # Editor backups
 *.bak
+reports/v6/objective1_status.tsv

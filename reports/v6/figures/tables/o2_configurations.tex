@@ -1,0 +1,27 @@
+\begin{tabular}{lllllll}
+\toprule
+architecture & condition & drug\_encoding & MRR\_mean & MRR\_std & Hits@10\_mean & pair\_MRR\_micro\_mean \\
+\midrule
+gcn & connected & graph & 0.3309 & 0.0131 & 0.5848 & 0.1044 \\
+gcn & connected & molecular & 0.3510 & 0.0213 & 0.6165 & 0.1069 \\
+gcn & strict & graph & 0.3209 & 0.0199 & 0.5890 & 0.1005 \\
+gcn & strict & molecular & 0.3588 & 0.0245 & 0.6124 & 0.1107 \\
+hgt & connected & graph & 0.3212 & 0.0344 & 0.5953 & 0.1018 \\
+hgt & connected & molecular & 0.3093 & 0.0395 & 0.5720 & 0.0979 \\
+hgt & strict & graph & 0.3271 & 0.0405 & 0.5825 & 0.0981 \\
+hgt & strict & molecular & 0.3555 & 0.0342 & 0.6166 & 0.1113 \\
+mlp & strict & molecular & 0.3367 & 0.0563 & 0.6250 & 0.1051 \\
+rgat & connected & graph & 0.3295 & 0.0252 & 0.5783 & 0.1046 \\
+rgat & connected & molecular & 0.3477 & 0.0088 & 0.6081 & 0.1101 \\
+rgat & strict & graph & 0.3262 & 0.0346 & 0.5783 & 0.0967 \\
+rgat & strict & molecular & 0.3433 & 0.0333 & 0.6166 & 0.1084 \\
+rgcn & connected & graph & 0.3354 & 0.0525 & 0.6037 & 0.1052 \\
+rgcn & connected & molecular & 0.3322 & 0.0279 & 0.6080 & 0.1054 \\
+rgcn & strict & graph & 0.3359 & 0.0356 & 0.6123 & 0.1010 \\
+rgcn & strict & molecular & 0.3382 & 0.0183 & 0.6059 & 0.1068 \\
+sage & connected & graph & 0.3388 & 0.0189 & 0.5890 & 0.1048 \\
+sage & connected & molecular & 0.3446 & 0.0315 & 0.5869 & 0.1075 \\
+sage & strict & graph & 0.3100 & 0.0140 & 0.5614 & 0.0946 \\
+sage & strict & molecular & 0.3319 & 0.0154 & 0.6059 & 0.1052 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,15 @@
+scope,edge_group,edges,pairs_unordered,seeds
+master evidence graph,chemical-biology,17618.0,17618.0,0
+master evidence graph,drug-drug,36431.0,36237.0,0
+master evidence graph,other biological,11947.0,11947.0,0
+master evidence graph,gene-gene,28146.0,27633.0,0
+master evidence graph,gene-pathway,28733.0,28733.0,0
+connected,chemical-biology,29528.4,14764.2,5
+connected,drug-drug,72862.0,36237.0,5
+connected,gene-gene,56292.0,27633.0,5
+connected,gene-pathway,57466.0,28733.0,5
+connected,other biological,23894.0,11947.0,5
+strict,drug-drug,46730.4,23261.6,5
+strict,gene-gene,56292.0,27633.0,5
+strict,gene-pathway,57466.0,28733.0,5
+strict,other biological,23894.0,11947.0,5

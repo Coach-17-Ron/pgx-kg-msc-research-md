@@ -1,0 +1,6 @@
+{
+  "paired_vs_baseline.csv": "reports/v6/evaluation/per_drug_test_metrics.csv",
+  "gene_support_distribution.csv": "artifacts/pyg/v6_strict/seed_*/supervision.pt + data/splits/v5_supervision_v1/seed_*/train_positive.csv",
+  "gene_prior_ranks.csv": "as above",
+  "v5_shortlist_priors.csv": "reports/v6/objective4/shortlist_v5pairs.csv + gene_prior_ranks.csv"
+}

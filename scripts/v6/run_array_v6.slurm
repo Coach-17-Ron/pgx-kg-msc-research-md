@@ -12,7 +12,7 @@ set -euo pipefail
 
 PROJECT="${PGX_V6_ROOT:-$HOME/PGX_KG_V6}"
 VENV="${PGX_V6_VENV:-$HOME/MLPKGA007_MSC_clean/.venv-pyg-p100}"
-MANIFEST="reports/v6/run_manifest.csv"
+MANIFEST="${PGX_V6_MANIFEST:-reports/v6/run_manifest.csv}"
 
 cd "$PROJECT"
 source "$VENV/bin/activate"
