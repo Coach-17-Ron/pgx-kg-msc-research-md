@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "escitalopram",
+    "gene_symbol": "SRP19",
+    "query_specific": "(\"escitalopram\"[Title/Abstract]) AND (\"SRP19\"[Title/Abstract] OR \"signal recognition particle 19\"[Title/Abstract])",
+    "query_union": "(\"escitalopram\"[Title/Abstract]) AND (\"SRP19\"[Title/Abstract] OR \"signal recognition particle 19\"[Title/Abstract] OR \"signal recognition particle 19 kDa protein\"[Title/Abstract] OR \"signal recognition particle 19kD\"[Title/Abstract] OR \"signal recognition particle 19kDa\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"signal recognition particle 19kD\"[Title/Abstract]; QuotedPhraseNotFound: \"signal recognition particle 19kDa\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

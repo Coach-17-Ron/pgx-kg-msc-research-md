@@ -1,0 +1,46 @@
+{
+  "summary": {
+    "drug_name": "clarithromycin",
+    "gene_symbol": "NR1I2",
+    "query_specific": "(\"clarithromycin\"[Title/Abstract]) AND (\"NR1I2\"[Title/Abstract] OR \"PXR\"[Title/Abstract] OR \"pregnane X receptor\"[Title/Abstract] OR \"ONR1\"[Title/Abstract] OR \"PAR1\"[Title/Abstract] OR \"PAR2\"[Title/Abstract] OR \"PARq\"[Title/Abstract])",
+    "query_union": "(\"clarithromycin\"[Title/Abstract]) AND (\"NR1I2\"[Title/Abstract] OR \"PXR\"[Title/Abstract] OR \"pregnane X receptor\"[Title/Abstract] OR \"ONR1\"[Title/Abstract] OR \"PAR1\"[Title/Abstract] OR \"PAR2\"[Title/Abstract] OR \"PARq\"[Title/Abstract] OR \"nuclear receptor subfamily 1 group I member 2\"[Title/Abstract] OR \"orphan nuclear receptor PAR1\"[Title/Abstract] OR \"orphan nuclear receptor PXR\"[Title/Abstract] OR \"steroid and xenobiotic receptor\"[Title/Abstract])",
+    "warnings": "QuotedPhraseNotFound: \"orphan nuclear receptor PAR1\"[Title/Abstract]",
+    "total_matches": 3,
+    "total_specific": 3,
+    "broad_only_matches": 0,
+    "retrieved": 3,
+    "coverage": 1.0,
+    "with_abstract": 3,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "21690264",
+      "title": "Oral absorption of clarithromycin is nearly abolished by chronic comedication of rifampicin in foals.",
+      "abstract": "The delivery of clarithromycin (CRL) to its site of action in bronchial/alveolar epithelial cells (EC), bronchial epithelial lining fluid (ELF), and bronchoalveolar lavage cells (BALC) may be influenced by CYP3A4 and the drug transporters, ATP-binding cassette (ABC) B1 and ABCC2 and organic anion-transporting polypeptides (OATPs), which can be modulated and/or up-regulated via the nuclear pregnane X receptor (PXR) by rifampicin (RIF). Therefore, we evaluated the disposition and pulmonary distribution of CLR (7.5 mg/kg b.i.d., 21 days) and expression of ABCB1, ABCC2, OATP1A2, and OATP2B1 in EC and BALC before and after comedication of RIF (10 mg/kg b.i.d., 11 days) in nine healthy foals (41-61 days, 115-159 kg) in which the genetic homology of drug transporters is close to that of their human analogs. After RIF comedication, relative bioavailability of CLR decreased by more than 90%. Concentrations in plasma (29.8 \u00b1 26.3 versus 462 \u00b1 368 ng/ml), ELF (0.69 \u00b1 0.66 versus 9.49 \u00b1 6.12 \u03bcg/ml), and BALC (10.2 \u00b1 10.2 \u03bcg/ml 264 \u00b1 375 \u03bcg/ml; all P < 0.05) were lowered drastically, whereas levels of the metabolite 14-hydroxyclarithromycin were not elevated despite higher 4\u03b2-hydroxycholesterol/cholesterol plasma concentration ratio, a surrogate for CYP3A4 induction. In the presence of CLR, ABCC2 and PXR mRNA contents were significantly and coordinately (r(2) = 0.664, P < 0.001) reduced in BALC after RIF. In EC, mRNA expression of OATP1A2 increased but that of OATP2B1 decreased (both P < 0.05). RIF interrupts oral absorption and decreases CRL plasma levels below the minimal inhibitory concentration for eradication of Rhodococcus equi. Evidence that RIF influences the cellular uptake of CLR in bronchial cells and the PXR expression in BALC in the presence of high CLR concentrations exists.",
+      "journal": "Drug metabolism and disposition: the biological fate of chemicals",
+      "year": "2011",
+      "mesh_terms": "ATP-Binding Cassette Transporters; Absorption; Animals; Bronchi; Cholesterol; Clarithromycin; Drug Interactions; Epithelial Cells; Horses; Hydroxycholesterols; Lung; Mouth Mucosa; Multidrug Resistance-Associated Protein 2; Organic Anion Transporters; Pregnane X Receptor; RNA, Messenger; Receptors, Steroid; Rifampin",
+      "matched_tier": "specific"
+    },
+    {
+      "PMID": "19258275",
+      "title": "Tetracyclines modulate protease-activated receptor 2-mediated proinflammatory reactions in epidermal keratinocytes.",
+      "abstract": "In addition to their antibiotic effects, tetracyclines have anti-inflammatory action that is often beneficial in the control of inflammatory skin disorders. In this study, we examined the effects of tetracycline (TET) and two of its derivatives, doxycycline (DOX) and minocycline (MIN), on the production of interleukin-8 (IL-8) elicited by the activation of protease-activated receptor 2 (PAR2) in normal human epidermal keratinocytes (NHEK). In NHEK, the production of IL-8 stimulated by an agonist peptide of PAR2, SLIGKIV-NH(2), at 100 microM was significantly reduced by TET, DOX, or MIN at 5 and 10 microM, concentrations that are noncytotoxic. The tumor necrosis factor alpha (TNF-alpha)-induced production of IL-8 was synergistically augmented by SLIGKIV-NH(2), and that synergistic increase in the production of IL-8 was suppressed by 100 nM PAR2-specific small interfering RNA. It was also suppressed by TET, DOX, or MIN but not by the 14-membered-ring macrolide antibiotics erythromycin, roxithromycin, and clarithromycin, which also have anti-inflammatory activities, at 10 microM. These results suggest that tetracyclines attenuate the PAR2-IL-8 axis in keratinocytes and thereby effectively modulate proinflammatory responses in the skin.",
+      "journal": "Antimicrobial agents and chemotherapy",
+      "year": "2009",
+      "mesh_terms": "Anti-Bacterial Agents; Cells, Cultured; Epidermal Cells; Epidermis; Humans; Inflammation; Interleukin-8; Keratinocytes; Receptor, PAR-2; Tetracyclines",
+      "matched_tier": "specific"
+    },
+    {
+      "PMID": "18473749",
+      "title": "Drugs behave as substrates, inhibitors and inducers of human cytochrome P450 3A4.",
+      "abstract": "Human cytochrome P450 (CYP) 3A4 is the most abundant hepatic and intestinal phase I enzyme that metabolizes approximately 50% marketed drugs. The crystal structure of bound and unbound CYP3A4 has been recently constructed, and a small active site and a peripheral binding site are identified. A recent study indicates that CYP3A4 undergoes dramatic conformational changes upon binding to ketoconazole or erythromycin with a differential but substantial (>80%) increase in the active site volume, providing a structural basis for ligand promiscuity of CYP3A4. A number of important drugs have been identified as substrates, inducers and/or inhibitors of CYP3A4. The ability of drugs to act as inducers, inhibitors, or substrates for CYP3A is predictive of whether concurrent administration of these compounds with a known CYP3A substrate might lead to altered drug disposition, efficacy or toxicity. The substrates of CYP3A4 considerably overlap with those of P-glycoprotein (P-gp). To date, the identified clinically important CYP3A4 inhibitors mainly include macrolide antibiotics (e.g., clarithromycin, and erythromycin), anti-HIV agents (e.g., ritonavir and delavirdine), antidepressants (e.g. fluoxetine and fluvoxamine), calcium channel blockers (e.g. verapamil and diltiazem), steroids and their modulators (e.g., gestodene and mifepristone), and several herbal and dietary components. Many of these drugs are also mechanism-based inhibitors of CYP3A4, which involves formation of reactive metabolites, binding to CYP3A4 and irreversible enzyme inactivation. A small number of drugs such as rifampin, phenytoin and ritonavir are identified as inducers of CYP3A4. The orphan nuclear receptor, pregnane X receptor (PXR), have been found to play a critical role in the induction of CYP3A4. The inhibition or induction of CYP3A4 by drugs often causes unfavorable and long-lasting drug-drug interactions and probably fatal toxicity, depending on many factors associated with the enzyme, drugs and the patients. The study of interactions of newly synthesized compounds with CYP3A4 has been incorporated into drug development and detection of possible CYP3A4 inhibitors and inducers during the early stages of drug development is critical in preventing potential drug-drug interactions and side effects. Clinicians are encouraged to have a sound knowledge on drugs that behave as substrates, inhibitors or inducers of CYP3A4, and take proper cautions and close monitoring for potential drug interactions when using drugs that are CYP3A4 inhibitors or inducers.",
+      "journal": "Current drug metabolism",
+      "year": "2008",
+      "mesh_terms": "Animals; Cytochrome P-450 CYP3A; Cytochrome P-450 CYP3A Inhibitors; Enzyme Induction; Enzyme Inhibitors; Humans; Pharmaceutical Preparations",
+      "matched_tier": "specific"
+    }
+  ]
+}

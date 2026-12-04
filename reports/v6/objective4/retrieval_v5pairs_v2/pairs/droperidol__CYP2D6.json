@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "drug_name": "droperidol",
+    "gene_symbol": "CYP2D6",
+    "query_specific": "(\"droperidol\"[Title/Abstract]) AND (\"CYP2D6\"[Title/Abstract] OR \"cytochrome P450 2D6\"[Title/Abstract] OR \"debrisoquine hydroxylase\"[Title/Abstract] OR \"CPD6\"[Title/Abstract] OR \"CYP2D\"[Title/Abstract] OR \"CYP2D7AP\"[Title/Abstract] OR \"CYP2D7BP\"[Title/Abstract] OR \"CYP2D7P2\"[Title/Abstract] OR \"CYP2D8P2\"[Title/Abstract] OR \"CYP2DL1\"[Title/Abstract] OR \"CYPIID6\"[Title/Abstract] OR \"P450-DB1\"[Title/Abstract] OR \"P450C2D\"[Title/Abstract] OR \"P450DB1\"[Title/Abstract])",
+    "query_union": "(\"droperidol\"[Title/Abstract]) AND (\"CYP2D6\"[Title/Abstract] OR \"cytochrome P450 2D6\"[Title/Abstract] OR \"debrisoquine hydroxylase\"[Title/Abstract] OR \"CPD6\"[Title/Abstract] OR \"CYP2D\"[Title/Abstract] OR \"CYP2D7AP\"[Title/Abstract] OR \"CYP2D7BP\"[Title/Abstract] OR \"CYP2D7P2\"[Title/Abstract] OR \"CYP2D8P2\"[Title/Abstract] OR \"CYP2DL1\"[Title/Abstract] OR \"CYPIID6\"[Title/Abstract] OR \"P450-DB1\"[Title/Abstract] OR \"P450C2D\"[Title/Abstract] OR \"P450DB1\"[Title/Abstract] OR \"cholesterol 25-hydroxylase\"[Title/Abstract] OR \"cytochrome P450, family 2, subfamily D, polypeptide 6\"[Title/Abstract] OR \"cytochrome P450, subfamily IID (debrisoquine, sparteine, etc., -metabolizing), polypeptide 6\"[Title/Abstract] OR \"cytochrome P450, subfamily IID (debrisoquine, sparteine, etc., -metabolizing)-like 1\"[Title/Abstract] OR \"cytochrome P450-DB1\"[Title/Abstract] OR \"debrisoquine 4-hydroxylase\"[Title/Abstract] OR \"flavoprotein-linked monooxygenase\"[Title/Abstract] OR \"microsomal monooxygenase\"[Title/Abstract] OR \"nonfunctional cytochrome P450 2D6\"[Title/Abstract] OR \"xenobiotic monooxygenase\"[Title/Abstract] OR \"cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)\"[Title/Abstract])",
+    "warnings": "QuotedPhraseNotFound: \"CYP2D7BP\"[Title/Abstract]; QuotedPhraseNotFound: \"CYP2D7P2\"[Title/Abstract]; QuotedPhraseNotFound: \"CYP2D8P2\"[Title/Abstract]; QuotedPhraseNotFound: \"CYP2DL1\"[Title/Abstract]; QuotedPhraseNotFound: \"P450C2D\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P450, family 2, subfamily D, polypeptide 6\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P450, subfamily IID (debrisoquine, sparteine, etc., -metabolizing), polypeptide 6\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P450, subfamily IID (debrisoquine, sparteine, etc., -metabolizing)-like 1\"[Title/Abstract]; QuotedPhraseNotFound: \"nonfunctional cytochrome P450 2D6\"[Title/Abstract]",
+    "total_matches": 1,
+    "total_specific": 1,
+    "broad_only_matches": 0,
+    "retrieved": 1,
+    "coverage": 1.0,
+    "with_abstract": 1,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "9681092",
+      "title": "Torsade de pointes resulting from the addition of droperidol to an existing cytochrome P450 drug interaction.",
+      "abstract": "To report a case of QT prolongation associated with concomitant cyclobenzaprine and fluoxetine administration followed by torsade de pointes potentiated by droperidol.A 59-year-old white woman who had been receiving long-term fluoxetine and cyclobenzaprine therapy was admitted for Achilles tendon repair. Baseline QTc was prolonged at 497 msec. Prior to surgery, the patient received droperidol, an agent known to prolong the QT interval. During surgery the patient developed torsade de pointes, which progressed into ventricular fibrillation. On postoperative day 1, after cyclobenzaprine discontinuation, the QTc decreased toward normal (440 msec).Cyclobenzaprine shares anticholinergic effects, tachycardia, and dysrhythmic potential with the tricyclic antidepressants (TCAs). Fluoxetine is a known inhibitor of the CYP2D6 isoenzyme (along with CYP3A4 and CYP2C) and has been shown to increase TCA serum concentrations. The combination of cyclobenzaprine and fluoxetine resulted in significant QT prolongation in our patient that progressed to torsade de pointes after preoperative droperidol administration. Resolution of QT abnormalities after cyclobenzaprine discontinuation provided further evidence of a drug-induced etiology. Other possible medical and drug-related causes of torsade de pointes are reviewed and ruled out.Clinicians should be aware of the dysrhythmic potential of cyclobenzaprine and fluoxetine, monitor for other cytochrome P450 inhibitors, and avoid concomitant drugs known to prolong the QT interval.",
+      "journal": "The Annals of pharmacotherapy",
+      "year": "1998",
+      "mesh_terms": "Amitriptyline; Antidepressive Agents; Antipsychotic Agents; Cytochrome P-450 Enzyme System; Droperidol; Drug Interactions; Female; Fluoxetine; Humans; Long QT Syndrome; Middle Aged; Torsades de Pointes",
+      "matched_tier": "specific"
+    }
+  ]
+}

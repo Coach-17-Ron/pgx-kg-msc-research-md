@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "drug_name": "nimesulide",
+    "gene_symbol": "G6PD",
+    "query_specific": "(\"nimesulide\"[Title/Abstract]) AND (\"G6PD\"[Title/Abstract] OR \"glucose-6-phosphate dehydrogenase\"[Title/Abstract] OR \"CNSHA1\"[Title/Abstract] OR \"G6PD1\"[Title/Abstract])",
+    "query_union": "(\"nimesulide\"[Title/Abstract]) AND (\"G6PD\"[Title/Abstract] OR \"glucose-6-phosphate dehydrogenase\"[Title/Abstract] OR \"CNSHA1\"[Title/Abstract] OR \"G6PD1\"[Title/Abstract] OR \"glucose-6-phosphate 1-dehydrogenase\"[Title/Abstract] OR \"epididymis secretory sperm binding protein\"[Title/Abstract])",
+    "warnings": "QuotedPhraseNotFound: \"CNSHA1\"[Title/Abstract]",
+    "total_matches": 1,
+    "total_specific": 1,
+    "broad_only_matches": 0,
+    "retrieved": 1,
+    "coverage": 1.0,
+    "with_abstract": 0,
+    "without_abstract": 1,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "12839301",
+      "title": "Does nimesulide induce haemolysis in glucose-6-phosphate dehydrogenase deficiency?",
+      "abstract": "",
+      "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+      "year": "2003",
+      "mesh_terms": "Anemia, Hemolytic; Anti-Inflammatory Agents, Non-Steroidal; Child, Preschool; Contraindications; Female; Glucosephosphate Dehydrogenase Deficiency; Hemolysis; Humans; Infant; Male; Sulfonamides",
+      "matched_tier": "specific"
+    }
+  ]
+}

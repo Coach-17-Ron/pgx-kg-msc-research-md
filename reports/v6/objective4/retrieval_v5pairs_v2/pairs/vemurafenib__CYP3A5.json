@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "vemurafenib",
+    "gene_symbol": "CYP3A5",
+    "query_specific": "(\"vemurafenib\"[Title/Abstract]) AND (\"CYP3A5\"[Title/Abstract] OR \"cytochrome P450 3A5\"[Title/Abstract] OR \"CP35\"[Title/Abstract] OR \"CYPIIIA5\"[Title/Abstract] OR \"P450PCN3\"[Title/Abstract] OR \"PCN3\"[Title/Abstract])",
+    "query_union": "(\"vemurafenib\"[Title/Abstract]) AND (\"CYP3A5\"[Title/Abstract] OR \"cytochrome P450 3A5\"[Title/Abstract] OR \"CP35\"[Title/Abstract] OR \"CYPIIIA5\"[Title/Abstract] OR \"P450PCN3\"[Title/Abstract] OR \"PCN3\"[Title/Abstract] OR \"aryl hydrocarbon hydroxylase\"[Title/Abstract] OR \"cytochrome P450 HLp2\"[Title/Abstract] OR \"cytochrome P450, family 3, subfamily A, polypeptide 5\"[Title/Abstract] OR \"cytochrome P450, subfamily IIIA (niphedipine oxidase), polypeptide 5\"[Title/Abstract] OR \"cytochrome P450-PCN3\"[Title/Abstract] OR \"flavoprotein-linked monooxygenase\"[Title/Abstract] OR \"microsomal monooxygenase\"[Title/Abstract] OR \"xenobiotic monooxygenase\"[Title/Abstract] OR \"cytochrome P450 family 3 subfamily A member 5\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"CYPIIIA5\"[Title/Abstract]; QuotedPhraseNotFound: \"P450PCN3\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P450 HLp2\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P450, subfamily IIIA (niphedipine oxidase), polypeptide 5\"[Title/Abstract]; QuotedPhraseNotFound: \"cytochrome P450-PCN3\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

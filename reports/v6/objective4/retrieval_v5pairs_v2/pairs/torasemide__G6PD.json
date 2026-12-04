@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "torasemide",
+    "gene_symbol": "G6PD",
+    "query_specific": "(\"torasemide\"[Title/Abstract] OR \"torsemide\"[Title/Abstract]) AND (\"G6PD\"[Title/Abstract] OR \"glucose-6-phosphate dehydrogenase\"[Title/Abstract] OR \"CNSHA1\"[Title/Abstract] OR \"G6PD1\"[Title/Abstract])",
+    "query_union": "(\"torasemide\"[Title/Abstract] OR \"torsemide\"[Title/Abstract]) AND (\"G6PD\"[Title/Abstract] OR \"glucose-6-phosphate dehydrogenase\"[Title/Abstract] OR \"CNSHA1\"[Title/Abstract] OR \"G6PD1\"[Title/Abstract] OR \"glucose-6-phosphate 1-dehydrogenase\"[Title/Abstract] OR \"epididymis secretory sperm binding protein\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"CNSHA1\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

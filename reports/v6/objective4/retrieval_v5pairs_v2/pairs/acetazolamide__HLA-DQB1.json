@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "drug_name": "acetazolamide",
+    "gene_symbol": "HLA-DQB1",
+    "query_specific": "(\"acetazolamide\"[Title/Abstract]) AND (\"HLA-DQB1\"[Title/Abstract] OR \"HLA DQB1\"[Title/Abstract] OR \"HLA-DQ\"[Title/Abstract] OR \"CELIAC1\"[Title/Abstract] OR \"HLA-DQB\"[Title/Abstract] OR \"IDDM1\"[Title/Abstract])",
+    "query_union": "(\"acetazolamide\"[Title/Abstract]) AND (\"HLA-DQB1\"[Title/Abstract] OR \"HLA DQB1\"[Title/Abstract] OR \"HLA-DQ\"[Title/Abstract] OR \"CELIAC1\"[Title/Abstract] OR \"HLA-DQB\"[Title/Abstract] OR \"IDDM1\"[Title/Abstract] OR \"HLA class II histocompatibility antigen, DQ beta 1 chain\"[Title/Abstract] OR \"MHC class II DQ beta chain\"[Title/Abstract] OR \"MHC class II HLA-DQ beta glycoprotein\"[Title/Abstract] OR \"MHC class II antigen DQB1\"[Title/Abstract] OR \"MHC class II antigen HLA-DQ-beta-1\"[Title/Abstract] OR \"major histocompatibility complex, class II, DQ beta 1\"[Title/Abstract])",
+    "warnings": "OutputMessage: No items found.; QuotedPhraseNotFound: \"HLA class II histocompatibility antigen, DQ beta 1 chain\"[Title/Abstract]; QuotedPhraseNotFound: \"MHC class II DQ beta chain\"[Title/Abstract]; QuotedPhraseNotFound: \"MHC class II HLA-DQ beta glycoprotein\"[Title/Abstract]; QuotedPhraseNotFound: \"MHC class II antigen DQB1\"[Title/Abstract]; QuotedPhraseNotFound: \"MHC class II antigen HLA-DQ-beta-1\"[Title/Abstract]",
+    "total_matches": 0,
+    "total_specific": 0,
+    "broad_only_matches": 0,
+    "retrieved": 0,
+    "coverage": null,
+    "with_abstract": 0,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": []
+}

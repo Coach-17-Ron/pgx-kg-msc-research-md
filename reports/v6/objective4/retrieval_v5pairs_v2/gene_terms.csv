@@ -1,0 +1,262 @@
+gene_symbol,ncbi_gene_id,tier,term
+ABCB1,5243,specific,ABC20
+ABCB1,5243,specific,CD243
+ABCB1,5243,specific,CLCS
+ABCB1,5243,specific,ENPAT
+ABCB1,5243,specific,GP170
+ABCB1,5243,specific,MDR1
+ABCB1,5243,specific,P-GP
+ABCB1,5243,specific,PGY1
+ABCB1,5243,specific,p-170
+ABCB1,5243,broad,ATP-dependent translocase ABCB1
+ABCB1,5243,broad,"ATP-binding cassette, sub-family B (MDR/TAP), member 1"
+ABCB1,5243,broad,P-glycoprotein 1
+ABCB1,5243,broad,colchicin sensitivity
+ABCB1,5243,broad,doxorubicin resistance
+ABCB1,5243,broad,multidrug resistance protein 1
+ABCB1,5243,broad,phospholipid transporter ABCB1
+ABCB1,5243,broad,ATP binding cassette subfamily B member 1
+ADD1,118,specific,ADDA
+ADD1,118,broad,alpha-adducin
+ADD1,118,broad,adducin 1 (alpha)
+ADD1,118,broad,alpha-adducin 1
+ADD1,118,broad,erythrocyte adducin alpha subunit
+ADD1,118,broad,adducin 1
+ADRB1,153,specific,ADRB1R
+ADRB1,153,specific,B1AR
+ADRB1,153,specific,BETA1AR
+ADRB1,153,specific,FNSS2
+ADRB1,153,broad,beta-1 adrenergic receptor
+ADRB1,153,broad,"adrenergic, beta-1-, receptor"
+ADRB1,153,broad,beta-1 adrenoceptor
+ADRB1,153,broad,beta-1 adrenoreceptor
+ADRB1,153,broad,adrenoceptor beta 1
+ADRB2,154,specific,ADRB2R
+ADRB2,154,specific,ADRBR
+ADRB2,154,specific,ARB2
+ADRB2,154,specific,B2AR
+ADRB2,154,specific,BETA2AR
+ADRB2,154,broad,beta-2 adrenergic receptor
+ADRB2,154,broad,"adrenergic, beta-2-, receptor, surface"
+ADRB2,154,broad,adrenoceptor beta 2 surface
+ADRB2,154,broad,beta-2 adrenoceptor
+ADRB2,154,broad,beta-2 adrenoreceptor
+ADRB2,154,broad,catecholamine receptor
+ADRB2,154,broad,adrenoceptor beta 2
+AGTR1,185,specific,AG2S
+AGTR1,185,specific,AGTR1B
+AGTR1,185,specific,AT1AR
+AGTR1,185,specific,AT1B
+AGTR1,185,specific,AT1BR
+AGTR1,185,specific,AT1R
+AGTR1,185,specific,AT2R1
+AGTR1,185,specific,ATR1
+AGTR1,185,specific,HAT1R
+AGTR1,185,broad,type-1 angiotensin II receptor
+AGTR1,185,broad,AT1 receptor
+AGTR1,185,broad,type-1B angiotensin II receptor
+AGTR1,185,broad,angiotensin II receptor type 1
+COMT,1312,specific,HEL-S-98n
+COMT,1312,broad,catechol O-methyltransferase
+COMT,1312,broad,epididymis secretory sperm binding protein Li 98n
+COMT,1312,broad,testicular tissue protein Li 42
+COMT,1312,broad,catechol-O-methyltransferase
+CYP2C19,1557,specific,CPCJ
+CYP2C19,1557,specific,CYP2C
+CYP2C19,1557,specific,CYPIIC17
+CYP2C19,1557,specific,CYPIIC19
+CYP2C19,1557,specific,P450C2C
+CYP2C19,1557,specific,P450IIC19
+CYP2C19,1557,broad,cytochrome P450 2C19
+CYP2C19,1557,broad,(R)-limonene 6-monooxygenase
+CYP2C19,1557,broad,(S)-limonene 6-monooxygenase
+CYP2C19,1557,broad,(S)-limonene 7-monooxygenase
+CYP2C19,1557,broad,S-mephenytoin 4-hydroxylase
+CYP2C19,1557,broad,cytochrome P-450 II C
+CYP2C19,1557,broad,"cytochrome P450, family 2, subfamily C, polypeptide 19"
+CYP2C19,1557,broad,"cytochrome P450, subfamily IIC (mephenytoin 4-hydroxylase), polypeptide 19"
+CYP2C19,1557,broad,cytochrome P450-11A
+CYP2C19,1557,broad,cytochrome P450-254C
+CYP2C19,1557,broad,fenbendazole monooxygenase (4'-hydroxylating)
+CYP2C19,1557,broad,flavoprotein-linked monooxygenase
+CYP2C19,1557,broad,mephenytoin 4'-hydroxylase
+CYP2C19,1557,broad,mephenytoin 4-hydroxylase
+CYP2C19,1557,broad,microsomal monooxygenase
+CYP2C19,1557,broad,xenobiotic monooxygenase
+CYP2C19,1557,broad,cytochrome P450 family 2 subfamily C member 19
+CYP2C9,1559,specific,CPC9
+CYP2C9,1559,specific,CYP2C
+CYP2C9,1559,specific,CYP2C10
+CYP2C9,1559,specific,CYPIIC9
+CYP2C9,1559,specific,P450-2C9
+CYP2C9,1559,specific,P450IIC9
+CYP2C9,1559,broad,cytochrome P450 2C9
+CYP2C9,1559,broad,cytochrome P-450 S-mephenytoin 4-hydroxylase
+CYP2C9,1559,broad,cytochrome P-450MP
+CYP2C9,1559,broad,cytochrome P450 PB-1
+CYP2C9,1559,broad,"cytochrome P450, family 2, subfamily C, polypeptide 9"
+CYP2C9,1559,broad,flavoprotein-linked monooxygenase
+CYP2C9,1559,broad,microsomal monooxygenase
+CYP2C9,1559,broad,xenobiotic monooxygenase
+CYP2C9,1559,broad,cytochrome P450 family 2 subfamily C member 9
+CYP2D6,1565,specific,CPD6
+CYP2D6,1565,specific,CYP2D
+CYP2D6,1565,specific,CYP2D7AP
+CYP2D6,1565,specific,CYP2D7BP
+CYP2D6,1565,specific,CYP2D7P2
+CYP2D6,1565,specific,CYP2D8P2
+CYP2D6,1565,specific,CYP2DL1
+CYP2D6,1565,specific,CYPIID6
+CYP2D6,1565,specific,P450-DB1
+CYP2D6,1565,specific,P450C2D
+CYP2D6,1565,specific,P450DB1
+CYP2D6,1565,broad,cytochrome P450 2D6
+CYP2D6,1565,broad,cholesterol 25-hydroxylase
+CYP2D6,1565,broad,"cytochrome P450, family 2, subfamily D, polypeptide 6"
+CYP2D6,1565,broad,"cytochrome P450, subfamily IID (debrisoquine, sparteine, etc., -metabolizing), polypeptide 6"
+CYP2D6,1565,broad,"cytochrome P450, subfamily IID (debrisoquine, sparteine, etc., -metabolizing)-like 1"
+CYP2D6,1565,broad,cytochrome P450-DB1
+CYP2D6,1565,broad,debrisoquine 4-hydroxylase
+CYP2D6,1565,broad,flavoprotein-linked monooxygenase
+CYP2D6,1565,broad,microsomal monooxygenase
+CYP2D6,1565,broad,nonfunctional cytochrome P450 2D6
+CYP2D6,1565,broad,xenobiotic monooxygenase
+CYP2D6,1565,broad,cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)
+CYP3A4,1576,specific,CP33
+CYP3A4,1576,specific,CP34
+CYP3A4,1576,specific,CYP3A
+CYP3A4,1576,specific,CYP3A3
+CYP3A4,1576,specific,CYPIIIA3
+CYP3A4,1576,specific,CYPIIIA4
+CYP3A4,1576,specific,NF-25
+CYP3A4,1576,specific,P450C3
+CYP3A4,1576,specific,P450PCN1
+CYP3A4,1576,specific,VDDR3
+CYP3A4,1576,broad,cytochrome P450 3A4
+CYP3A4,1576,broad,"1,4-cineole 2-exo-monooxygenase"
+CYP3A4,1576,broad,"1,8-cineole 2-exo-monooxygenase"
+CYP3A4,1576,broad,"P450-III, steroid inducible"
+CYP3A4,1576,broad,albendazole monooxygenase (sulfoxide-forming)
+CYP3A4,1576,broad,albendazole sulfoxidase
+CYP3A4,1576,broad,cholesterol 25-hydroxylase
+CYP3A4,1576,broad,cytochrome P450 3A3
+CYP3A4,1576,broad,cytochrome P450 HLp
+CYP3A4,1576,broad,cytochrome P450 NF-25
+CYP3A4,1576,broad,"cytochrome P450, family 3, subfamily A, polypeptide 4"
+CYP3A4,1576,broad,"cytochrome P450, subfamily IIIA (niphedipine oxidase), polypeptide 3"
+CYP3A4,1576,broad,"cytochrome P450, subfamily IIIA (niphedipine oxidase), polypeptide 4"
+CYP3A4,1576,broad,cytochrome P450-PCN1
+CYP3A4,1576,broad,glucocorticoid-inducible P450
+CYP3A4,1576,broad,nifedipine oxidase
+CYP3A4,1576,broad,quinine 3-monooxygenase
+CYP3A4,1576,broad,taurochenodeoxycholate 6-alpha-hydroxylase
+CYP3A4,1576,broad,cytochrome P450 family 3 subfamily A member 4
+CYP3A5,1577,specific,CP35
+CYP3A5,1577,specific,CYPIIIA5
+CYP3A5,1577,specific,P450PCN3
+CYP3A5,1577,specific,PCN3
+CYP3A5,1577,broad,cytochrome P450 3A5
+CYP3A5,1577,broad,aryl hydrocarbon hydroxylase
+CYP3A5,1577,broad,cytochrome P450 HLp2
+CYP3A5,1577,broad,"cytochrome P450, family 3, subfamily A, polypeptide 5"
+CYP3A5,1577,broad,"cytochrome P450, subfamily IIIA (niphedipine oxidase), polypeptide 5"
+CYP3A5,1577,broad,cytochrome P450-PCN3
+CYP3A5,1577,broad,flavoprotein-linked monooxygenase
+CYP3A5,1577,broad,microsomal monooxygenase
+CYP3A5,1577,broad,xenobiotic monooxygenase
+CYP3A5,1577,broad,cytochrome P450 family 3 subfamily A member 5
+EGFR,1956,specific,ERBB
+EGFR,1956,specific,ERBB1
+EGFR,1956,specific,ERRP
+EGFR,1956,specific,HER1
+EGFR,1956,specific,NISBD2
+EGFR,1956,specific,NNCIS
+EGFR,1956,specific,PIG61
+EGFR,1956,specific,mENA
+EGFR,1956,broad,epidermal growth factor receptor
+EGFR,1956,broad,avian erythroblastic leukemia viral (v-erb-b) oncogene homolog
+EGFR,1956,broad,cell growth inhibiting protein 40
+EGFR,1956,broad,cell proliferation-inducing protein 61
+EGFR,1956,broad,epidermal growth factor receptor tyrosine kinase domain
+EGFR,1956,broad,erb-b2 receptor tyrosine kinase 1
+EGFR,1956,broad,proto-oncogene c-ErbB-1
+EGFR,1956,broad,receptor tyrosine-protein kinase erbB-1
+EGFR,1956,broad,epidermal growth factor receptor
+G6PD,2539,specific,CNSHA1
+G6PD,2539,specific,G6PD1
+G6PD,2539,broad,glucose-6-phosphate 1-dehydrogenase
+G6PD,2539,broad,epididymis secretory sperm binding protein
+G6PD,2539,broad,glucose-6-phosphate dehydrogenase
+GRK4,2868,specific,GPRK2L
+GRK4,2868,specific,GPRK4
+GRK4,2868,specific,GRK4a
+GRK4,2868,specific,IT11
+GRK4,2868,broad,G protein-coupled receptor kinase 4
+GRK4,2868,broad,G protein-coupled receptor kinase 2-like
+GRK4,2868,broad,G protein-coupled receptor kinase 4
+HLA-DQB1,3119,specific,CELIAC1
+HLA-DQB1,3119,specific,HLA-DQB
+HLA-DQB1,3119,specific,IDDM1
+HLA-DQB1,3119,broad,"HLA class II histocompatibility antigen, DQ beta 1 chain"
+HLA-DQB1,3119,broad,MHC class II DQ beta chain
+HLA-DQB1,3119,broad,MHC class II HLA-DQ beta glycoprotein
+HLA-DQB1,3119,broad,MHC class II antigen DQB1
+HLA-DQB1,3119,broad,MHC class II antigen HLA-DQ-beta-1
+HLA-DQB1,3119,broad,"major histocompatibility complex, class II, DQ beta 1"
+KCNH2,3757,specific,ERG-1
+KCNH2,3757,specific,ERG1
+KCNH2,3757,specific,H-ERG
+KCNH2,3757,specific,HERG
+KCNH2,3757,specific,HERG1
+KCNH2,3757,specific,Kv11.1
+KCNH2,3757,specific,LQT2
+KCNH2,3757,specific,SQT1
+KCNH2,3757,broad,voltage-gated inwardly rectifying potassium channel KCNH2
+KCNH2,3757,broad,eag homolog
+KCNH2,3757,broad,eag-related protein 1
+KCNH2,3757,broad,ether-a-go-go-related gene potassium channel 1
+KCNH2,3757,broad,ether-a-go-go-related potassium channel protein
+KCNH2,3757,broad,ether-a-go-go-related protein 1
+KCNH2,3757,broad,human ether-a-go-go-related
+KCNH2,3757,broad,long QT syndrome type 2
+KCNH2,3757,broad,"potassium channel, voltage gated eag related subfamily H, member 2"
+KCNH2,3757,broad,"potassium voltage-gated channel, subfamily H (eag-related), member 2"
+KCNH2,3757,broad,voltage-gated potassium channel subunit Kv11.1
+KCNH2,3757,broad,potassium voltage-gated channel subfamily H member 2
+MTHFR,4524,broad,methylenetetrahydrofolate reductase (NADPH)
+MTHFR,4524,broad,"5,10-methylenetetrahydrofolate reductase (NADPH)"
+MTHFR,4524,broad,methylenetetrahydrofolate reductase (NAD(P)H)
+MTHFR,4524,broad,methylenetetrahydrofolate reductase
+NR1I2,8856,specific,ONR1
+NR1I2,8856,specific,PAR1
+NR1I2,8856,specific,PAR2
+NR1I2,8856,specific,PARq
+NR1I2,8856,broad,nuclear receptor subfamily 1 group I member 2
+NR1I2,8856,broad,orphan nuclear receptor PAR1
+NR1I2,8856,broad,orphan nuclear receptor PXR
+NR1I2,8856,broad,pregnane X receptor
+NR1I2,8856,broad,steroid and xenobiotic receptor
+NR1I2,8856,broad,nuclear receptor subfamily 1 group I member 2
+SLCO1B1,10599,specific,HBLRR
+SLCO1B1,10599,specific,LST-1
+SLCO1B1,10599,specific,OATP-C
+SLCO1B1,10599,specific,OATP1B1
+SLCO1B1,10599,specific,OATP2
+SLCO1B1,10599,specific,OATPC
+SLCO1B1,10599,specific,SLC21A6
+SLCO1B1,10599,broad,solute carrier organic anion transporter family member 1B1
+SLCO1B1,10599,broad,OATP-2
+SLCO1B1,10599,broad,liver-specific organic anion transporter 1
+SLCO1B1,10599,broad,organic anion transporter SLC21A6
+SLCO1B1,10599,broad,sodium-independent organic anion-transporting polypeptide 2
+SLCO1B1,10599,broad,"solute carrier family 21 (organic anion transporter), member 6"
+SLCO1B1,10599,broad,solute carrier organic anion transporter family member 1B1
+SRP19,6728,broad,signal recognition particle 19 kDa protein
+SRP19,6728,broad,signal recognition particle 19kD
+SRP19,6728,broad,signal recognition particle 19kDa
+SRP19,6728,broad,signal recognition particle 19
+TYMS,7298,specific,DKCD
+TYMS,7298,specific,HST422
+TYMS,7298,broad,thymidylate synthase
+TYMS,7298,broad,TSase
+TYMS,7298,broad,thymidylate synthetase

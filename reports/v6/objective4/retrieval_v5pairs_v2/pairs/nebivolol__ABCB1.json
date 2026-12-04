@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "drug_name": "nebivolol",
+    "gene_symbol": "ABCB1",
+    "query_specific": "(\"nebivolol\"[Title/Abstract]) AND (\"ABCB1\"[Title/Abstract] OR \"MDR1\"[Title/Abstract] OR \"P-glycoprotein\"[Title/Abstract] OR \"P-gp\"[Title/Abstract] OR \"ABC20\"[Title/Abstract] OR \"CD243\"[Title/Abstract] OR \"CLCS\"[Title/Abstract] OR \"ENPAT\"[Title/Abstract] OR \"GP170\"[Title/Abstract] OR \"P-GP\"[Title/Abstract] OR \"PGY1\"[Title/Abstract] OR \"p-170\"[Title/Abstract])",
+    "query_union": "(\"nebivolol\"[Title/Abstract]) AND (\"ABCB1\"[Title/Abstract] OR \"MDR1\"[Title/Abstract] OR \"P-glycoprotein\"[Title/Abstract] OR \"P-gp\"[Title/Abstract] OR \"ABC20\"[Title/Abstract] OR \"CD243\"[Title/Abstract] OR \"CLCS\"[Title/Abstract] OR \"ENPAT\"[Title/Abstract] OR \"GP170\"[Title/Abstract] OR \"P-GP\"[Title/Abstract] OR \"PGY1\"[Title/Abstract] OR \"p-170\"[Title/Abstract] OR \"ATP-dependent translocase ABCB1\"[Title/Abstract] OR \"ATP-binding cassette, sub-family B (MDR/TAP), member 1\"[Title/Abstract] OR \"P-glycoprotein 1\"[Title/Abstract] OR \"colchicin sensitivity\"[Title/Abstract] OR \"doxorubicin resistance\"[Title/Abstract] OR \"multidrug resistance protein 1\"[Title/Abstract] OR \"phospholipid transporter ABCB1\"[Title/Abstract] OR \"ATP binding cassette subfamily B member 1\"[Title/Abstract])",
+    "warnings": "QuotedPhraseNotFound: \"ENPAT\"[Title/Abstract]; QuotedPhraseNotFound: \"colchicin sensitivity\"[Title/Abstract]; QuotedPhraseNotFound: \"phospholipid transporter ABCB1\"[Title/Abstract]",
+    "total_matches": 1,
+    "total_specific": 1,
+    "broad_only_matches": 0,
+    "retrieved": 1,
+    "coverage": 1.0,
+    "with_abstract": 1,
+    "without_abstract": 0,
+    "published_after_snapshot": 0
+  },
+  "records": [
+    {
+      "PMID": "23695022",
+      "title": "\u03b2-blockers increase response to chemotherapy via direct antitumour and anti-angiogenic mechanisms in neuroblastoma.",
+      "abstract": "The use of \u03b2-blockers for the management of hypertension has been recently associated with significant clinical benefits in cancer patients. Herein, we investigated whether \u03b2-blockers could be used in combination with chemotherapy for the treatment of neuroblastoma.Seven \u03b2-blockers were tested for their antiproliferative and anti-angiogenic properties alone, and in combination with chemotherapy in vitro; the most potent drug combinations were evaluated in vivo in the TH-MYCN mouse model of neuroblastoma.Three \u03b2-blockers (i.e., carvedilol, nebivolol and propranolol) exhibited potent anticancer properties in vitro and interacted synergistically with vincristine, independently of P-glycoprotein expression. \u03b2-blockers potentiated the anti-angiogenic, antimitochondrial, antimitotic and ultimately pro-apoptotic effects of vincristine. In vivo, \u03b2-blockers alone transiently slowed tumour growth as compared with vehicle only (P<0.01). More importantly, when used in combination, \u03b2-blockers significantly increased the tumour regression induced by vincristine (P<0.05). This effect was associated with an increase in tumour angiogenesis inhibition (P<0.001) and ultimately resulted in a four-fold increase in median survival, as compared with vincristine alone (P<0.01).\u03b2-blockers can increase treatment efficacy against neuroblastoma, and their combination with chemotherapy may prove beneficial for the treatment of this disease and other drug-refractory cancers.",
+      "journal": "British journal of cancer",
+      "year": "2013",
+      "mesh_terms": "Abdominal Neoplasms; Adrenergic beta-Antagonists; Angiogenesis Inhibitors; Animals; Antineoplastic Combined Chemotherapy Protocols; Cell Proliferation; Cells, Cultured; Dose-Response Relationship, Drug; Drug Synergism; Humans; Mice; Mice, Transgenic; Neovascularization, Pathologic; Neuroblastoma",
+      "matched_tier": "specific"
+    }
+  ]
+}
